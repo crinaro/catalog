@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Customer data, by cloud and model · Crinaro.AI</title>
+<title>What happens to our customer data? · Crinaro.AI</title>
 <meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
-<meta property="og:title" content="Customer data, by cloud and model">
+<meta property="og:title" content="What happens to our customer data?">
 <meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
 <meta property="og:url" content="https://crinaro.ai/catalog/views/customer-data/">
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../../assets/site.css?v=5783e3e790b9">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
 <script src="/menu.js" defer></script>
 </head>
 <body>
@@ -20,7 +20,7 @@
 </crinaro-menu>
 <header class="hero">
 <div class="wrap">
-<h1>Customer data, by cloud and model</h1>
+<h1>What happens to our customer data?</h1>
 <p class="standfirst">What Amazon Bedrock, Microsoft Foundry and Gemini Enterprise Agent Platform say on their own pages happens to your prompts and outputs when you call a model there.</p>
 </div>
 </header>
@@ -45,12 +45,15 @@
 </div>
 <p class="terms-row">Words in the grid: <span class="term" tabindex="0" data-term="cd-answered" aria-label="Answered: The pages we read answer the question for every model, tier and region recorded for that cloud. The answer can differ between them, and the cloud&#x27;s section shows each answer and what it applies to.">Answered<span class="tip" aria-hidden="true">The pages we read answer the question for every model, tier and region recorded for that cloud. The answer can differ between them, and the cloud&#x27;s section shows each answer and what it applies to.</span></span>, <span class="term" tabindex="0" data-term="cd-partly" aria-label="Partly answered: The pages we read answer the question for some of the models, tiers and regions recorded for that cloud and not for others. The cloud&#x27;s section shows which.">Partly answered<span class="tip" aria-hidden="true">The pages we read answer the question for some of the models, tiers and regions recorded for that cloud and not for others. The cloud&#x27;s section shows which.</span></span>, <span class="term" tabindex="0" data-term="cd-not-stated" aria-label="Not stated: No sentence on the pages we read for that cloud answers the question for that combination. It says nothing about what the cloud does, or about any contract.">Not stated<span class="tip" aria-hidden="true">No sentence on the pages we read for that cloud answers the question for that combination. It says nothing about what the cloud does, or about any contract.</span></span></p>
 <p class="cd-tolimits"><a class="src" href="#key">What this page covers, and what it does not</a></p>
+<h2 id="clouds">Every answer, with its source</h2>
 <div class="lv-layer cd-cloud" role="group" aria-labelledby="aws">
-<div class="lv-head">
-<h2 id="aws"><a class="src" href="../../products/aws-bedrock/">Amazon Bedrock</a> (AWS)</h2>
-<p class="lv-n">6 combinations of model, tier and region recorded</p>
-</div>
+<details class="lv-fold">
+<summary class="lv-head">
+<h2 id="aws">Amazon Bedrock (AWS)</h2>
+<span class="lv-n">6 combinations of model, tier and region recorded</span>
+</summary>
 <div class="lv-body">
+<p class="cd-product"><a class="src" href="../../products/aws-bedrock/">Amazon Bedrock in the catalog</a></p>
 <p class="cd-combos-h">Combinations recorded</p>
 <ul class="cd-combos">
 <li><span class="cd-letter">A</span> Claude Opus 4.8 · commercial Region · In-Region</li>
@@ -85,13 +88,16 @@
 </details>
 <p class="cd-pages">Pages read for this cloud: <a class="src" href="https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html" rel="noopener">Route model inference requests across AWS Regions with cross-Region inference</a>, read 2026-09-24; <a class="src" href="https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html" rel="noopener">Data protection</a>, read 2026-11-11; <a class="src" href="https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html" rel="noopener">Data retention</a>, read 2026-10-21; <a class="src" href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html" rel="noopener">Regional availability by models</a>, read 2026-09-24; <a class="src" href="https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-bedrock.html" rel="noopener">Amazon Bedrock in AWS GovCloud (US)</a>, read 2026-11-11; <a class="src" href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention" rel="noopener">API and data retention - Claude Platform Docs</a>, read 2026-09-24. Unverified after 2027-02-09.</p>
 </div>
+</details>
 </div>
 <div class="lv-layer cd-cloud" role="group" aria-labelledby="microsoft">
-<div class="lv-head">
-<h2 id="microsoft"><a class="src" href="../../products/azure-ai-foundry-azure-openai/">Microsoft Foundry</a> (Microsoft)</h2>
-<p class="lv-n">8 combinations of model, tier and region recorded</p>
-</div>
+<details class="lv-fold">
+<summary class="lv-head">
+<h2 id="microsoft">Microsoft Foundry (Microsoft)</h2>
+<span class="lv-n">8 combinations of model, tier and region recorded</span>
+</summary>
 <div class="lv-body">
+<p class="cd-product"><a class="src" href="../../products/azure-ai-foundry-azure-openai/">Microsoft Foundry in the catalog</a></p>
 <p class="cd-combos-h">Combinations recorded</p>
 <ul class="cd-combos">
 <li><span class="cd-letter">A</span> Claude Opus 4.8 · commercial · Hosted on Azure · Global</li>
@@ -128,13 +134,16 @@
 </details>
 <p class="cd-pages">Pages read for this cloud: <a class="src" href="https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-azure-government" rel="noopener">Microsoft Foundry in Azure Government</a>, read 2026-09-24; <a class="src" href="https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types" rel="noopener">Deployment types for Microsoft Foundry Models</a>, read 2026-11-11; <a class="src" href="https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-gov" rel="noopener">Foundry Models sold by Azure in Azure Government</a>, read 2026-09-24; <a class="src" href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/claude-models/data-privacy" rel="noopener">Data, privacy, and security for Claude models in Microsoft Foundry</a>, read 2026-10-21; <a class="src" href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy" rel="noopener">Data, privacy, and security for Models sold by Azure in Microsoft Foundry</a>, read 2026-11-11. Unverified after 2027-02-09.</p>
 </div>
+</details>
 </div>
 <div class="lv-layer cd-cloud" role="group" aria-labelledby="google">
-<div class="lv-head">
-<h2 id="google"><a class="src" href="../../products/google-vertex-ai-gemini-enterprise-agent-platform/">Gemini Enterprise Agent Platform</a> (Google)</h2>
-<p class="lv-n">6 combinations of model, tier and region recorded</p>
-</div>
+<details class="lv-fold">
+<summary class="lv-head">
+<h2 id="google">Gemini Enterprise Agent Platform (Google)</h2>
+<span class="lv-n">6 combinations of model, tier and region recorded</span>
+</summary>
 <div class="lv-body">
+<p class="cd-product"><a class="src" href="../../products/google-vertex-ai-gemini-enterprise-agent-platform/">Gemini Enterprise Agent Platform in the catalog</a></p>
 <p class="cd-combos-h">Combinations recorded</p>
 <ul class="cd-combos">
 <li><span class="cd-letter">A</span> Claude Opus 4.8 · Jurisdictional multi-region endpoints · US multi-region</li>
@@ -169,6 +178,7 @@
 </details>
 <p class="cd-pages">Pages read for this cloud: <a class="src" href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/use-partner-models" rel="noopener">Gemini Enterprise Agent Platform partner models for MaaS</a>, read 2026-11-11; <a class="src" href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency" rel="noopener">Data residency</a>, read 2026-10-21; <a class="src" href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention" rel="noopener">Gemini Enterprise Agent Platform and zero data retention</a>, read 2026-11-11; <a class="src" href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention" rel="noopener">API and data retention - Claude Platform Docs</a>, read 2026-09-24. Unverified after 2027-02-09.</p>
 </div>
+</details>
 </div>
 <h2 id="tiers">Routing tiers across the clouds</h2>
 <p>The three columns are our grouping, and no cloud uses them. Each cell is our short name for the cloud's tier, and sharing a column does not mean two clouds' tiers reach equally far.</p>
@@ -204,6 +214,23 @@
 <div class="small-print">
 <p class="written">Rendered 2026-12-30</p>
 </div>
+<script>
+(function () {
+  function reveal() {
+    var el = document.getElementById(window.location.hash.slice(1)), d, opened = false;
+    for (d = el; d; d = d.parentElement) {
+      if (d.tagName === "DETAILS" && !d.open) { d.open = true; opened = true; }
+    }
+    if (opened) { el.scrollIntoView(); }
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("a[href*='#']"), h = a ? a.getAttribute("href") : "";
+    if (a && h.slice(h.indexOf("#")) === window.location.hash) { reveal(); }
+  });
+  window.addEventListener("hashchange", reveal);
+  reveal();
+})();
+</script>
 <h2>Attribution</h2>
 <div class="attribution">
 <p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: Google Cloud documentation (license stated on <span data-host="docs.cloud.google.com"><a href="https://docs.cloud.google.com/" title="docs.cloud.google.com" rel="noopener noreferrer">this docs.cloud.google.com page</a>, read 2026-09-24</span>) and MicrosoftDocs/azure-ai-docs (license stated on <span data-host="learn.microsoft.com"><a href="https://github.com/MicrosoftDocs/azure-ai-docs" title="github.com/MicrosoftDocs/azure-ai-docs" rel="noopener noreferrer">this github.com page</a>, read 2026-09-25</span>). Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International</a>: docs.aws.amazon.com (license stated on <span data-host="docs.aws.amazon.com"><a href="https://aws.amazon.com/terms/" title="aws.amazon.com/terms" rel="noopener noreferrer">this aws.amazon.com page</a>, read 2026-09-26</span>). Our lines that summarize those pages are changed from the originals and are offered under Creative Commons Attribution-ShareAlike 4.0 International, not under the catalog's own license. Each license applies as its page states it. Our lines are summaries, not the publishers' text, and the publishers do not endorse them.</p>
