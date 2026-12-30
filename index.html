@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://crinaro.ai/catalog/">
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css?v=a08bdf019239">
+<link rel="stylesheet" href="assets/site.css?v=5783e3e790b9">
 <script src="/menu.js" defer></script>
 </head>
 <body>
@@ -21,45 +21,107 @@
 <header class="hero">
 <div class="wrap">
 <h1>What can I buy, and what does it cover?</h1>
-<p class="standfirst">See the products we list at each layer, what each one does, and the compliance items its maker states, where we have checked. The list holds 205 products for building with AI models, each with the date we read its maker's pages, and nothing is ranked.</p>
+<p class="standfirst">205 products for building with AI models, what each one does, and the compliance items its maker states, where we have checked. Nothing is ranked.</p>
 </div>
 </header>
 <section class="paper">
 <div class="wrap">
 <div class="head">
-<p class="eyebrow">Start here</p>
-<h2>Find what you need</h2>
+<p class="eyebrow">Browse products</p>
+<h2>Pick a layer</h2>
 </div>
-<ul class="cards cols panels">
+<ul class="cards cols panels layers">
 <li class="col card">
-<h3><a class="src" href="views/by-layer/">The products at each layer</a></h3>
-<p>The products we list at each layer, what each one does, and the compliance items its maker states. You can filter by item; products not checked yet and software you run yourself stay in the list, marked.</p>
+<h3><a class="src" href="views/by-layer/#l-interface">Coding agents and assistants</a></h3>
+<p class="does">What people use to work with agents</p>
+<p class="n">53 products</p>
 </li>
-<li class="col card" id="customer-data">
-<h3><a class="src" href="views/customer-data/">Customer data, by cloud and model</a></h3>
-<p>What Amazon Bedrock, Microsoft Foundry and Gemini Enterprise Agent Platform say happens to your prompts and outputs, for the models, routing tiers and regions we have recorded. Where their pages do not answer, it says so.</p>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-code-review">Code review</a></h3>
+<p class="does">Tools that review pull requests and code changes</p>
+<p class="n">10 products</p>
 </li>
-<li class="col card" id="patterns">
-<h3><a class="src" href="views/engineering-platform/">Governed engineering platform: requirements and options</a></h3>
-<p>What a governed engineering platform has to do, and the cloud services, products and parts you build yourself that can fill it.</p>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-orchestration">Agent frameworks and runtimes</a></h3>
+<p class="does">What runs multi-step work and picks up after a failure</p>
+<p class="n">27 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a></h3>
+<p class="does">A safe place for each run</p>
+<p class="n">11 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-context-and-tools">Company knowledge for agents</a></h3>
+<p class="does">Where agents get facts and reach your systems</p>
+<p class="n">23 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-author">Skills and specs</a></h3>
+<p class="does">The instructions agents follow, and libraries for building models</p>
+<p class="n">14 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-gateway">Model access and routing</a></h3>
+<p class="does">One way in to many model providers</p>
+<p class="n">18 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-serving">Model hosting</a></h3>
+<p class="does">Running models yourself, or buying inference</p>
+<p class="n">19 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-evaluate">Testing agent output</a></h3>
+<p class="does">Tracing, scoring and test runs</p>
+<p class="n">12 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-register-and-version">Catalogs and registries</a></h3>
+<p class="does">Which agents and tools exist, and which version</p>
+<p class="n">10 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-publish-and-deliver">Distribution to teams</a></h3>
+<p class="does">Getting skills and tools onto people&#x27;s machines, and apps onto your clusters</p>
+<p class="n">3 products</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/by-layer/#l-cross-cutting">Security and secrets</a></h3>
+<p class="does">Scanning code for risks, controlling sign-in, and keeping credentials away from agents</p>
+<p class="n">12 products</p>
 </li>
 </ul>
+<p class="after-cards"><a class="src" href="views/by-layer/">See every layer, and filter by compliance item</a></p>
+<p class="small-print">7 products are counted in more than one layer, so the layer counts add up to more than 205.</p>
 </div>
 </section>
 <section>
 <div class="wrap">
 <div class="head">
-<p class="eyebrow">The whole picture</p>
-<h2 id="diagrams">See how the pieces fit</h2>
+<p class="eyebrow">Start from a question</p>
+<h2>What do you need to settle?</h2>
 </div>
 <ul class="cards cols panels two">
-<li class="col card">
-<h3><a class="src" href="views/where-everything-fits/">Where everything fits</a></h3>
-<p>Every layer of the stack in one picture, from you to a model. Select a layer to see its products.</p>
+<li class="col card" id="customer-data">
+<h3><a class="src" href="views/customer-data/">What happens to our customer data?</a></h3>
+<p>What Amazon Bedrock, Microsoft Foundry and Gemini Enterprise Agent Platform say about your prompts and outputs.</p>
+<p class="go" aria-hidden="true"><span>Customer data, by cloud and model</span> →</p>
+</li>
+<li class="col card" id="patterns">
+<h3><a class="src" href="views/engineering-platform/">What does a platform for AI work have to do?</a></h3>
+<p>The requirements, and the cloud services, products and parts you build yourself that can fill them.</p>
+<p class="go" aria-hidden="true"><span>Requirements and options</span> →</p>
 </li>
 <li class="col card" id="why">
-<h3><a class="src" href="views/why-an-environment/">AI is making your people faster on their own and riskier together</a></h3>
-<p>A short guide to why AI work needs an environment with the controls your products already have, and how to get there.</p>
+<h3><a class="src" href="views/why-an-environment/">Why does AI work need an environment?</a></h3>
+<p>A short guide to the controls your products already have, and how to give AI work the same ones.</p>
+<p class="go" aria-hidden="true"><span>Read the guide</span> →</p>
+</li>
+<li class="col card" id="diagrams">
+<h3><a class="src" href="views/where-everything-fits/">How do the pieces fit together?</a></h3>
+<p>Every layer in one picture, from you to a model.</p>
+<p class="go" aria-hidden="true"><span>See the picture</span> →</p>
 </li>
 </ul>
 </div>
@@ -70,23 +132,11 @@
 <p class="eyebrow">For engineers</p>
 <h2 id="views">Local and cloud models together</h2>
 </div>
-<ul class="cards cols panels two">
-<li class="col card">
-<h3><a class="src" href="views/local-and-cloud/">Hybrid model setups: how the pieces fit</a></h3>
-<p>How a coding tool, a proxy, a model server and a cloud provider fit together, and which of them you need.</p>
-</li>
-<li class="col card">
-<h3><a class="src" href="views/hybrid-local/">Hybrid on your own machine</a></h3>
-<p>Apps, command-line tools and editors you install, and what their pages say about using a local model beside a cloud one.</p>
-</li>
-<li class="col card">
-<h3><a class="src" href="views/hybrid-self-hosted/">Hybrid in a container environment you run</a></h3>
-<p>Services you run in containers, on a server or in your own cloud account, and what their pages say about using a local model beside a cloud one.</p>
-</li>
-<li class="col card">
-<h3><a class="src" href="views/hybrid-cloud/">Hybrid as a cloud service</a></h3>
-<p>Products that run on a vendor&#x27;s servers, and what their pages say about reaching models from more than one provider.</p>
-</li>
+<ul class="link-row">
+<li><a class="src" href="views/local-and-cloud/">How the pieces fit</a></li>
+<li><a class="src" href="views/hybrid-local/">On your own machine</a></li>
+<li><a class="src" href="views/hybrid-self-hosted/">In containers you run</a></li>
+<li><a class="src" href="views/hybrid-cloud/">As a cloud service</a></li>
 </ul>
 </div>
 </section>

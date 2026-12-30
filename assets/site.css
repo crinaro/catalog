@@ -905,6 +905,24 @@ CwAA") format('woff2')}
   .card:hover h3 a.src { color:var(--green); text-decoration:underline; text-underline-offset:.2em; text-decoration-thickness:1px; }
   .card h3 a.src:focus-visible { outline:none; }
   .card:has(a.src:focus-visible) { outline:2px solid var(--rgreen); outline-offset:3px; }
+  .card .go { margin:.4rem 0 0; font-family:var(--head); font-size:.86rem; color:var(--green); }
+  .card .go span { border-bottom:1px solid var(--hair); }
+  .card:hover .go span { border-bottom-color:var(--green); }
+  /* the twelve layers (crinaro.ai's mockup, 2026-12-30): small cards three across, and on a phone a row with the name and the count */
+  .cols.layers { gap:.5rem; }
+  .panels.layers .col { padding:.7rem .9rem; border-left-width:3px; flex-direction:row; align-items:baseline; justify-content:space-between; gap:1rem; }
+  .panels.layers .card h3 { font-size:.98rem; }
+  .layers .does { display:none; }
+  .layers .n { margin:0; font-family:var(--mono); font-size:.74rem; color:var(--muted); white-space:nowrap; }
+  @media (min-width:48rem) {
+    .cols.layers { gap:.7rem; }
+    .panels.layers .col { padding:.95rem 1.1rem; flex-direction:column; align-items:stretch; justify-content:flex-start; gap:.25rem; }
+    .layers .does { display:block; margin:0; font-size:.88rem; line-height:1.45; }
+    .layers .n { margin-top:auto; padding-top:.45rem; }
+  }
+  .after-cards { margin:1.6rem 0 0; }
+  .after-cards + .small-print { margin-top:.9rem; }
+  .link-row { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:.8rem 2rem; }
   /* the "why an environment" guide's own navigation (owner, 2026-11-19: pages to navigate between) */
   .guide-nav ol { list-style:none; padding:0; margin:.4rem 0 1.4rem; display:flex; flex-wrap:wrap; gap:.4rem .6rem; }
   .guide-nav a { display:inline-block; padding:.3rem .7rem; border:1.5px solid #DCE4EA; border-radius:999px; text-decoration:none; font-size:.92rem; }
