@@ -4,54 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catalog · Crinaro.AI</title>
-<meta name="description" content="Our reading of vendors&#x27; pages, as of the dates shown">
+<meta name="description" content="The products we list at each layer, what each one does, and the compliance items its maker states, where we have checked">
 <meta property="og:title" content="Catalog">
-<meta property="og:description" content="Our reading of vendors&#x27; pages, as of the dates shown">
+<meta property="og:description" content="The products we list at each layer, what each one does, and the compliance items its maker states, where we have checked">
 <meta property="og:url" content="https://crinaro.ai/catalog/">
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/site.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
-<div class="note-wrap">
-<a class="note-home" href="https://crinaro.ai/" aria-label="Crinaro.AI"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Crinaro">
-  <title>Crinaro.AI · horizontal</title>
-  <g transform="translate(10,4) scale(0.46)">
-    <path d="M52 132 L150 132 L212 86 L252 104 L320 38 L376 106 L416 84 L466 132 L568 132" fill="none" stroke="#1B5C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="212" cy="86" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="320" cy="38" r="13.65" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="416" cy="84" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  </g>
-  <text x="300" y="66" fill="#0B2545" font-family="Futura, 'Century Gothic', 'Avenir Next', Avenir, sans-serif" font-size="40" font-weight="500" letter-spacing="0.26em" dx="0 0 0 0 0 0 0 -5.20 -5.20 0">CRINARO<tspan fill="#1B5C46">.AI</tspan></text>
-</svg></a>
-<h1>Catalog</h1>
-<p class="standfirst">201 products for building with AI models, from the apps and editors you work in to the model servers and cloud services underneath. Each has a page of what its maker's own pages say: what it does, where it runs, where its models run, and how to set it up with a local model.</p>
-<p class="start"><strong>Start here: <a class="src" href="views/by-layer/">The products at each layer</a></strong>: Every product, at each layer it works at, grouped by the form it comes in, with a filter for compliance items.</p>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>What can I buy, and what does it cover?</h1>
+<p class="standfirst">See the products we list at each layer, what each one does, and the compliance items its maker states, where we have checked. The list holds 205 products for building with AI models, each with the date we read its maker's pages, and nothing is ranked.</p>
+</div>
+</header>
+<section class="paper">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Start here</p>
+<h2>Find what you need</h2>
+</div>
+<ul class="cards cols panels">
+<li class="col card">
+<h3><a class="src" href="views/by-layer/">The products at each layer</a></h3>
+<p>The products we list at each layer, what each one does, and the compliance items its maker states. You can filter by item; products not checked yet and software you run yourself stay in the list, marked.</p>
+</li>
+<li class="col card" id="customer-data">
+<h3><a class="src" href="views/customer-data/">Customer data, by cloud and model</a></h3>
+<p>What Amazon Bedrock, Microsoft Foundry and Gemini Enterprise Agent Platform say happens to your prompts and outputs, for the models, routing tiers and regions we have recorded. Where their pages do not answer, it says so.</p>
+</li>
+<li class="col card" id="patterns">
+<h3><a class="src" href="views/engineering-platform/">Governed engineering platform: requirements and options</a></h3>
+<p>What a governed engineering platform has to do, and the cloud services, products and parts you build yourself that can fill it.</p>
+</li>
+</ul>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">The whole picture</p>
 <h2 id="diagrams">See how the pieces fit</h2>
-<ul>
-<li><a class="src" href="views/where-everything-fits/">Where everything fits</a>: Every layer of the stack in one picture, from you to a model. Select a layer to see its products.</li>
-<li><a class="src" href="views/local-and-cloud/">Hybrid model setups: how the pieces fit</a>: How a coding tool, a proxy, a model server and a cloud provider fit together, and which of them you need.</li>
+</div>
+<ul class="cards cols panels two">
+<li class="col card">
+<h3><a class="src" href="views/where-everything-fits/">Where everything fits</a></h3>
+<p>Every layer of the stack in one picture, from you to a model. Select a layer to see its products.</p>
+</li>
+<li class="col card" id="why">
+<h3><a class="src" href="views/why-an-environment/">AI is making your people faster on their own and riskier together</a></h3>
+<p>A short guide to why AI work needs an environment with the controls your products already have, and how to get there.</p>
+</li>
 </ul>
+</div>
+</section>
+<section class="paper">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">For engineers</p>
 <h2 id="views">Local and cloud models together</h2>
-<ul>
-<li><a class="src" href="views/hybrid-local/">Hybrid on your own machine</a>: The apps, command-line tools and editors you install on your own machine, with the model servers that come as one, and what their pages say about using a local model beside a cloud one.</li>
-<li><a class="src" href="views/hybrid-self-hosted/">Hybrid in a container environment you run</a>: The services you run in containers, on a server or in your own cloud account, and the inference servers you host, and what their pages say about using a local model beside a cloud one.</li>
-<li><a class="src" href="views/hybrid-cloud/">Hybrid as a cloud service</a>: The products that run on a vendor&#x27;s servers, and what their pages say about reaching models from more than one provider.</li>
+</div>
+<ul class="cards cols panels two">
+<li class="col card">
+<h3><a class="src" href="views/local-and-cloud/">Hybrid model setups: how the pieces fit</a></h3>
+<p>How a coding tool, a proxy, a model server and a cloud provider fit together, and which of them you need.</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/hybrid-local/">Hybrid on your own machine</a></h3>
+<p>Apps, command-line tools and editors you install, and what their pages say about using a local model beside a cloud one.</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/hybrid-self-hosted/">Hybrid in a container environment you run</a></h3>
+<p>Services you run in containers, on a server or in your own cloud account, and what their pages say about using a local model beside a cloud one.</p>
+</li>
+<li class="col card">
+<h3><a class="src" href="views/hybrid-cloud/">Hybrid as a cloud service</a></h3>
+<p>Products that run on a vendor&#x27;s servers, and what their pages say about reaching models from more than one provider.</p>
+</li>
 </ul>
-<h2 id="customer-data">Your data when you call a cloud model</h2>
-<ul>
-<li><a class="src" href="views/customer-data/">Customer data, by cloud and model</a>: what Amazon Bedrock, Microsoft Foundry and Gemini Enterprise Agent Platform say happens to prompts and outputs, by model, routing tier and region.</li>
-</ul>
-<h2 id="why">Why an environment for AI work</h2>
-<ul>
-<li><a class="src" href="views/why-an-environment/">AI is making your people faster on their own and riskier together</a>: a short guide, in plain terms, to why the AI work people do needs an environment with the controls their products already have, while discovery stays on workstations, and how to get there.</li>
-</ul>
-<h2 id="patterns">Reference patterns</h2>
-<ul>
-<li><a class="src" href="views/engineering-platform/">Governed engineering platform: requirements and options</a>: the requirements of a governed engineering platform, and the cloud services and products that can fill each part of it.</li>
-</ul>
-<p class="written">Rendered 2026-11-20</p>
-<p>The catalog is an opinion offered to help with a decision, and the vendor's page is the authority. Each line links the page it summarizes and the date we read it; if you restate a line, carry its link and read date with it. <a class="src" href="terms/">How the catalog is made, and the terms.</a></p>
+</div>
+</section>
+<div class="note-wrap">
+<div class="small-print">
+<p class="written">Rendered 2026-12-29</p>
+<p>The catalog is an opinion offered to help with a decision, and the vendor's page is the authority. Where a line links the page it summarizes, it gives the date we read it; if you restate a line, carry its link and read date with it. <a class="src" href="terms/">How the catalog is made, and the terms.</a></p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

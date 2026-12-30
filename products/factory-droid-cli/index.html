@@ -11,23 +11,22 @@
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../assets/site.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
-<div class="note-wrap">
-<a class="note-home" href="https://crinaro.ai/" aria-label="Crinaro.AI"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Crinaro">
-  <title>Crinaro.AI · horizontal</title>
-  <g transform="translate(10,4) scale(0.46)">
-    <path d="M52 132 L150 132 L212 86 L252 104 L320 38 L376 106 L416 84 L466 132 L568 132" fill="none" stroke="#1B5C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="212" cy="86" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="320" cy="38" r="13.65" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="416" cy="84" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  </g>
-  <text x="300" y="66" fill="#0B2545" font-family="Futura, 'Century Gothic', 'Avenir Next', Avenir, sans-serif" font-size="40" font-weight="500" letter-spacing="0.26em" dx="0 0 0 0 0 0 0 -5.20 -5.20 0">CRINARO<tspan fill="#1B5C46">.AI</tspan></text>
-</svg></a>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
 <h1>Factory (Droid CLI)</h1>
 <p class="standfirst">A hosted multi-agent software-delivery platform where an agent its maker calls a Droid takes a task from the terminal, an IDE, a browser or Slack and returns a code change to review.</p>
-<p class="claim-src">Our description, from the vendor&#x27;s documentation, as of 2026-09-23.</p>
-<p class="written">Rendered 2026-11-20</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-23.</p>
+<p class="written">Rendered 2026-12-29</p>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -53,7 +52,7 @@
 </ul>
 <h2 id="works-with">Works with</h2>
 <ul class="sums">
-<li class="sum" data-claims="rel-03"><a class="src" href="../vllm/">vLLM</a>: table of OpenAI Chat Completions providers <span class="claim-src">(<a class="cite" href="#c-rel-03" title="docs.factory.com/model-independence/byok, read 2026-09-24">docs.factory.com</a>)</span></li>
+<li class="sum" data-claims="rel-03"><a class="src" href="../vllm/">vLLM</a>: table of OpenAI Chat Completions providers <span class="claim-src">(<a class="cite" href="#c-rel-03" title="docs.factory.com/model-independence/byok, read 2026-12-28">docs.factory.com</a>)</span></li>
 </ul>
 <h2 id="compared">Compared with similar tools</h2>
 <p class="claim-src">Same role (harness / agent client) at the same layer (Coding agents and assistants). Up to 4 others, in alphabetical order; nothing is ranked.</p>
@@ -82,7 +81,7 @@
 <p>The vendor's own pages present these as parts or modes of this product, so each is described here and has no page of its own.</p>
 <h3 id="also-factory-autowiki">Factory AutoWiki</h3>
 <p>A feature of Factory that generates a structured wiki for a repository -- architecture overviews, module breakdowns, cross-linked pages -- and keeps it current as the code changes, rather than a one-time snapshot.</p>
-<p class="claim-src">Our description, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
+<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
 <p>Layers: <a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer).</p>
 <p class="claim-src">Presented as part of this product on <a href="https://docs.factory.ai/cli/features/wiki/overview" rel="noopener noreferrer">docs.factory.ai page</a>, read 2026-10-22.</p>
 <p class="claim-src">Its own site: <a href="https://docs.factory.ai/cli/features/wiki/overview" title="docs.factory.ai/cli/features/wiki/overview" rel="noopener noreferrer">docs.factory.ai page: wiki overview</a> (from our list of products; not read for these lines).</p>
@@ -103,14 +102,14 @@
 <li><a href="https://docs.factory.com/droid-computers/overview" title="docs.factory.com/droid-computers/overview" rel="noopener noreferrer">docs.factory.com page: droid computers overview</a> <span class="claim-src">(read 2026-10-22)</span></li>
 <li><a href="https://docs.factory.com/harness/subagents" title="docs.factory.com/harness/subagents" rel="noopener noreferrer">docs.factory.com page: harness subagents</a> <span class="claim-src">(read 2026-10-22)</span></li>
 <li><a href="https://docs.factory.com/harness/subagents.md" title="docs.factory.com/harness/subagents.md" rel="noopener noreferrer">docs.factory.com page: harness subagents (2)</a> <span class="claim-src">(read 2026-10-21)</span></li>
-<li><a href="https://docs.factory.com/model-independence/byok" title="docs.factory.com/model-independence/byok" rel="noopener noreferrer">docs.factory.com page: byok</a> <span class="claim-src">(read 2026-09-24, 2026-10-21, 2026-10-22, 2026-10-24)</span></li>
+<li><a href="https://docs.factory.com/model-independence/byok" title="docs.factory.com/model-independence/byok" rel="noopener noreferrer">docs.factory.com page: byok</a> <span class="claim-src">(read 2026-10-21, 2026-10-22, 2026-10-24, 2026-12-28)</span></li>
 <li><a href="https://factory.com/articles/air-gapped-ai-development" title="factory.com/articles/air-gapped-ai-development" rel="noopener noreferrer">factory.com page: air gapped ai development</a> <span class="claim-src">(read 2026-10-23)</span></li>
 <li><a href="https://factory.com/articles/deepseek-on-factory" title="factory.com/articles/deepseek-on-factory" rel="noopener noreferrer">factory.com page: deepseek on factory</a> <span class="claim-src">(read 2026-10-23)</span></li>
 <li><a href="https://factory.com/articles/glm-on-factory" title="factory.com/articles/glm-on-factory" rel="noopener noreferrer">factory.com page: glm on factory</a> <span class="claim-src">(read 2026-10-23)</span></li>
 <li><a href="https://factory.com/" title="factory.com" rel="noopener noreferrer">factory.com home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-09-24 to 2026-10-24); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-21 to 2026-12-28); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Models from different providers in one session</p>
 <ul>
 <li class="claim" id="c-fp-04" data-claim="fp-04">A Factory subagent (custom droid) has a model of its own, which it can inherit from the parent session or swap for another model tuned for the task. <span class="claim-src">(<a href="https://docs.factory.com/harness/subagents" rel="noopener noreferrer">docs.factory.com page</a>, read 2026-10-22)</span></li>
@@ -149,7 +148,7 @@
 </ul>
 <p class="eyebrow">Works with other products</p>
 <ul>
-<li class="claim" id="c-rel-03" data-claim="rel-03">Factory (Droid CLI) connects to OpenRouter, Fireworks, Together AI, Ollama, and vLLM, as well as most open-source providers. <span class="claim-src">(<a href="https://docs.factory.com/model-independence/byok" rel="noopener noreferrer">docs.factory.com page</a>, read 2026-09-24)</span></li>
+<li class="claim" id="c-rel-03" data-claim="rel-03">Factory (Droid CLI) connects to OpenRouter, Fireworks, Together AI, Ollama, and vLLM, as well as most open-source providers. <span class="claim-src">(<a href="https://docs.factory.com/model-independence/byok" rel="noopener noreferrer">docs.factory.com page</a>, read 2026-12-28)</span></li>
 </ul>
 <p class="eyebrow">About the product</p>
 <ul>

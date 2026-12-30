@@ -11,23 +11,22 @@
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../assets/site.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
-<div class="note-wrap">
-<a class="note-home" href="https://crinaro.ai/" aria-label="Crinaro.AI"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Crinaro">
-  <title>Crinaro.AI · horizontal</title>
-  <g transform="translate(10,4) scale(0.46)">
-    <path d="M52 132 L150 132 L212 86 L252 104 L320 38 L376 106 L416 84 L466 132 L568 132" fill="none" stroke="#1B5C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="212" cy="86" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="320" cy="38" r="13.65" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="416" cy="84" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  </g>
-  <text x="300" y="66" fill="#0B2545" font-family="Futura, 'Century Gothic', 'Avenir Next', Avenir, sans-serif" font-size="40" font-weight="500" letter-spacing="0.26em" dx="0 0 0 0 0 0 0 -5.20 -5.20 0">CRINARO<tspan fill="#1B5C46">.AI</tspan></text>
-</svg></a>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
 <h1>Azure AI Foundry / Azure OpenAI</h1>
 <p class="standfirst">Microsoft&#x27;s platform for deploying first-party and third-party models, including Anthropic&#x27;s Claude family and OpenAI&#x27;s models, inside an Azure tenant.</p>
-<p class="claim-src">Our description, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-11-20</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
+<p class="written">Rendered 2026-12-29</p>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -56,7 +55,7 @@
 <p>The vendor's own pages present these as parts or modes of this product, so each is described here and has no page of its own.</p>
 <h3 id="also-microsoft-foundry-agent-service">Microsoft Foundry Agent Service</h3>
 <p>Microsoft&#x27;s managed platform for constructing, running and scaling agents, spanning several capabilities under one name: an Agent Runtime that hosts and scales prompt agents and hosted agents, which package a team&#x27;s own code; Toolboxes sharing tools (web search, file search, code execution, MCP servers, custom functions) across agents through one managed MCP endpoint; built-in observability with tracing, metrics and scored runs plus a preview optimizer that rewrites an agent&#x27;s own instructions, skills, tool descriptions and model choice based on those scored runs -- a scoring-and-improvement loop built into an orchestration platform; and a publishing surface that versions agents and registers them centrally, distinct from a self-run marketplace with a vendoring step.</p>
-<p class="claim-src">Our description, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
+<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
 <p>Layers: <a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer).</p>
 <p class="claim-src">Presented as part of this product on <a href="https://learn.microsoft.com/en-us/azure/foundry/agents/overview" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-10-22.</p>
 <p class="claim-src">Its own site: <a href="https://learn.microsoft.com/en-us/azure/ai-services/agents/overview" title="learn.microsoft.com/en-us/azure/ai-services/agents/overview" rel="noopener noreferrer">learn.microsoft.com page: agents overview</a> (from our list of products; not read for these lines).</p>

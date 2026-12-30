@@ -11,22 +11,21 @@
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../assets/site.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
-<div class="note-wrap">
-<a class="note-home" href="https://crinaro.ai/" aria-label="Crinaro.AI"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Crinaro">
-  <title>Crinaro.AI · horizontal</title>
-  <g transform="translate(10,4) scale(0.46)">
-    <path d="M52 132 L150 132 L212 86 L252 104 L320 38 L376 106 L416 84 L466 132 L568 132" fill="none" stroke="#1B5C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="212" cy="86" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="320" cy="38" r="13.65" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="416" cy="84" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  </g>
-  <text x="300" y="66" fill="#0B2545" font-family="Futura, 'Century Gothic', 'Avenir Next', Avenir, sans-serif" font-size="40" font-weight="500" letter-spacing="0.26em" dx="0 0 0 0 0 0 0 -5.20 -5.20 0">CRINARO<tspan fill="#1B5C46">.AI</tspan></text>
-</svg></a>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
 <h1>Where everything fits</h1>
 <p class="standfirst">Every layer of the catalog in one picture, from you to a model. Select a layer to see its products.</p>
-<p class="written">Rendered 2026-11-20</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="written">Rendered 2026-12-29</p>
 <div class="lv">
 <aside class="lv-nav" aria-label="Layers">
 <details class="lv-map" open>
@@ -146,12 +145,12 @@
 <li id="layer-interface"><a class="src" href="../by-layer/#l-interface">Coding agents and assistants</a>: What people use to work with agents (53 products)</li>
 <li id="layer-code-review"><a class="src" href="../by-layer/#l-code-review">Code review</a>: Tools that review pull requests and code changes (10 products)</li>
 <li id="layer-orchestration"><a class="src" href="../by-layer/#l-orchestration">Agent frameworks and runtimes</a>: What runs multi-step work and picks up after a failure (27 products)</li>
-<li id="layer-compute-and-isolation"><a class="src" href="../by-layer/#l-compute-and-isolation">Sandboxes for agents</a>: A safe place for each run, not someone&#x27;s laptop (9 products)</li>
+<li id="layer-compute-and-isolation"><a class="src" href="../by-layer/#l-compute-and-isolation">Sandboxes for agents</a>: A safe place for each run, not someone&#x27;s laptop (11 products)</li>
 <li id="layer-context-and-tools"><a class="src" href="../by-layer/#l-context-and-tools">Company knowledge for agents</a>: Where agents get facts and reach your systems (23 products)</li>
 <li id="layer-author"><a class="src" href="../by-layer/#l-author">Skills and specs</a>: The instructions agents follow (14 products)</li>
 <li id="layer-gateway"><a class="src" href="../by-layer/#l-gateway">Model access and routing</a>: One way in to many model providers (18 products)</li>
 <li id="layer-serving"><a class="src" href="../by-layer/#l-serving">Model hosting</a>: Running models yourself, or buying inference (19 products)</li>
-<li id="layer-evaluate"><a class="src" href="../by-layer/#l-evaluate">Testing agent output</a>: Tracing, scoring and test runs (10 products)</li>
+<li id="layer-evaluate"><a class="src" href="../by-layer/#l-evaluate">Testing agent output</a>: Tracing, scoring and test runs (12 products)</li>
 <li id="layer-register-and-version"><a class="src" href="../by-layer/#l-register-and-version">Catalogs and registries</a>: Which agents and tools exist, and which version (10 products)</li>
 <li id="layer-publish-and-deliver"><a class="src" href="../by-layer/#l-publish-and-deliver">Distribution to teams</a>: Getting skills and tools onto people&#x27;s machines (3 products)</li>
 <li id="layer-cross-cutting"><a class="src" href="../by-layer/#l-cross-cutting">Security and secrets</a>: Credentials agents use without holding them (12 products)</li>
@@ -189,9 +188,22 @@
       if (b.top < n.top || b.bottom > n.bottom) { nav.scrollTop += b.top - n.top - (n.height - b.height) / 2; }
     }
   }
+  function reveal() {
+    var el = document.getElementById(window.location.hash.slice(1)), d, opened = false;
+    for (d = el; d; d = d.parentElement) {
+      if (d.tagName === "DETAILS" && !d.open) { d.open = true; opened = true; }
+    }
+    if (opened) { el.scrollIntoView(); }
+    mark();
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("a[href*='#']"), h = a ? a.getAttribute("href") : "";
+    if (a && h.slice(h.indexOf("#")) === window.location.hash) { reveal(); }
+  });
+  window.addEventListener("hashchange", reveal);
   window.addEventListener("scroll", mark, { passive: true });
   window.addEventListener("resize", mark);
-  mark();
+  reveal();
 })();
 </script>
 <div class="foot">

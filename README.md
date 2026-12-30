@@ -7,3 +7,4 @@ Our reading of what vendors' own pages say about their products, as of the dates
 - Made with language models under a person's direction and reviewed by a separate AI model. No record shows a person reading any item, and some setup links and requirement phrases are published with no reviewer having read them. The terms carry the provenance, the warranty and the liability wording, in one place.
 - To report an error, write to report@crinaro.ai <!-- privacy-ok: public business address, not a personal one -->
 - Each page shows the date its own content last changed.
+- The site menu is not in this folder. Pages load it from crinaro.ai (/menu.js) and show plain links where it does not load.

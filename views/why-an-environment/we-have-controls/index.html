@@ -11,20 +11,20 @@
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../../assets/site.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
-<div class="note-wrap">
-<a class="note-home" href="https://crinaro.ai/" aria-label="Crinaro.AI"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Crinaro">
-  <title>Crinaro.AI · horizontal</title>
-  <g transform="translate(10,4) scale(0.46)">
-    <path d="M52 132 L150 132 L212 86 L252 104 L320 38 L376 106 L416 84 L466 132 L568 132" fill="none" stroke="#1B5C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="212" cy="86" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="320" cy="38" r="13.65" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="416" cy="84" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  </g>
-  <text x="300" y="66" fill="#0B2545" font-family="Futura, 'Century Gothic', 'Avenir Next', Avenir, sans-serif" font-size="40" font-weight="500" letter-spacing="0.26em" dx="0 0 0 0 0 0 0 -5.20 -5.20 0">CRINARO<tspan fill="#1B5C46">.AI</tspan></text>
-</svg></a>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
 <h1>&quot;We have controls&quot; is true, and it is not enough</h1>
+<p class="standfirst">A security lead may say this, and the controls are real. A company may route every AI call through a proxy, or point its AI desktop app at the company&#x27;s own cloud account. Each answers a real question. Each leaves two open: what is inside the call, and what the work does once it leaves the person&#x27;s machine. A <strong>proxy</strong> is a server between people&#x27;s machines and the internet that decides which services they may reach.</p>
+</div>
+</header>
+<div class="note-wrap">
 <nav class="guide-nav" aria-label="This guide">
 <ol>
 <li><a class="src" href="../">1. What happens today</a></li>
@@ -35,7 +35,6 @@
 <li><a class="src" href="../closing-the-gaps/">6. Closing the gaps</a></li>
 </ol>
 </nav>
-<p class="standfirst">A security lead may say this, and the controls are real. A company may route every AI call through a proxy, or point its AI desktop app at the company&#x27;s own cloud account. Each answers a real question. Each leaves two open: what is inside the call, and what the work does once it leaves the person&#x27;s machine. A <strong>proxy</strong> is a server between people&#x27;s machines and the internet that decides which services they may reach.</p>
 <figure class="figure">
 <svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 600" role="img" aria-labelledby="why-proxy-title why-proxy-desc">
 <title id="why-proxy-title">What a proxy can and cannot see</title>
@@ -117,7 +116,7 @@
 <p class="guide-next"><a class="src" href="../with-an-environment/">Next: The difference</a></p>
 <p class="guide-cta">Weighing this for your organization? <a class="src" href="mailto:john@crinaro.ai">Talk to us</a> <!-- privacy-ok: public business address, not a personal one --></p>
 <div class="small-print">
-<p class="written">Rendered 2026-11-20</p>
+<p class="written">Rendered 2026-12-29</p>
 </div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../../index.html">Catalog home</a></p>

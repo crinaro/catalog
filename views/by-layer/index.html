@@ -11,21 +11,20 @@
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../assets/site.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
-<div class="note-wrap">
-<a class="note-home" href="https://crinaro.ai/" aria-label="Crinaro.AI"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Crinaro">
-  <title>Crinaro.AI · horizontal</title>
-  <g transform="translate(10,4) scale(0.46)">
-    <path d="M52 132 L150 132 L212 86 L252 104 L320 38 L376 106 L416 84 L466 132 L568 132" fill="none" stroke="#1B5C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="212" cy="86" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="320" cy="38" r="13.65" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="416" cy="84" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  </g>
-  <text x="300" y="66" fill="#0B2545" font-family="Futura, 'Century Gothic', 'Avenir Next', Avenir, sans-serif" font-size="40" font-weight="500" letter-spacing="0.26em" dx="0 0 0 0 0 0 0 -5.20 -5.20 0">CRINARO<tspan fill="#1B5C46">.AI</tspan></text>
-</svg></a>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
 <h1>The products at each layer</h1>
-<p class="standfirst">Every product in the catalog, at each layer it works at and grouped by the form it comes in. A list, not a review: nothing is ranked, and a product missing from it was not evaluated and rejected. Nobody looked. Rendered 2026-11-20.</p>
+<p class="standfirst">Every product in the catalog, at each layer it works at and grouped by the form it comes in. A list, not a review: nothing is ranked, and a product missing from it was not evaluated and rejected. Nobody looked. Rendered 2026-12-29.</p>
+</div>
+</header>
+<div class="note-wrap">
 <div class="lv">
 <aside class="lv-nav" aria-label="Layers">
 <details class="lv-map" open>
@@ -147,12 +146,14 @@
 <label><input type="checkbox" id="f-gdpr"> GDPR</label>
 <label><input type="checkbox" id="f-dpa"> DPA</label>
 </fieldset>
+<p class="lv-how">Select a layer to open its products. Ticking a box hides, in every layer, the products whose pages we checked without finding that item. Products not checked yet and software you run yourself stay on screen.</p>
 <div class="lv-layer" role="group" aria-labelledby="l-interface">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-interface">Coding agents and assistants</h2>
-<p class="lv-sub">What people use to work with agents</p>
-<p class="lv-n">53 products, 3 also work here</p>
-</div>
+<span class="lv-sub">What people use to work with agents</span>
+<span class="lv-n">53 products, 3 also work here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-interface-desktop-apps">Desktop apps</h3>
 <div class="tbl"><table class="lt">
@@ -307,14 +308,6 @@
 <td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">editor extension</span>, <span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted or cloud agent</span></td>
 <td class="sg" data-l="Read">read 2026-09-03</td>
 </tr>
-<tr id="interface-cursor" class="chk y-soc2 y-iso27001 y-iso42001 y-hipaa_baa y-dpa has-rs">
-<td class="nm"><a class="src" href="../../products/cursor/">Cursor</a></td>
-<td>A code editor that is also an agent harness, so it sits on the boundary between the editor a person works in and the harness that holds an agent&#x27;s loop.</td>
-<td class="cc-td" data-l="Compliance"><div class="cc-row"><span class="cc-p">Cursor and Cursor Cloud Agents</span><div class="cc"><span class="cc-i"><span class="cc-g"><a class="noext" href="https://cursor.com/security" rel="noopener noreferrer">SOC 2<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span> <span class="cc-dt">Type II</span></span> <span class="cc-g"><a class="noext" href="https://cursor.com/security" rel="noopener noreferrer">ISO 27001:2022<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://cursor.com/security" rel="noopener noreferrer">ISO 42001:2023<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://cursor.com/docs/enterprise/baa" rel="noopener noreferrer" title="Only on Enterprise. only under Privacy Mode enabled and locked organization-wide">HIPAA BAA*<span class="vh"> (only on Enterprise. only under Privacy Mode enabled and locked organization-wide. marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://cursor.com/docs/enterprise/privacy-and-data-governance" rel="noopener noreferrer">DPA<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span></span><span class="cc-rn">A restriction below.</span><span class="cc-d">Unverified after 2027-02-09</span></div></div></td>
-<td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">editor</span>, <span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span>, <a class="form-word" href="https://cursor.com/docs/cloud-agent" title="cursor.com/docs/cloud-agent, read 2026-10-22" rel="noopener noreferrer">hosted or cloud agent</a></td>
-<td class="sg" data-l="Read">read 2026-09-03</td>
-</tr>
-<tr class="rs chk y-soc2 y-iso27001 y-iso42001 y-hipaa_baa y-dpa"><td colspan="5" data-l="Restrictions"><p class="rs-i"><span class="rs-l">Restriction, Cursor and Cursor Cloud Agents: zero retention (on Custom API keys (BYOK)).</span> Cursor&#x27;s help page: the Zero Data Retention policy is not in effect if you utilize your own API keys. <a href="https://cursor.com/help/models-and-usage/api-keys" rel="noopener noreferrer">cursor.com</a>, Does Cursor&#x27;s Zero Data Retention policy apply when using my own API keys? Read 2026-11-11.</p></td></tr>
 <tr id="interface-devin" class="chk y-soc2 y-dpa">
 <td class="nm"><a class="src" href="../../products/devin/">Devin</a></td>
 <td>A hosted agent that takes a task -- a ticket, a Slack mention, an on-call page -- clones the target repository, plans the change and carries it out, then works review feedback and CI results on the pull request until it is approved and merged.</td>
@@ -336,6 +329,14 @@
 <td class="ty" data-l="Forms"><a class="form-word" href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent" title="docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent, read 2026-10-22" rel="noopener noreferrer">editor extension</a>, <a class="form-word" href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent" title="docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent, read 2026-10-22" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent" title="docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent, read 2026-10-22" rel="noopener noreferrer">desktop app</a>, <a class="form-word" href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent" title="docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent, read 2026-10-22" rel="noopener noreferrer">hosted or cloud agent</a></td>
 <td class="sg" data-l="Read">read 2026-09-23</td>
 </tr>
+<tr id="interface-grok-build-formerly-cursor" class="chk y-soc2 y-iso27001 y-iso42001 y-hipaa_baa y-dpa has-rs">
+<td class="nm"><a class="src" href="../../products/grok-build-formerly-cursor/">Grok Build (formerly Cursor)</a></td>
+<td>A code editor that is also an agent harness, so it sits on the boundary between the editor a person works in and the harness that holds an agent&#x27;s loop.</td>
+<td class="cc-td" data-l="Compliance"><div class="cc-row"><span class="cc-p">Grok Build (formerly Cursor) and Grok Build Cloud Agents</span><div class="cc"><span class="cc-i"><span class="cc-g"><a class="noext" href="https://cursor.com/security" rel="noopener noreferrer">SOC 2<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span> <span class="cc-dt">Type II</span></span> <span class="cc-g"><a class="noext" href="https://cursor.com/security" rel="noopener noreferrer">ISO 27001:2022<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://cursor.com/security" rel="noopener noreferrer">ISO 42001:2023<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://docs.grok.com/build/agents-window/enterprise/baa" rel="noopener noreferrer" title="Only on Enterprise. only under Privacy Mode enabled and locked organization-wide">HIPAA BAA*<span class="vh"> (only on Enterprise. only under Privacy Mode enabled and locked organization-wide. marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance" rel="noopener noreferrer">DPA</a></span></span><span class="cc-rn">A restriction below.</span><span class="cc-d">Unverified after 2027-02-09</span></div></div></td>
+<td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">editor</span>, <span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span>, <a class="form-word" href="https://docs.grok.com/build/agents-window/cloud-agent" title="docs.grok.com/build/agents-window/cloud-agent, read 2026-10-22" rel="noopener noreferrer">hosted or cloud agent</a></td>
+<td class="sg" data-l="Read">read 2026-12-28</td>
+</tr>
+<tr class="rs chk y-soc2 y-iso27001 y-iso42001 y-hipaa_baa y-dpa"><td colspan="5" data-l="Restrictions"><p class="rs-i"><span class="rs-l">Restriction, Grok Build (formerly Cursor) and Grok Build Cloud Agents: zero retention (on Custom API keys (BYOK)).</span> Grok Build&#x27;s help page: the Zero Data Retention policy is not in effect if you utilize your own API keys. <a href="https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys" rel="noopener noreferrer">docs.grok.com</a>, Does Grok Build&#x27;s zero data retention policy apply when using my own API keys? Read 2026-12-28.</p></td></tr>
 <tr id="interface-kiro" class="chk y-hipaa">
 <td class="nm"><a class="src" href="../../products/kiro/">Kiro</a></td>
 <td>An editor that owns the editing surface and frames its workflow around specs rather than chat.</td>
@@ -574,13 +575,15 @@
 <p class="also-line"><a class="src" href="#orchestration-hermes-agent">hermes-agent</a> <span class="also-in">(listed under Agent frameworks and runtimes)</span>, <a class="src" href="#orchestration-letta-code">letta-code</a> <span class="also-in">(listed under Agent frameworks and runtimes)</span>, <a class="src" href="#orchestration-ruflo">ruflo</a> <span class="also-in">(listed under Agent frameworks and runtimes)</span></p>
 </div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-code-review">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-code-review">Code review</h2>
-<p class="lv-sub">Tools that review pull requests and code changes</p>
-<p class="lv-n">10 products</p>
-</div>
+<span class="lv-sub">Tools that review pull requests and code changes</span>
+<span class="lv-n">10 products</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-code-review-hosted">Hosted services and cloud agents</h3>
 <div class="tbl"><table class="lt">
@@ -601,6 +604,13 @@
 <td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td>
 <td class="sg" data-l="Read">read 2026-11-11</td>
 </tr>
+<tr id="code-review-bugbot" class="nc">
+<td class="nm"><a class="src" href="../../products/bugbot/">Bugbot</a></td>
+<td>A hosted AI reviewer that reads GitHub pull requests for logic bugs and proposes fixes.</td>
+<td class="cc-td" data-l="Compliance"><span class="cc-none">Not checked yet.</span></td>
+<td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td>
+<td class="sg" data-l="Read">read 2026-11-11</td>
+</tr>
 <tr id="code-review-claude-code-review" class="nc">
 <td class="nm"><a class="src" href="../../products/claude-code-review/">Claude Code Review</a></td>
 <td>A hosted review service in which Anthropic runs agents over GitHub pull requests, posting inline comments and a check run.</td>
@@ -614,13 +624,6 @@
 <td class="cc-td" data-l="Compliance"><span class="cc-none">Not checked yet.</span></td>
 <td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td>
 <td class="sg" data-l="Read">read 2026-10-22</td>
-</tr>
-<tr id="code-review-cursor-bugbot" class="nc">
-<td class="nm"><a class="src" href="../../products/cursor-bugbot/">Cursor Bugbot</a></td>
-<td>A hosted AI reviewer that reads GitHub pull requests for logic bugs and proposes fixes.</td>
-<td class="cc-td" data-l="Compliance"><span class="cc-none">Not checked yet.</span></td>
-<td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td>
-<td class="sg" data-l="Read">read 2026-11-11</td>
 </tr>
 <tr id="code-review-deepsource" class="nc">
 <td class="nm"><a class="src" href="../../products/deepsource/">DeepSource</a></td>
@@ -660,13 +663,15 @@
 </tbody>
 </table></div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-orchestration">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-orchestration">Agent frameworks and runtimes</h2>
-<p class="lv-sub">What runs multi-step work and picks up after a failure</p>
-<p class="lv-n">27 products, 13 also work here</p>
-</div>
+<span class="lv-sub">What runs multi-step work and picks up after a failure</span>
+<span class="lv-n">27 products, 13 also work here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-orchestration-command-line">Command-line tools</h3>
 <div class="tbl"><table class="lt">
@@ -904,16 +909,18 @@
 </table></div>
 <div class="also">
 <h3 id="l-orchestration-also">Products listed under another layer that also do this layer&#x27;s work</h3>
-<p class="also-line"><a class="src" href="#interface-amp">Amp</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-codex">Codex</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-cursor">Cursor</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-devin">Devin</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-factory-droid-cli">Factory (Droid CLI)</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-github-copilot">GitHub Copilot</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-jules">Jules</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-kiro">Kiro</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#gateway-perplexity">Perplexity</a> <span class="also-in">(listed under Model access and routing)</span>, <a class="src" href="#context-and-tools-browser-use">browser-use</a> <span class="also-in">(listed under Company knowledge for agents)</span>, <a class="src" href="#interface-monkeycode">MonkeyCode</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-nimbalyst">nimbalyst</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#gateway-plano">plano</a> <span class="also-in">(listed under Model access and routing)</span></p>
+<p class="also-line"><a class="src" href="#interface-amp">Amp</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-codex">Codex</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-devin">Devin</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-factory-droid-cli">Factory (Droid CLI)</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-github-copilot">GitHub Copilot</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-grok-build-formerly-cursor">Grok Build (formerly Cursor)</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-jules">Jules</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-kiro">Kiro</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#gateway-perplexity">Perplexity</a> <span class="also-in">(listed under Model access and routing)</span>, <a class="src" href="#context-and-tools-browser-use">browser-use</a> <span class="also-in">(listed under Company knowledge for agents)</span>, <a class="src" href="#interface-monkeycode">MonkeyCode</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-nimbalyst">nimbalyst</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#gateway-plano">plano</a> <span class="also-in">(listed under Model access and routing)</span></p>
 </div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-compute-and-isolation">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-compute-and-isolation">Sandboxes for agents</h2>
-<p class="lv-sub">A safe place for each run, not someone&#x27;s laptop</p>
-<p class="lv-n">9 products, 10 also work here</p>
-</div>
+<span class="lv-sub">A safe place for each run, not someone&#x27;s laptop</span>
+<span class="lv-n">11 products, 10 also work here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-compute-and-isolation-command-line">Command-line tools</h3>
 <div class="tbl"><table class="lt">
@@ -955,6 +962,13 @@
 <colgroup><col class="c-tool"><col class="c-what"><col class="c-cc"><col class="c-type"><col class="c-read"></colgroup>
 <thead><tr><th><span class="term" tabindex="0" data-term="layer-tool" aria-label="Tool: Links to the product&#x27;s own page, with everything recorded about it, each line with its source and the date we read it.">Tool<span class="tip" aria-hidden="true">Links to the product&#x27;s own page, with everything recorded about it, each line with its source and the date we read it.</span></span></th><th><span class="term" tabindex="0" data-term="layer-what" aria-label="What it is: One sentence of ours about the product, from the read named in the last column.">What it is<span class="tip" aria-hidden="true">One sentence of ours about the product, from the read named in the last column.</span></span></th><th><span class="term" tabindex="0" data-term="layer-compliance" aria-label="Compliance: What the vendor&#x27;s own pages say, item by item. The Key below the tables explains the marks.">Compliance<span class="tip" aria-hidden="true">What the vendor&#x27;s own pages say, item by item. The Key below the tables explains the marks.</span></span></th><th><span class="term" tabindex="0" data-term="layer-forms" aria-label="Forms: Every form the product comes in. A word that links goes to the page it rests on; a word with no link comes from our own list of products.">Forms<span class="tip" aria-hidden="true">Every form the product comes in. A word that links goes to the page it rests on; a word with no link comes from our own list of products.</span></span></th><th><span class="term" tabindex="0" data-term="layer-read" aria-label="Read: The day we read the vendor page the description came from, or the latest day we read one of the product&#x27;s pages.">Read<span class="tip" aria-hidden="true">The day we read the vendor page the description came from, or the latest day we read one of the product&#x27;s pages.</span></span></th></tr></thead>
 <tbody>
+<tr id="compute-and-isolation-browser-cloud" class="chk y-soc2 y-iso27001 y-iso27701 y-gdpr y-dpa">
+<td class="nm"><a class="src" href="../../products/browser-cloud/">Browser Cloud</a></td>
+<td>TestMu AI&#x27;s hosted browser service: an agent opens a remote Chrome session through an npm SDK and controls it through Selenium, Puppeteer or Playwright.</td>
+<td class="cc-td" data-l="Compliance"><div class="cc"><span class="cc-i"><span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">SOC 2<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span> <span class="cc-dt">Type II</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">ISO 27001:2022<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">ISO 27701:2019<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/testmu-gdpr-compliance/" rel="noopener noreferrer">GDPR<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/legal/sub-processor/" rel="noopener noreferrer">DPA<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span></span><span class="cc-d">Unverified after 2027-03-29</span></div></td>
+<td class="ty" data-l="Forms"><a class="form-word" href="https://www.testmuai.com/support/docs/browser-cloud-debugging/" title="www.testmuai.com/support/docs/browser-cloud-debugging, read 2026-12-29" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://www.testmuai.com/browser-cloud/agents.md" title="www.testmuai.com/browser-cloud/agents.md, read 2026-12-29" rel="noopener noreferrer">library</a></td>
+<td class="sg" data-l="Read">read 2026-12-29</td>
+</tr>
 <tr id="compute-and-isolation-daytona" class="chk y-soc2 y-iso27001">
 <td class="nm"><a class="src" href="../../products/daytona/">Daytona</a></td>
 <td>A hosted sandbox cloud for agent-run code, giving disposable, isolated workspaces on demand rather than a template-defined workspace a person provisions once.</td>
@@ -983,6 +997,13 @@
 <td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span>, <span class="form-word" title="from our list of products; no page was read for this form">library</span></td>
 <td class="sg" data-l="Read">read 2026-09-24</td>
 </tr>
+<tr id="compute-and-isolation-testmu-embody" class="chk y-soc2 y-iso27001 y-iso27701 y-gdpr y-dpa">
+<td class="nm"><a class="src" href="../../products/testmu-embody/">TestMu Embody</a></td>
+<td>TestMu AI&#x27;s hosted service that leases machines to an agent for a limited time: physical iPhones and Android handsets, emulated Android, simulated iOS, Macs and Linux desktops, reached through MCP, an SDK or a REST API.</td>
+<td class="cc-td" data-l="Compliance"><div class="cc"><span class="cc-i"><span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">SOC 2<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span> <span class="cc-dt">Type II</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">ISO 27001:2022<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">ISO 27701:2019<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/testmu-gdpr-compliance/" rel="noopener noreferrer">GDPR<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/legal/sub-processor/" rel="noopener noreferrer">DPA<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span></span><span class="cc-d">Unverified after 2027-03-29</span></div></td>
+<td class="ty" data-l="Forms"><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td>
+<td class="sg" data-l="Read">read 2026-12-29</td>
+</tr>
 <tr id="compute-and-isolation-cloudflare-sandboxes" class="nc">
 <td class="nm"><a class="src" href="../../products/cloudflare-sandboxes/">Cloudflare Sandboxes</a></td>
 <td>A hosted sandbox on Cloudflare Workers: an isolated place to run untrusted or generated code, in Containers or Dynamic Workers, with the controlling Worker deciding which application APIs, data and network the code can reach.</td>
@@ -1001,16 +1022,18 @@
 </table></div>
 <div class="also">
 <h3 id="l-compute-and-isolation-also">Products listed under another layer that also do this layer&#x27;s work</h3>
-<p class="also-line"><a class="src" href="#interface-amp">Amp</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#gateway-anthropic-api">Anthropic API</a> <span class="also-in">(listed under Model access and routing)</span>, <a class="src" href="#interface-codex">Codex</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-cursor">Cursor</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-devin">Devin</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-factory-droid-cli">Factory (Droid CLI)</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-github-copilot">GitHub Copilot</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-jules">Jules</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-kiro">Kiro</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-monkeycode">MonkeyCode</a> <span class="also-in">(listed under Coding agents and assistants)</span></p>
+<p class="also-line"><a class="src" href="#interface-amp">Amp</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#gateway-anthropic-api">Anthropic API</a> <span class="also-in">(listed under Model access and routing)</span>, <a class="src" href="#interface-codex">Codex</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-devin">Devin</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-factory-droid-cli">Factory (Droid CLI)</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-github-copilot">GitHub Copilot</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-grok-build-formerly-cursor">Grok Build (formerly Cursor)</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-jules">Jules</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-kiro">Kiro</a> <span class="also-in">(listed under Coding agents and assistants)</span>, <a class="src" href="#interface-monkeycode">MonkeyCode</a> <span class="also-in">(listed under Coding agents and assistants)</span></p>
 </div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-context-and-tools">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-context-and-tools">Company knowledge for agents</h2>
-<p class="lv-sub">Where agents get facts and reach your systems</p>
-<p class="lv-n">23 products, 9 also work here</p>
-</div>
+<span class="lv-sub">Where agents get facts and reach your systems</span>
+<span class="lv-n">23 products, 9 also work here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-context-and-tools-command-line">Command-line tools</h3>
 <div class="tbl"><table class="lt">
@@ -1206,13 +1229,15 @@
 <p class="also-line"><a class="src" href="#code-review-greptile">Greptile</a> <span class="also-in">(listed under Code review)</span>, <a class="src" href="#gateway-perplexity">Perplexity</a> <span class="also-in">(listed under Model access and routing)</span>, <a class="src" href="#author-ecc">ECC</a> <span class="also-in">(listed under Skills and specs)</span>, <a class="src" href="#orchestration-hermes-agent">hermes-agent</a> <span class="also-in">(listed under Agent frameworks and runtimes)</span>, <a class="src" href="#orchestration-langchain">langchain</a> <span class="also-in">(listed under Agent frameworks and runtimes)</span>, <a class="src" href="#orchestration-letta-code">letta-code</a> <span class="also-in">(listed under Agent frameworks and runtimes)</span>, <a class="src" href="#orchestration-ruflo">ruflo</a> <span class="also-in">(listed under Agent frameworks and runtimes)</span>, <a class="src" href="#register-and-version-truefoundry-agent-skills-registry">TrueFoundry Agent Skills Registry</a> <span class="also-in">(listed under Catalogs and registries)</span>, <a class="src" href="#interface-twinny">twinny</a> <span class="also-in">(listed under Coding agents and assistants)</span></p>
 </div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-author">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-author">Skills and specs</h2>
-<p class="lv-sub">The instructions agents follow</p>
-<p class="lv-n">14 products, 1 also works here</p>
-</div>
+<span class="lv-sub">The instructions agents follow</span>
+<span class="lv-n">14 products, 1 also works here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-author-command-line">Command-line tools</h3>
 <div class="tbl"><table class="lt">
@@ -1338,13 +1363,15 @@
 <p class="also-line"><a class="src" href="#gateway-caveman">caveman</a> <span class="also-in">(listed under Model access and routing)</span></p>
 </div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-gateway">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-gateway">Model access and routing</h2>
-<p class="lv-sub">One way in to many model providers</p>
-<p class="lv-n">18 products, 3 also work here</p>
-</div>
+<span class="lv-sub">One way in to many model providers</span>
+<span class="lv-n">18 products, 3 also work here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-gateway-hosted">Hosted services and cloud agents</h3>
 <div class="tbl"><table class="lt">
@@ -1495,13 +1522,15 @@
 <p class="also-line"><a class="src" href="#context-and-tools-fastmcp-gateway">FastMCP Gateway</a> <span class="also-in">(listed under Company knowledge for agents)</span>, <a class="src" href="#cross-cutting-pomerium">Pomerium</a> <span class="also-in">(listed under Security and secrets)</span>, <a class="src" href="#interface-twinny">twinny</a> <span class="also-in">(listed under Coding agents and assistants)</span></p>
 </div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-serving">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-serving">Model hosting</h2>
-<p class="lv-sub">Running models yourself, or buying inference</p>
-<p class="lv-n">19 products</p>
-</div>
+<span class="lv-sub">Running models yourself, or buying inference</span>
+<span class="lv-n">19 products</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-serving-command-line">Command-line tools</h3>
 <div class="tbl"><table class="lt">
@@ -1651,19 +1680,35 @@
 </tbody>
 </table></div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-evaluate">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-evaluate">Testing agent output</h2>
-<p class="lv-sub">Tracing, scoring and test runs</p>
-<p class="lv-n">10 products</p>
-</div>
+<span class="lv-sub">Tracing, scoring and test runs</span>
+<span class="lv-n">12 products</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-evaluate-command-line">Command-line tools</h3>
 <div class="tbl"><table class="lt">
 <colgroup><col class="c-tool"><col class="c-what"><col class="c-cc"><col class="c-type"><col class="c-read"></colgroup>
 <thead><tr><th><span class="term" tabindex="0" data-term="layer-tool" aria-label="Tool: Links to the product&#x27;s own page, with everything recorded about it, each line with its source and the date we read it.">Tool<span class="tip" aria-hidden="true">Links to the product&#x27;s own page, with everything recorded about it, each line with its source and the date we read it.</span></span></th><th><span class="term" tabindex="0" data-term="layer-what" aria-label="What it is: One sentence of ours about the product, from the read named in the last column.">What it is<span class="tip" aria-hidden="true">One sentence of ours about the product, from the read named in the last column.</span></span></th><th><span class="term" tabindex="0" data-term="layer-compliance" aria-label="Compliance: What the vendor&#x27;s own pages say, item by item. The Key below the tables explains the marks.">Compliance<span class="tip" aria-hidden="true">What the vendor&#x27;s own pages say, item by item. The Key below the tables explains the marks.</span></span></th><th><span class="term" tabindex="0" data-term="layer-forms" aria-label="Forms: Every form the product comes in. A word that links goes to the page it rests on; a word with no link comes from our own list of products.">Forms<span class="tip" aria-hidden="true">Every form the product comes in. A word that links goes to the page it rests on; a word with no link comes from our own list of products.</span></span></th><th><span class="term" tabindex="0" data-term="layer-read" aria-label="Read: The day we read the vendor page the description came from, or the latest day we read one of the product&#x27;s pages.">Read<span class="tip" aria-hidden="true">The day we read the vendor page the description came from, or the latest day we read one of the product&#x27;s pages.</span></span></th></tr></thead>
 <tbody>
+<tr id="evaluate-agent-assurance" class="chk y-soc2 y-iso27001 y-iso27701 y-gdpr y-dpa">
+<td class="nm"><a class="src" href="../../products/agent-assurance/">Agent Assurance</a></td>
+<td>TestMu AI&#x27;s Rook CLI is for testing your own agents: its pages say it reads what the agent changed, grades each criterion (Unable to Verify is one of the grades), and keeps the evidence.</td>
+<td class="cc-td" data-l="Compliance"><div class="cc"><span class="cc-i"><span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">SOC 2<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span> <span class="cc-dt">Type II</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">ISO 27001:2022<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">ISO 27701:2019<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/testmu-gdpr-compliance/" rel="noopener noreferrer">GDPR<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/legal/sub-processor/" rel="noopener noreferrer">DPA<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span></span><span class="cc-d">Unverified after 2027-03-29</span></div></td>
+<td class="ty" data-l="Forms"><a class="form-word" href="https://www.testmuai.com/support/docs/rook-installation/" title="www.testmuai.com/support/docs/rook-installation, read 2026-12-29" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://www.testmuai.com/pricing.md" title="www.testmuai.com/pricing.md, read 2026-12-29" rel="noopener noreferrer">hosted or cloud agent</a></td>
+<td class="sg" data-l="Read">read 2026-12-29</td>
+</tr>
+<tr id="evaluate-kane-cli" class="chk y-soc2 y-iso27001 y-iso27701 y-gdpr y-dpa">
+<td class="nm"><a class="src" href="../../products/kane-cli/">Kane CLI</a></td>
+<td>A testing agent from TestMu AI that runs in your terminal: a check is written as an ordinary English sentence, and its pages say it drives a browser or mobile app, reports pass or fail and leaves an evidence file. npm and Homebrew both install it.</td>
+<td class="cc-td" data-l="Compliance"><div class="cc"><span class="cc-i"><span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">SOC 2<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span> <span class="cc-dt">Type II</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">ISO 27001:2022<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/trust/security/" rel="noopener noreferrer">ISO 27701:2019<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/testmu-gdpr-compliance/" rel="noopener noreferrer">GDPR<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span> <span class="cc-g"><a class="noext" href="https://www.testmuai.com/legal/sub-processor/" rel="noopener noreferrer">DPA<span class="vh"> (marked †, explained in the key)</span></a><span aria-hidden="true">†</span></span></span><span class="cc-d">Unverified after 2027-03-29</span></div></td>
+<td class="ty" data-l="Forms"><a class="form-word" href="https://www.testmuai.com/docs/kane-cli-installation" title="www.testmuai.com/docs/kane-cli-installation, read 2026-12-29" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://www.testmuai.com/docs/kane-cli-remote-execution" title="www.testmuai.com/docs/kane-cli-remote-execution, read 2026-12-29" rel="noopener noreferrer">hosted service</a></td>
+<td class="sg" data-l="Read">read 2026-12-29</td>
+</tr>
 <tr id="evaluate-promptfoo" class="nc">
 <td class="nm"><a class="src" href="../../products/promptfoo/">promptfoo</a></td>
 <td>A config-driven CLI for testing prompts and agents against case sets, comparing model outputs, and red-teaming for vulnerabilities.</td>
@@ -1758,13 +1803,15 @@
 </tbody>
 </table></div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-register-and-version">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-register-and-version">Catalogs and registries</h2>
-<p class="lv-sub">Which agents and tools exist, and which version</p>
-<p class="lv-n">10 products, 2 also work here</p>
-</div>
+<span class="lv-sub">Which agents and tools exist, and which version</span>
+<span class="lv-n">10 products, 2 also work here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-register-and-version-servers-you-run">Servers you run, in a container or not</h3>
 <div class="tbl"><table class="lt">
@@ -1862,13 +1909,15 @@
 <p class="also-line"><a class="src" href="#context-and-tools-fastmcp-gateway">FastMCP Gateway</a> <span class="also-in">(listed under Company knowledge for agents)</span>, <a class="src" href="#evaluate-openlayer">Openlayer</a> <span class="also-in">(listed under Testing agent output)</span></p>
 </div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-publish-and-deliver">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-publish-and-deliver">Distribution to teams</h2>
-<p class="lv-sub">Getting skills and tools onto people&#x27;s machines</p>
-<p class="lv-n">3 products, 1 also works here</p>
-</div>
+<span class="lv-sub">Getting skills and tools onto people&#x27;s machines</span>
+<span class="lv-n">3 products, 1 also works here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-publish-and-deliver-command-line">Command-line tools</h3>
 <div class="tbl"><table class="lt">
@@ -1911,13 +1960,15 @@
 <p class="also-line"><a class="src" href="#author-ecc">ECC</a> <span class="also-in">(listed under Skills and specs)</span></p>
 </div>
 </div>
+</details>
 </div>
 <div class="lv-layer" role="group" aria-labelledby="l-cross-cutting">
-<div class="lv-head">
+<details class="lv-fold">
+<summary class="lv-head">
 <h2 id="l-cross-cutting">Security and secrets</h2>
-<p class="lv-sub">Credentials agents use without holding them</p>
-<p class="lv-n">12 products</p>
-</div>
+<span class="lv-sub">Credentials agents use without holding them</span>
+<span class="lv-n">12 products, 1 also works here</span>
+</summary>
 <div class="lv-body">
 <h3 id="l-cross-cutting-command-line">Command-line tools</h3>
 <div class="tbl"><table class="lt">
@@ -2031,7 +2082,12 @@
 </tr>
 </tbody>
 </table></div>
+<div class="also">
+<h3 id="l-cross-cutting-also">Products listed under another layer that also do this layer&#x27;s work</h3>
+<p class="also-line"><a class="src" href="#evaluate-agent-assurance">Agent Assurance</a> <span class="also-in">(listed under Testing agent output)</span></p>
 </div>
+</div>
+</details>
 </div>
 </div>
 <div class="matrix-key">
@@ -2085,9 +2141,22 @@
       if (b.top < n.top || b.bottom > n.bottom) { nav.scrollTop += b.top - n.top - (n.height - b.height) / 2; }
     }
   }
+  function reveal() {
+    var el = document.getElementById(window.location.hash.slice(1)), d, opened = false;
+    for (d = el; d; d = d.parentElement) {
+      if (d.tagName === "DETAILS" && !d.open) { d.open = true; opened = true; }
+    }
+    if (opened) { el.scrollIntoView(); }
+    mark();
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("a[href*='#']"), h = a ? a.getAttribute("href") : "";
+    if (a && h.slice(h.indexOf("#")) === window.location.hash) { reveal(); }
+  });
+  window.addEventListener("hashchange", reveal);
   window.addEventListener("scroll", mark, { passive: true });
   window.addEventListener("resize", mark);
-  mark();
+  reveal();
 })();
 </script>
 <div class="small-print">

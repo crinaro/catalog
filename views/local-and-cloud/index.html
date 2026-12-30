@@ -11,24 +11,23 @@
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../assets/site.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
-<div class="note-wrap">
-<a class="note-home" href="https://crinaro.ai/" aria-label="Crinaro.AI"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Crinaro">
-  <title>Crinaro.AI · horizontal</title>
-  <g transform="translate(10,4) scale(0.46)">
-    <path d="M52 132 L150 132 L212 86 L252 104 L320 38 L376 106 L416 84 L466 132 L568 132" fill="none" stroke="#1B5C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="212" cy="86" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="320" cy="38" r="13.65" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="416" cy="84" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  </g>
-  <text x="300" y="66" fill="#0B2545" font-family="Futura, 'Century Gothic', 'Avenir Next', Avenir, sans-serif" font-size="40" font-weight="500" letter-spacing="0.26em" dx="0 0 0 0 0 0 0 -5.20 -5.20 0">CRINARO<tspan fill="#1B5C46">.AI</tspan></text>
-</svg></a>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
 <h1>Hybrid model setups: how the pieces fit</h1>
 <p class="standfirst">A harness, a proxy and a model are separate pieces, and each can run in a different place. Which of them you need depends on how many models you want to reach and where those models run.</p>
-<p class="written">Rendered 2026-11-20</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="written">Rendered 2026-12-29</p>
 <figure class="figure panels-fig">
-<div class="panels">
+<div class="fig-panels">
 <svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" role="img" aria-labelledby="sc0-title sc0-desc">
 <title id="sc0-title">A product on your machine: where its models run</title>
 <desc id="sc0-desc">A diagram of a product that runs on your machine: an app, a command-line tool or an editor. Its models can run in the model maker&#x27;s own cloud, such as Anthropic&#x27;s or OpenAI&#x27;s own service; in a cloud provider&#x27;s model service, such as Amazon Bedrock, Microsoft Foundry or Google Vertex AI; on your machine; or in a container environment you run. An optional proxy or gateway can sit between the product and its models. For a model in a cloud, the compliance items are those of the company the model runs in, the model company or the cloud provider.</desc>

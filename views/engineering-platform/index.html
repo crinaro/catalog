@@ -11,22 +11,21 @@
 <meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../assets/site.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
-<div class="note-wrap">
-<a class="note-home" href="https://crinaro.ai/" aria-label="Crinaro.AI"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Crinaro">
-  <title>Crinaro.AI · horizontal</title>
-  <g transform="translate(10,4) scale(0.46)">
-    <path d="M52 132 L150 132 L212 86 L252 104 L320 38 L376 106 L416 84 L466 132 L568 132" fill="none" stroke="#1B5C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="212" cy="86" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="320" cy="38" r="13.65" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  <circle cx="416" cy="84" r="9.1" fill="#0B2545" stroke="#F2F6F8" stroke-width="4.55"/>
-  </g>
-  <text x="300" y="66" fill="#0B2545" font-family="Futura, 'Century Gothic', 'Avenir Next', Avenir, sans-serif" font-size="40" font-weight="500" letter-spacing="0.26em" dx="0 0 0 0 0 0 0 -5.20 -5.20 0">CRINARO<tspan fill="#1B5C46">.AI</tspan></text>
-</svg></a>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
 <h1>Governed engineering platform: requirements and options</h1>
-<p class="lead-note">These are the requirements for the environment for AI work that <a class="src" href="../why-an-environment/">the walkthrough</a> describes, for the work of people outside engineering as well as engineers.</p>
 <p class="standfirst">A reference pattern for a governed engineering platform: the requirements it has to meet, numbered, and for each part of the platform the cloud services, catalog products and parts built in-house that can fill it.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="lead-note">The requirements on this page are those for the environment for AI work that <a class="src" href="../why-an-environment/">the walkthrough</a> describes, for the work of people outside engineering as well as engineers.</p>
 <p>Use this page to look things up. A list of requirements says what a platform has to do; it does not say how to build one, in what order, or whether to.</p>
 <div class="pattern">
 <h2 id="protects">How the platform protects your data</h2>
@@ -808,7 +807,7 @@
 <p>Each product links its catalog page, which carries the readings behind it. A short note beside a product is this page&#x27;s own wording of how it fits that part, not the vendor&#x27;s.</p>
 <dl><dt>Structural</dt><dd>enforced outside the actor it constrains.</dd><dt>Policy</dt><dd>holds only while someone follows it.</dd><dt>Detective</dt><dd>finds a breach after it happens.</dd><dt>Open question</dt><dd>the requirement&#x27;s own source leaves it undecided.</dd><dt>Native</dt><dd>the cloud&#x27;s own service, named as the cloud names it, with the page it rests on.</dd><dt>Run it yourself</dt><dd>a catalog product you run in your own environment.</dd><dt>Hosted</dt><dd>a catalog product its vendor runs for you.</dd><dt>Built by the organization</dt><dd>a part no product fills, with the reason.</dd><dt>Runs on</dt><dd>the product page&#x27;s own fact, shown only where that page shows it.</dd><dt>Held back</dt><dd>a requirement or option no second reader has read, a cloud service with no recorded source, or a catalog product whose page carries no line a second reader has read. It is left off this page until it has one, so a requirement&#x27;s number is skipped in the tables and a step in a diagram may cite more than its panel lists.</dd></dl>
 </div>
-<p class="written">Rendered 2026-11-20</p>
+<p class="written">Rendered 2026-12-29</p>
 <h2>Attribution</h2>
 <div class="attribution">
 <p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: MicrosoftDocs/azure-ai-docs (license stated on <span data-host="learn.microsoft.com"><a href="https://github.com/MicrosoftDocs/azure-ai-docs" title="github.com/MicrosoftDocs/azure-ai-docs" rel="noopener noreferrer">this github.com page</a>, read 2026-09-25</span>). Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International</a>: docs.aws.amazon.com (license stated on <span data-host="docs.aws.amazon.com"><a href="https://aws.amazon.com/terms/" title="aws.amazon.com/terms" rel="noopener noreferrer">this aws.amazon.com page</a>, read 2026-09-26</span>). Our lines that summarize those pages are changed from the originals and are offered under Creative Commons Attribution-ShareAlike 4.0 International, not under the catalog's own license. Each license applies as its page states it. Our lines are summaries, not the publishers' text, and the publishers do not endorse them.</p>
