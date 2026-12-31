@@ -21,36 +21,79 @@
 <header class="hero">
 <div class="wrap">
 <h1>GitHub Copilot code review</h1>
-<p class="standfirst">A review feature of GitHub Copilot that reads pull requests on GitHub.com and in IDEs and suggests fixes.</p>
+<p class="standfirst">Has AI check code changes for problems and propose repairs that drop straight into your work.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-11; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Copilot code review is part of GitHub Copilot, GitHub&#x27;s AI assistant, and comes with every paid plan. Each review spends AI credits, the units used to charge for model work. It reads code in any language from several angles, gives feedback, and proposes changes that take a couple of clicks to apply. A review can be requested on GitHub.com, GitHub Mobile or Azure DevOps, and in editors such as VS Code, Visual Studio, Xcode and the JetBrains tools.</p>
+<p>You can also have local changes checked before committing them, with the /review command in Copilot&#x27;s command-line tool, app or editor. It works as an agent, studying the whole repository to understand a change before commenting.</p>
+<p class="claim-src">From <a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Context: the maker says looking across the whole repository makes reviews more specific and accurate. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+<li>On GitHub.com it can search related public repositories for places that rely on what you changed. This is in public preview, and organization users need preview features enabled. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+<li>Suggestions can be handed to the Copilot cloud agent, which opens a new pull request with the fixes applied; this is in public preview. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+<li>Organization members without a Copilot license can use it on GitHub.com if an owner or enterprise administrator on a Business or Enterprise plan enables it. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>GitHub estimates one review at $0.05 to $25 in AI credits, rising with effort level and pull request size; actual cost can fall outside that. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+<li>Agentic reviews also use GitHub Actions minutes, metered automation time, unless they run on your own self-hosted runners. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+<li>If an organization provides your Copilot, it must switch this on for reviews on GitHub.com and Mobile. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+<li>Where an organization has disabled GitHub-hosted runners, reviews still run, but in a reduced form. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+<li>People without a license cannot use it inside editors. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-code-review">Code review</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
-<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination.</li>
+<li><strong>Compliance</strong>: None marked from the pages read.</li>
+<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention and data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://github.com/trust-center" rel="noopener noreferrer">trust page, github.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>GitHub, documentation page</strong>, read December 31, 2026. The GitHub Docs page says that from April 24, 2026, GitHub may use interaction data from people on Copilot Free, Pro, Pro+, or Max plans to train AI models. It says those users can turn this off in their settings. It says data of Business and Enterprise customers is not used this way. It says students and teachers with free Copilot Pro are not affected. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies" rel="noopener noreferrer">docs.github.com</a>)</span></li>
+<li><strong>BleepingComputer, report</strong>, December 11, 2026. A BleepingComputer report of December 11, 2026 says GitHub raised its count to about 4,300 internal repositories copied in the May incident. It quotes GitHub as saying that data its customers host there was not affected. <span class="claim-src">(<a href="https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident" rel="noopener noreferrer">bleepingcomputer.com</a>)</span></li>
+<li><strong>Canadian Centre for Cyber Security, alert</strong>, May 29, 2026. The alert of May 29, 2026 says GitHub found on May 18 that someone had got into internal systems through an employee&#x27;s device. It says about 3,800 of GitHub&#x27;s internal repositories were copied out. It advises GitHub Enterprise Server customers to follow the vendor&#x27;s recommendations and says Enterprise Cloud customers need to do nothing. <span class="claim-src">(<a href="https://cyber.gc.ca/en/alerts-advisories/al26-013-security-incident-impacting-github-internal-repositories" rel="noopener noreferrer">cyber.gc.ca</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about GitHub; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.github.com/en/copilot/concepts/agents/code-review" title="docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page: code review</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-118" data-claim="wr-118">Reviews can happen on your computer or on GitHub&#x27;s side. <span class="claim-src">(<a href="https://docs.github.com/en/copilot/concepts/agents/code-review" rel="noopener noreferrer">docs.github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <h2>Attribution</h2>
 <div class="attribution">
 <p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: docs.github.com, by GitHub, Inc. (license stated on <span data-host="docs.github.com"><a href="https://github.com/github/docs" title="github.com/github/docs" rel="noopener noreferrer">this github.com page</a>, read 2026-09-27</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>

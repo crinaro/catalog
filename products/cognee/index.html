@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>cognee</h1>
-<p class="standfirst">An open-source Python library and CLI that builds persistent knowledge graphs and vector memory for AI agents, with operations to remember, recall, improve and forget content.</p>
+<p class="standfirst">Gives AI agents a memory that lasts between sessions, built from your documents, code and conversations.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A language model starts each request with no memory of earlier ones and no view of your documents, a hurdle for apps that must keep context. Cognee is a free, open-source memory platform that turns material into a knowledge graph, a linked map of facts, that you host. Developers use it so agents keep project context, past decisions and fixes from one run to the next.</p>
+<p>You install the Python package, then store material with a remember command and ask for it back with recall. It uses OpenAI by default, and also works with providers such as Anthropic, Gemini or a local Ollama model. It runs on your own computer or servers, and a managed version called Cognee Cloud also exists.</p>
+<p class="claim-src">From <a href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee" rel="noopener noreferrer">GitHub page: cognee</a>, <a href="https://docs.cognee.ai/getting-started/introduction" title="docs.cognee.ai/getting-started/introduction" rel="noopener noreferrer">cognee page: introduction</a>, <a href="https://docs.cognee.ai" title="docs.cognee.ai" rel="noopener noreferrer">cognee home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Its graph lets a search follow connections between things, as well as match similar wording. <span class="claim-src">(<a href="https://docs.cognee.ai/getting-started/introduction" title="docs.cognee.ai/getting-started/introduction" rel="noopener noreferrer">cognee page: introduction</a>)</span></li>
+<li>At the end of a session it can turn the questions, answers and corrections into lasting lessons. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee" rel="noopener noreferrer">GitHub page: cognee</a>)</span></li>
+<li>No model key is required to build and search memory: small models running on your processor do the work. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee" rel="noopener noreferrer">GitHub page: cognee</a>)</span></li>
+<li>It comes with integrations for tools such as Claude Code and Cursor, and an MCP server (a standard connector for AI agents). <span class="claim-src">(<a href="https://www.cognee.ai" title="www.cognee.ai" rel="noopener noreferrer">cognee home page (2)</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Generated answers, and images or audio that need a model to interpret them, require a model API key. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee" rel="noopener noreferrer">GitHub page: cognee</a>)</span></li>
+<li>The Python package needs version 3.10 to 3.14. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee" rel="noopener noreferrer">GitHub page: cognee</a>)</span></li>
+<li>The bundled small extraction model and the option to keep the graph in the Postgres database are both offered as demos. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee" rel="noopener noreferrer">GitHub page: cognee</a>)</span></li>
+<li>The version for phones and embedded devices is experimental and must be built from source code. <span class="claim-src">(<a href="https://docs.cognee.ai" title="docs.cognee.ai" rel="noopener noreferrer">cognee home page</a>)</span></li>
+<li>The maker&#x27;s privacy notice says it processes certain personal data through usage reporting (telemetry) from the open-source library. <span class="claim-src">(<a href="https://www.cognee.ai/privacy-notice" title="www.cognee.ai/privacy-notice" rel="noopener noreferrer">cognee page: privacy notice</a>)</span></li>
+<li>Cognee Cloud, the managed version, charges for use: its $0 and $99 monthly plans include $10 of usage to start, then cost $0.10 per million tokens (chunks of text). <span class="claim-src">(<a href="https://www.cognee.ai/pricing" title="www.cognee.ai/pricing" rel="noopener noreferrer">cognee page: pricing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">library</span>, <span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span>, <span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">server you run</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span>, <span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">the model company&#x27;s cloud</a> and <a class="form-word" href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee, read 2026-12-31" rel="noopener noreferrer">a cloud provider&#x27;s model service</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,46 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>topoteretes, CVE-2026-31231</strong>, September 15, 2026. The advisory says anyone on the network in default setups before 1.1.0, or a signed-in user from 1.1.0, could run code on the server through a notebook endpoint. topoteretes rates it Critical and lists 1.2.0 as patched. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee/security/advisories/GHSA-8pr4-p4c8-8gr9" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-58473</strong>, July 7, 2026. The advisory says an unauthenticated attacker could redirect all LLM operations across the instance to a server they control, exposing prompts, documents, and knowledge graph content from every user. GitHub rates it Critical and lists 1.5.0 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-49f7-whx5-4256" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>topoteretes, GHSA-f8ff-j5hq-jqc9</strong>, December 5, 2026. The advisory says by default a logged-in user who can read any dataset could open or overwrite server files and run code there through graph searches. topoteretes rates it High and lists 1.6.5 as patched. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee/security/advisories/GHSA-f8ff-j5hq-jqc9" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/topoteretes/cognee/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about topoteretes; the advisories published on GitHub for topoteretes/cognee, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee" rel="noopener noreferrer">GitHub page: cognee</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.cognee.ai" title="docs.cognee.ai" rel="noopener noreferrer">cognee home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.cognee.ai/getting-started/introduction" title="docs.cognee.ai/getting-started/introduction" rel="noopener noreferrer">cognee page: introduction</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/topoteretes/cognee" title="github.com/topoteretes/cognee" rel="noopener noreferrer">GitHub page: cognee</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://www.cognee.ai" title="www.cognee.ai" rel="noopener noreferrer">cognee home page (2)</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.cognee.ai/pricing" title="www.cognee.ai/pricing" rel="noopener noreferrer">cognee page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.cognee.ai/privacy-notice" title="www.cognee.ai/privacy-notice" rel="noopener noreferrer">cognee page: privacy notice</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-317" data-claim="wr-317">It installs as a Python package. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-318" data-claim="wr-318">A prebuilt API runs under Docker Compose. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-319" data-claim="wr-319">A managed Cognee Cloud exists. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-320" data-claim="wr-320">Without a key it uses small models on your processor. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-321" data-claim="wr-321">It can call Anthropic, Gemini and other providers. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-322" data-claim="wr-322">Azure OpenAI and Bedrock also work. <span class="claim-src">(<a href="https://github.com/topoteretes/cognee" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

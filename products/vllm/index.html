@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>vLLM</h1>
-<p class="standfirst">A Python library and server process that holds model weights in GPU memory and answers completion calls over an OpenAI-shaped API.</p>
+<p class="standfirst">Software for running large language models and serving them to other programs.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>vLLM is a library for running and serving large language models, which its project describes as fast and easy to use. On NVIDIA GPUs you can install it directly with pip, a Python package installer; the project recommends uv, a faster tool. You then start a server with a model. Programs send requests to that server: it follows Anthropic&#x27;s Messages API and offers a chat completion interface in the OpenAI style.</p>
+<p>One documented use is pointing Claude Code, Anthropic&#x27;s terminal coding tool, at vLLM, so your own model does the work instead of Anthropic&#x27;s service. People do this to keep a coding assistant local, to use open-weight models (ones you can download) or to test models of their own. It runs on NVIDIA, AMD and Intel GPUs, Google TPUs, Ascend chips and Apple Silicon Macs through vLLM-Metal. vLLM is open source. It began at UC Berkeley&#x27;s Sky Computing Lab and is now built by contributors from companies and academic institutions.</p>
+<p class="claim-src">From <a href="https://github.com/vllm-project/vllm" title="github.com/vllm-project/vllm" rel="noopener noreferrer">GitHub page: vllm</a>, <a href="https://docs.vllm.ai/en/latest/getting_started/quickstart.html" title="docs.vllm.ai/en/latest/getting_started/quickstart.html" rel="noopener noreferrer">vLLM page: quickstart</a>, <a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a>, <a href="https://docs.vllm.ai/en/latest/features/tool_calling/" title="docs.vllm.ai/en/latest/features/tool_calling" rel="noopener noreferrer">vLLM page: tool calling</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Any model it serves that handles tool calling properly can stand in for Claude models inside Claude Code. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a>)</span></li>
+<li>Its chat interface lets a program require that the model call a tool, or name which one, if the server was started with a tool parser (the part that reads the model&#x27;s calls). A program can also forbid tool calls. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/features/tool_calling/" title="docs.vllm.ai/en/latest/features/tool_calling" rel="noopener noreferrer">vLLM page: tool calling</a>)</span></li>
+<li>One command fetches precompiled GPU code, which can save several minutes at startup on newer NVIDIA cards. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/getting_started/quickstart.html" title="docs.vllm.ai/en/latest/getting_started/quickstart.html" rel="noopener noreferrer">vLLM page: quickstart</a>)</span></li>
+<li>Official Docker images (ready-packaged installs) are published, among them builds for AMD and Intel GPUs. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker" rel="noopener noreferrer">vLLM page: docker</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Using Claude Code takes a model that is good at calling tools; for some models you have to switch that on and choose the matching parser. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a>)</span></li>
+<li>By default the server does not ask callers for a password or key. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a>)</span></li>
+<li>Claude Code&#x27;s web search fails against it, because that tool runs on Anthropic&#x27;s servers; the guide suggests adding a search tool through MCP, a way to plug in outside tools. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a>)</span></li>
+<li>A request for zero output tokens, which Anthropic accepts to warm its cache, is rejected; ask for one token instead. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a>)</span></li>
+<li>Claude Code cannot be given a model name with a slash in it, which many names on Hugging Face (a public model hub) have. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a>)</span></li>
+<li>Its Docker images leave out some optional add-on packages to avoid licensing issues. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker" rel="noopener noreferrer">vLLM page: docker</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,9 +55,9 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Model server</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker, read 2026-10-22" rel="noopener noreferrer">model server</a>, <span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker, read 2026-10-24" rel="noopener noreferrer">A container environment you run</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker, read 2026-10-24" rel="noopener noreferrer">A container environment you run</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker, read 2026-10-22" rel="noopener noreferrer">model server</a>, <a class="form-word" href="https://github.com/vllm-project/vllm" title="github.com/vllm-project/vllm, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/vllm-project/vllm" title="github.com/vllm-project/vllm, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker, read 2026-10-24; docs.vllm.ai/en/latest/deployment/docker, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker, read 2026-10-24; docs.vllm.ai/en/latest/deployment/docker, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html, read 2026-10-21" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html, read 2026-10-22; settings: --served-model-name, --enable-auto-tool-choice, --tool-call-parser, ANTHROPIC_BASE_URL" rel="noopener noreferrer">How to set it up</a></td></tr>
 </table>
 </div>
@@ -75,14 +96,31 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>vllm-project, CVE-2026-48746</strong>, June 2, 2026. The advisory says an attacker could use vLLM&#x27;s OpenAI-compatible API without the configured key where the server is exposed to them with no standards-conforming web server in front. vllm-project rates it Critical and lists &gt;=0.22.0 as patched. <span class="claim-src">(<a href="https://github.com/vllm-project/vllm/security/advisories/GHSA-94f4-hr76-p5j6" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>vllm-project, CVE-2026-22778</strong>, February 2, 2026. The advisory says a crafted video URL sent to a server serving a video model could let an attacker run arbitrary commands on that host. vllm-project rates it Critical and lists 0.14.1 as patched. <span class="claim-src">(<a href="https://github.com/vllm-project/vllm/security/advisories/GHSA-4r2x-xpjr-7cvv" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>vllm-project, CVE-2025-47277</strong>, May 20, 2025. The advisory says the PyNcclPipe communication service could allow an attacker to gain full server control when crafted data is received in a deployment using the V0 engine. vllm-project rates it Critical and lists 0.8.5 as patched. <span class="claim-src">(<a href="https://github.com/vllm-project/vllm/security/advisories/GHSA-hjq4-87xh-g4fv" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/vllm-project/vllm/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about vllm-project; the advisories published on GitHub for vllm-project/vllm, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: osv.dev. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker" rel="noopener noreferrer">vLLM page: docker</a> <span class="claim-src">(read 2026-10-22, 2026-10-24)</span></li>
-<li><a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a> <span class="claim-src">(read 2026-10-21)</span></li>
-<li><a href="https://github.com/vllm-project/vllm" title="github.com/vllm-project/vllm" rel="noopener noreferrer">GitHub page: vllm</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.vllm.ai/en/latest/deployment/docker/" title="docs.vllm.ai/en/latest/deployment/docker" rel="noopener noreferrer">vLLM page: docker</a> <span class="claim-src">(read 2026-10-22, 2026-10-24, 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://docs.vllm.ai/en/latest/features/tool_calling/" title="docs.vllm.ai/en/latest/features/tool_calling" rel="noopener noreferrer">vLLM page: tool calling</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.vllm.ai/en/latest/getting_started/quickstart.html" title="docs.vllm.ai/en/latest/getting_started/quickstart.html" rel="noopener noreferrer">vLLM page: quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" title="docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">vLLM page: claude code</a> <span class="claim-src">(read 2026-10-21, 2026-12-30)</span></li>
+<li><a href="https://github.com/vllm-project/vllm" title="github.com/vllm-project/vllm" rel="noopener noreferrer">GitHub page: vllm</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-21 to 2026-10-24); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-21 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">A model on your machine</p>
 <ul>
 <li class="claim" id="c-h4-23" data-claim="h4-23">vLLM&#x27;s Claude Code page says that when Claude Code is pointed at a vLLM server, models of your own can serve as the backend in place of the Anthropic API. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/serving/integrations/claude_code.html" rel="noopener noreferrer">docs.vllm.ai page</a>, read 2026-10-21)</span></li>
@@ -94,6 +132,9 @@
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-11" data-claim="pl-11">vLLM&#x27;s deployment documentation says the project publishes an official Docker image meant for deployments. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/deployment/docker/" rel="noopener noreferrer">docs.vllm.ai page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-wr-340" data-claim="wr-340">It installs with Python packaging tools. <span class="claim-src">(<a href="https://github.com/vllm-project/vllm" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-341" data-claim="wr-341">The project publishes a Docker image. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/deployment/docker/" rel="noopener noreferrer">docs.vllm.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-342" data-claim="wr-342">That image serves models through an OpenAI-style server. <span class="claim-src">(<a href="https://docs.vllm.ai/en/latest/deployment/docker/" rel="noopener noreferrer">docs.vllm.ai page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

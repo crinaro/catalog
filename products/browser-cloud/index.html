@@ -21,12 +21,32 @@
 <header class="hero">
 <div class="wrap">
 <h1>Browser Cloud</h1>
-<p class="standfirst">TestMu AI&#x27;s hosted browser service: an agent opens a remote Chrome session through an npm SDK and controls it through Selenium, Puppeteer or Playwright.</p>
+<p class="standfirst">Gives an AI agent a real Chrome browser on a remote server, which it controls from your code.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-12-29; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An agent that scrapes pages or tests a web app needs a browser, and keeping browsers running is a chore of its own. Browser Cloud is the answer from TestMu AI, formerly LambdaTest: a cloud browser made for AI agents. Developers install its code library (SDK) from npm, the JavaScript package store, add their credentials, and steer Chrome with Playwright, Puppeteer or Selenium, three browser automation tools.</p>
+<p>Typical jobs are filling in a form, reading a dashboard, downloading a report, or walking through a change on a preview link and sending back screenshots. Each session is recorded, with video replay, console output and network traffic to look over afterward. It is priced by parallel session, meaning how many browsers run at once. A free plan allows two sessions at a time and 100 minutes of automation in all.</p>
+<p class="claim-src">From <a href="https://www.testmuai.com/browser-cloud/" title="www.testmuai.com/browser-cloud" rel="noopener noreferrer">testmuai.com page: browser cloud</a>, <a href="https://www.testmuai.com/support/docs/what-is-browser-cloud/" title="www.testmuai.com/support/docs/what-is-browser-cloud" rel="noopener noreferrer">testmuai.com page: what is browser cloud</a>, <a href="https://www.testmuai.com/pricing.md" title="www.testmuai.com/pricing.md" rel="noopener noreferrer">testmuai.com page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Sign-ins, cookies and stored site data can carry from one run to the next. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/what-is-browser-cloud/" title="www.testmuai.com/support/docs/what-is-browser-cloud" rel="noopener noreferrer">testmuai.com page: what is browser cloud</a>)</span></li>
+<li>A built-in tunnel lets the cloud browser open sites on your machine, test servers and internal pages without putting them on the public internet. <span class="claim-src">(<a href="https://www.testmuai.com/browser-cloud/" title="www.testmuai.com/browser-cloud" rel="noopener noreferrer">testmuai.com page: browser cloud</a>)</span></li>
+<li>It includes ad blocking, solving of are-you-human puzzles and masking of the traits sites use to fingerprint a browser. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/what-is-browser-cloud/" title="www.testmuai.com/support/docs/what-is-browser-cloud" rel="noopener noreferrer">testmuai.com page: what is browser cloud</a>)</span></li>
+<li>Each session is an isolated browser with its own cookies and storage, so sessions do not interfere. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/browser-cloud-sessions-overview/" title="www.testmuai.com/support/docs/browser-cloud-sessions-overview" rel="noopener noreferrer">testmuai.com page: browser cloud sessions overview</a>)</span></li>
+<li>It can move files to and from your machine, load Chrome extensions, and host Stagehand 3, a browser automation framework. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/what-is-browser-cloud/" title="www.testmuai.com/support/docs/what-is-browser-cloud" rel="noopener noreferrer">testmuai.com page: what is browser cloud</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>By default a session is cut off after 5 minutes, whether or not the agent has finished. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/browser-cloud-session-lifecycle/" title="www.testmuai.com/support/docs/browser-cloud-session-lifecycle" rel="noopener noreferrer">testmuai.com page: browser cloud session lifecycle</a>)</span></li>
+<li>The maker says not to lean on that timeout: your code should close its sessions itself, including when it crashes. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/browser-cloud-session-lifecycle/" title="www.testmuai.com/support/docs/browser-cloud-session-lifecycle" rel="noopener noreferrer">testmuai.com page: browser cloud session lifecycle</a>)</span></li>
+<li>Your machine needs Node.js 16 or newer. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/browser-cloud-sdk-setup/" title="www.testmuai.com/support/docs/browser-cloud-sdk-setup" rel="noopener noreferrer">testmuai.com page: browser cloud sdk setup</a>)</span></li>
+<li>Stealth Mode, an option that masks browser traits and blocks ads, lowers the chance of being blocked; TestMu makes no promise that a session will pass undetected. <span class="claim-src">(<a href="https://www.testmuai.com/browser-cloud/" title="www.testmuai.com/browser-cloud" rel="noopener noreferrer">testmuai.com page: browser cloud</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -50,11 +70,20 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about TestMu AI; the advisories published on GitHub for LambdaTest/browser-cloud-skills, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: upguard.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.testmuai.com/browser-cloud/" title="www.testmuai.com/browser-cloud" rel="noopener noreferrer">testmuai.com page: browser cloud</a> <span class="claim-src">(read 2026-12-29)</span></li>
+<li><a href="https://www.testmuai.com/browser-cloud/" title="www.testmuai.com/browser-cloud" rel="noopener noreferrer">testmuai.com page: browser cloud</a> <span class="claim-src">(read 2026-12-29, 2026-12-30)</span></li>
 <li><a href="https://www.testmuai.com/browser-cloud/agents.md" title="www.testmuai.com/browser-cloud/agents.md" rel="noopener noreferrer">testmuai.com page: agents</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/pricing.md" title="www.testmuai.com/pricing.md" rel="noopener noreferrer">testmuai.com page: pricing</a> <span class="claim-src">(read 2026-12-29)</span></li>
+<li><a href="https://www.testmuai.com/pricing.md" title="www.testmuai.com/pricing.md" rel="noopener noreferrer">testmuai.com page: pricing</a> <span class="claim-src">(read 2026-12-29, 2026-12-30)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-api-reference/" title="www.testmuai.com/support/docs/browser-cloud-api-reference" rel="noopener noreferrer">testmuai.com page: browser cloud api reference</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-browser-use/" title="www.testmuai.com/support/docs/browser-cloud-browser-use" rel="noopener noreferrer">testmuai.com page: browser cloud browser use</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-debugging/" title="www.testmuai.com/support/docs/browser-cloud-debugging" rel="noopener noreferrer">testmuai.com page: browser cloud debugging</a> <span class="claim-src">(read 2026-12-29)</span></li>
@@ -62,14 +91,16 @@
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-playwright-cli-mcp/" title="www.testmuai.com/support/docs/browser-cloud-playwright-cli-mcp" rel="noopener noreferrer">testmuai.com page: browser cloud playwright cli mcp</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-profiles/" title="www.testmuai.com/support/docs/browser-cloud-profiles" rel="noopener noreferrer">testmuai.com page: browser cloud profiles</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-quick-actions/" title="www.testmuai.com/support/docs/browser-cloud-quick-actions" rel="noopener noreferrer">testmuai.com page: browser cloud quick actions</a> <span class="claim-src">(read 2026-12-29)</span></li>
+<li><a href="https://www.testmuai.com/support/docs/browser-cloud-sdk-setup/" title="www.testmuai.com/support/docs/browser-cloud-sdk-setup" rel="noopener noreferrer">testmuai.com page: browser cloud sdk setup</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-session-configuration/" title="www.testmuai.com/support/docs/browser-cloud-session-configuration" rel="noopener noreferrer">testmuai.com page: browser cloud session configuration</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/support/docs/browser-cloud-session-lifecycle/" title="www.testmuai.com/support/docs/browser-cloud-session-lifecycle" rel="noopener noreferrer">testmuai.com page: browser cloud session lifecycle</a> <span class="claim-src">(read 2026-12-29)</span></li>
+<li><a href="https://www.testmuai.com/support/docs/browser-cloud-session-lifecycle/" title="www.testmuai.com/support/docs/browser-cloud-session-lifecycle" rel="noopener noreferrer">testmuai.com page: browser cloud session lifecycle</a> <span class="claim-src">(read 2026-12-29, 2026-12-30)</span></li>
+<li><a href="https://www.testmuai.com/support/docs/browser-cloud-sessions-overview/" title="www.testmuai.com/support/docs/browser-cloud-sessions-overview" rel="noopener noreferrer">testmuai.com page: browser cloud sessions overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-stealth/" title="www.testmuai.com/support/docs/browser-cloud-stealth" rel="noopener noreferrer">testmuai.com page: browser cloud stealth</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/browser-cloud-tunnel/" title="www.testmuai.com/support/docs/browser-cloud-tunnel" rel="noopener noreferrer">testmuai.com page: browser cloud tunnel</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/connect-to-session/" title="www.testmuai.com/support/docs/connect-to-session" rel="noopener noreferrer">testmuai.com page: connect to session</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/data-retention-policy/" title="www.testmuai.com/support/docs/data-retention-policy" rel="noopener noreferrer">testmuai.com page: data retention policy</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/shared-cloud-usage/" title="www.testmuai.com/support/docs/shared-cloud-usage" rel="noopener noreferrer">testmuai.com page: shared cloud usage</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/support/docs/what-is-browser-cloud/" title="www.testmuai.com/support/docs/what-is-browser-cloud" rel="noopener noreferrer">testmuai.com page: what is browser cloud</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://www.testmuai.com/support/docs/what-is-browser-cloud/" title="www.testmuai.com/support/docs/what-is-browser-cloud" rel="noopener noreferrer">testmuai.com page: what is browser cloud</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-29; confirm on the vendor&#x27;s page.</p>

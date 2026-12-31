@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PR-Agent · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="PR-Agent">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/pr-agent/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>PR-Agent</h1>
+<p class="standfirst">Describes and reviews pull requests (proposed code changes) using an AI model you choose.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An AI agent, open source, for pull requests (code changes waiting to be merged): it describes them, reviews them and suggests improvements. Qodo built it and has donated it to the open-source community, which now maintains it. It is separate from Qodo&#x27;s own review product. It aims at a familiar chore: reviewing takes time, and the longer a change is, the less feedback it tends to get. It tries to help both the person who wrote the change and whoever checks it.</p>
+<p>You call it with a comment such as /review, from CI (the system that builds and tests code automatically), through a webhook (a message your code host sends), or from a terminal. To start, the maker suggests a GitHub Action, a small workflow file in your repository. Reviewing from a terminal takes an OpenAI key and a GitHub token (an access key for programs). It works with GitHub, GitLab, Bitbucket, Gitea and Azure DevOps, services where teams keep code.</p>
+<p class="claim-src">From <a href="https://docs.pr-agent.ai/" title="docs.pr-agent.ai" rel="noopener noreferrer">pr-agent home page</a>, <a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">pr-agent page: faq</a>, <a href="https://github.com/The-PR-Agent/pr-agent" title="github.com/The-PR-Agent/pr-agent" rel="noopener noreferrer">GitHub page: pr-agent</a>, <a href="https://docs.pr-agent.ai/installation/" title="docs.pr-agent.ai/installation" rel="noopener noreferrer">pr-agent page: installation</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The maker says its code suggestions are very likely to catch mistakes in a change and are worth 30 to 60 seconds, even when some miss. <span class="claim-src">(<a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">pr-agent page: faq</a>)</span></li>
+<li>Tries to keep noise down: two structured automatic commands, at most 6 review findings by default, and the file-by-file walkthrough folded shut. <span class="claim-src">(<a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">pr-agent page: faq</a>)</span></li>
+<li>Fits large file changes to the model&#x27;s size limit (counted in tokens, chunks of text), adapting as needed. <span class="claim-src">(<a href="https://docs.pr-agent.ai/overview/supported_platforms/" title="docs.pr-agent.ai/overview/supported_platforms" rel="noopener noreferrer">pr-agent page: supported platforms</a>)</span></li>
+<li>Configurable, so a team can shape the feedback to its own needs. <span class="claim-src">(<a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">pr-agent page: faq</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It is meant to help human review, not to replace it, and the maker says to check each suggestion critically. <span class="claim-src">(<a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">pr-agent page: faq</a>)</span></li>
+<li>It does not approve pull requests by default. Whoever hosts it can switch approval on, for GitHub or GitLab only, when set checks pass; it never merges. <span class="claim-src">(<a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">pr-agent page: faq</a>)</span></li>
+<li>Hosting it yourself sends code to the model provider you configure. How that code is stored or used for training depends on the provider and your setup. <span class="claim-src">(<a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">pr-agent page: faq</a>)</span></li>
+<li>By default the GitHub App and the GitLab webhook skip draft pull requests. <span class="claim-src">(<a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">pr-agent page: faq</a>)</span></li>
+<li>On Azure Pipelines, a pull request comment cannot start it. <span class="claim-src">(<a href="https://docs.pr-agent.ai/installation/azure/" title="docs.pr-agent.ai/installation/azure" rel="noopener noreferrer">pr-agent page: azure</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-code-review">Code review</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.pr-agent.ai/" title="docs.pr-agent.ai, read 2026-12-30" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://docs.pr-agent.ai/" title="docs.pr-agent.ai, read 2026-12-30" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/The-PR-Agent/pr-agent" title="github.com/The-PR-Agent/pr-agent, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://docs.pr-agent.ai/installation/locally/" title="docs.pr-agent.ai/installation/locally, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/The-PR-Agent/pr-agent" title="github.com/The-PR-Agent/pr-agent, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://github.com/The-PR-Agent/pr-agent" title="github.com/The-PR-Agent/pr-agent, read 2026-12-31" rel="noopener noreferrer">the model company&#x27;s cloud</a> and <a class="form-word" href="https://github.com/The-PR-Agent/pr-agent" title="github.com/The-PR-Agent/pr-agent, read 2026-12-31" rel="noopener noreferrer">a cloud provider&#x27;s model service</a></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about The-PR-Agent; the advisories published on GitHub for The-PR-Agent/pr-agent, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: media.ccc.de. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://docs.pr-agent.ai/" title="docs.pr-agent.ai" rel="noopener noreferrer">PR-Agent home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.pr-agent.ai/faq/" title="docs.pr-agent.ai/faq" rel="noopener noreferrer">PR-Agent page: faq</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.pr-agent.ai/installation/" title="docs.pr-agent.ai/installation" rel="noopener noreferrer">PR-Agent page: installation</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.pr-agent.ai/installation/azure/" title="docs.pr-agent.ai/installation/azure" rel="noopener noreferrer">PR-Agent page: azure</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.pr-agent.ai/installation/locally/" title="docs.pr-agent.ai/installation/locally" rel="noopener noreferrer">PR-Agent page: locally</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.pr-agent.ai/overview/supported_platforms/" title="docs.pr-agent.ai/overview/supported_platforms" rel="noopener noreferrer">PR-Agent page: supported platforms</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/The-PR-Agent/pr-agent" title="github.com/The-PR-Agent/pr-agent" rel="noopener noreferrer">GitHub page: pr-agent</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-309" data-claim="wr-309">You can run it locally against your own repository. <span class="claim-src">(<a href="https://github.com/The-PR-Agent/pr-agent" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-310" data-claim="wr-310">Commands can run straight from the published container image. <span class="claim-src">(<a href="https://docs.pr-agent.ai/installation/locally/" rel="noopener noreferrer">docs.pr-agent.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-311" data-claim="wr-311">Supported models include major makers, cloud services and local Ollama. <span class="claim-src">(<a href="https://github.com/The-PR-Agent/pr-agent" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

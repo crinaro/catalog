@@ -21,19 +21,39 @@
 <header class="hero">
 <div class="wrap">
 <h1>Together AI</h1>
-<p class="standfirst">A hosted inference API for open-weight models, with serving, fine-tuning and, per its own marketing, training infrastructure for teams that do not want to run vLLM or similar themselves.</p>
+<p class="standfirst">Runs and customizes open AI models in the cloud for teams building with them.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A hosted cloud platform for running, training and serving open-weight models (models whose trained files are published), covering chat, vision, code, voice and more. It is a paid service: serverless inference is priced by usage and model size, GPUs per hour, and fine-tuning by tokens (units of text) processed. With serverless inference you call models on demand, without managing servers. Most teams start there and move to dedicated endpoints, capacity of their own, as they grow.</p>
+<p>Fine-tuning turns open models such as Kimi, GLM or Qwen into custom models you own. You write the training loop and Together runs the infrastructure. It also offers GPU clusters, code sandboxes (isolated places to run code) and managed storage. You sign up with Google, GitHub or single sign-on, your company&#x27;s shared login.</p>
+<p class="claim-src">From <a href="https://www.together.ai/pricing" title="www.together.ai/pricing" rel="noopener noreferrer">Together AI page: pricing</a>, <a href="https://docs.together.ai/intro" title="docs.together.ai/intro" rel="noopener noreferrer">Together AI page: intro</a>, <a href="https://www.together.ai" title="www.together.ai" rel="noopener noreferrer">Together AI home page (2)</a>, <a href="https://api.together.ai/" title="api.together.ai" rel="noopener noreferrer">Together AI home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Open-source models on demand, with no infrastructure to manage and no long-term commitments. <span class="claim-src">(<a href="https://www.together.ai" title="www.together.ai" rel="noopener noreferrer">Together AI home page (2)</a>)</span></li>
+<li>Large workloads can be processed asynchronously, in the background, and it states a scale of 30 billion tokens per model. <span class="claim-src">(<a href="https://www.together.ai" title="www.together.ai" rel="noopener noreferrer">Together AI home page (2)</a>)</span></li>
+<li>Reserved throughput comes with token-based pricing and a 99% uptime promise written into a service agreement. <span class="claim-src">(<a href="https://www.together.ai" title="www.together.ai" rel="noopener noreferrer">Together AI home page (2)</a>)</span></li>
+<li>Its object storage and parallel filesystems charge nothing for moving data out. <span class="claim-src">(<a href="https://www.together.ai" title="www.together.ai" rel="noopener noreferrer">Together AI home page (2)</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Costs vary with use: serverless by tokens and model size; fine-tuning by training data tokens times the number of passes, plus any evaluation data, with a minimum charge per job that depends on the model. <span class="claim-src">(<a href="https://docs.together.ai/intro" title="docs.together.ai/intro" rel="noopener noreferrer">Together AI page: intro</a>, <a href="https://www.together.ai/pricing" title="www.together.ai/pricing" rel="noopener noreferrer">Together AI page: pricing</a>)</span></li>
+<li>Where prices depend on resolution or duration, the pricing page shows the lowest setting. <span class="claim-src">(<a href="https://www.together.ai/pricing" title="www.together.ai/pricing" rel="noopener noreferrer">Together AI page: pricing</a>)</span></li>
+<li>The savings estimates for reserved capacity assume it runs around the clock. <span class="claim-src">(<a href="https://www.together.ai/pricing" title="www.together.ai/pricing" rel="noopener noreferrer">Together AI page: pricing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">model server</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://www.together.ai" title="www.together.ai, read 2026-12-31" rel="noopener noreferrer">model server</a>, <a class="form-word" href="https://www.together.ai" title="www.together.ai, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://www.together.ai" title="www.together.ai, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://www.together.ai" title="www.together.ai, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a></td></tr>
 </table>
 </div>
 
@@ -41,16 +61,39 @@
 <div class="compliance">
 <ul>
 <li><strong>Compliance</strong>: SOC 2 Type II; ISO/IEC 27001:2022; DPA.</li>
-<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; default retention and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
-<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-plan-specific" aria-label="Only on some plans or options: Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.">only on some plans or options<span class="tip" aria-hidden="true">Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.</span></span> (Enterprise, Dedicated).</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26: <a href="https://trust.together.ai/" rel="noopener noreferrer">trust page, trust.together.ai</a>.</li>
+<li><strong>Data</strong>: Training use, default retention and zero-retention option <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://trust.together.ai/" rel="noopener noreferrer">trust page, trust.together.ai</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Together AI, notice</strong>, November 21, 2026. The notice of November 21, 2026 says an outsider downloaded stored samples of prompts customers sent in June and July 2026 to its serverless service after a repository credential was exposed publicly. The notice says zero data retention is now the default for new accounts. <span class="claim-src">(<a href="https://together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026" rel="noopener noreferrer">together.ai</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Together AI; the advisories published on GitHub for togethercomputer/together-python, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.together.ai" title="www.together.ai" rel="noopener noreferrer">Together AI home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://api.together.ai/" title="api.together.ai" rel="noopener noreferrer">Together AI home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.together.ai/intro" title="docs.together.ai/intro" rel="noopener noreferrer">Together AI page: intro</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.together.ai" title="www.together.ai" rel="noopener noreferrer">Together AI home page (2)</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://www.together.ai/pricing" title="www.together.ai/pricing" rel="noopener noreferrer">Together AI page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-315" data-claim="wr-315">Open models run on demand without you operating any servers. <span class="claim-src">(<a href="https://www.together.ai" rel="noopener noreferrer">www.together.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-316" data-claim="wr-316">Models run on the company&#x27;s own platform. <span class="claim-src">(<a href="https://www.together.ai" rel="noopener noreferrer">www.together.ai page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

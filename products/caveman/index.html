@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>caveman</h1>
-<p class="standfirst">A repository of three parts, per its README: a skill telling a coding agent to write tersely, a local proxy shrinking tool output, logs and diffs before they reach the model provider, and middleware for an application&#x27;s model calls.</p>
+<p class="standfirst">Makes an AI coding agent write less and read less, to cut what you spend on tokens.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README and the project&#x27;s GitHub description, as of 2026-10-02.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A coding agent spends tokens, the units AI models count text in, both on its answers and on long output it reads, such as logs. Caveman, from Julius Brussee, is a free open-source add-on under the Apache 2.0 license that shrinks both. It works with Claude Code, Codex, Gemini CLI, OpenCode and more than 30 others.</p>
+<p>One npx command installs it, finds your agents and logins, and shows what it will change. Its skills need Node.js 18 or newer and its runtime 22.13. It comes in six parts, called rocks, each with its own switch: shorter answers, trimmed input, automatic model choice, saved scripts, waste fixes and compressed web pages. It runs on your own machine, with your keys or your Claude Pro or Max login. Only Auto, the part that chooses a model and effort level, needs an account, and that account is free.</p>
+<p class="claim-src">From <a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Trimming logs, code and test output before the model reads them made sessions 42.9% cheaper across 32 coding and operations tasks on Sonnet 5.5, all passed. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+<li>Answers get shorter while code stays exact, and security warnings and irreversible actions still get full sentences. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+<li>Outside studies back the terse style: Adobe Research measured cost cuts of 1.4 to 2.4 times per model, and JetBrains found no measurable quality loss on 86 coding tasks. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The terse style adds little over just asking for concise answers: 3% at the median in the maker&#x27;s small test, or 35% in its stronger ultracave mode. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+<li>The reading savings come from a controlled test with one run per task, not from real billing. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+<li>The newest trimming method, trim-2, does not yet work on Bedrock or Vertex, Amazon&#x27;s and Google&#x27;s model services. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+<li>The command-line tool sends usage statistics by default, such as commands run, token counts, operating system and IP address, though not your prompts or code. You can turn this off. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+<li>With Auto selected on a signed-in account, your latest requests, attached files and part of the last reply go to Caveman&#x27;s cloud, which may keep them on the free plan. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+<li>Blocks, the part that saves and reruns scripts, is a pre-release, handles only Python and has no sandbox. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a> (main layer), <a class="src" href="../../views/by-layer/#l-author">Skills and specs</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span>, <span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span>, <span class="form-word" title="from our list of products; no page was read for this form">gateway</span></td></tr>
+<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span>, <a class="form-word" href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a>, <a class="form-word" href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman, read 2026-12-31" rel="noopener noreferrer">gateway</a>, <a class="form-word" href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman, read 2026-12-31; github.com/JuliusBrussee/caveman, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,29 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about JuliusBrussee; the advisories published on GitHub for JuliusBrussee/caveman, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: clawhub.ai. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/JuliusBrussee/caveman" title="github.com/JuliusBrussee/caveman" rel="noopener noreferrer">GitHub page: caveman</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-164" data-claim="wr-164">A command-line package is run with npx. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-165" data-claim="wr-165">The tool operates locally using your own keys and login. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-166" data-claim="wr-166">A small bundled model trims tool output on your computer. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-369" data-claim="wr-369">Its proxy has deployment files for Kubernetes and Amazon ECS, using a signed image. <span class="claim-src">(<a href="https://github.com/JuliusBrussee/caveman" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

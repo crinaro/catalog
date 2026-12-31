@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Agent Assurance</h1>
-<p class="standfirst">TestMu AI&#x27;s Rook CLI is for testing your own agents: its pages say it reads what the agent changed, grades each criterion (Unable to Verify is one of the grades), and keeps the evidence.</p>
+<p class="standfirst">Checks what your own AI agent actually did during a test, using evidence beyond its own report.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-12-29; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An agent can report that a refund was issued when the step that issues it never ran. Testing the reply alone misses that. TestMu AI sells Agent Assurance for this problem. Its command-line tool, Rook, runs your agent, looks at what changed and grades each requirement: passed, failed or impossible to confirm. Its documentation speaks to testers and coding agents weighing whether the tool suits them. It covers agents that write code, run workflows, handle back-office work or act in groups.</p>
+<p>You install it through npm or Homebrew, two common software installers, open your project with it, and have it read the code to find the agent. You then write test scenarios, including hostile ones, and run the real agent through a connection you review. Results come with the evidence behind them, such as saved tool calls and files, and a quoted line for each grade. It runs on your computer or a build server, on macOS, Linux or Windows x64.</p>
+<p class="claim-src">From <a href="https://www.testmuai.com/support/docs/agent-assurance-overview/" title="www.testmuai.com/support/docs/agent-assurance-overview" rel="noopener noreferrer">testmuai.com page: agent assurance overview</a>, <a href="https://www.testmuai.com/support/docs/agent-assurance-technical-security/" title="www.testmuai.com/support/docs/agent-assurance-technical-security" rel="noopener noreferrer">testmuai.com page: agent assurance technical security</a>, <a href="https://www.testmuai.com/agent-assurance/" title="www.testmuai.com/agent-assurance" rel="noopener noreferrer">testmuai.com page: agent assurance</a>, <a href="https://www.testmuai.com/agent-security/" title="www.testmuai.com/agent-security" rel="noopener noreferrer">testmuai.com page: agent security</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Verdicts you can check: each grade quotes the line of evidence the judge relied on. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/agent-assurance-overview/" title="www.testmuai.com/support/docs/agent-assurance-overview" rel="noopener noreferrer">testmuai.com page: agent assurance overview</a>)</span></li>
+<li>It separates doubt from failure: an expected action that was never seen is marked Unable to Verify instead of Fail, and the command&#x27;s exit code stays 0. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/agent-assurance-overview/" title="www.testmuai.com/support/docs/agent-assurance-overview" rel="noopener noreferrer">testmuai.com page: agent assurance overview</a>, <a href="https://www.testmuai.com/support/docs/agent-assurance-quickstart/" title="www.testmuai.com/support/docs/agent-assurance-quickstart" rel="noopener noreferrer">testmuai.com page: agent assurance quickstart</a>)</span></li>
+<li>Broad scenarios: five categories of functional tests and nine of hostile ones, the latter drawn from 25 attack patterns. <span class="claim-src">(<a href="https://www.testmuai.com/agent-assurance/" title="www.testmuai.com/agent-assurance" rel="noopener noreferrer">testmuai.com page: agent assurance</a>)</span></li>
+<li>Fits automated builds, with ready-made setups for Argo CD, Jenkins and GitHub Actions, and a setting that fails a build on a high-severity finding. <span class="claim-src">(<a href="https://www.testmuai.com/agent-assurance/" title="www.testmuai.com/agent-assurance" rel="noopener noreferrer">testmuai.com page: agent assurance</a>, <a href="https://www.testmuai.com/agent-security/" title="www.testmuai.com/agent-security" rel="noopener noreferrer">testmuai.com page: agent security</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Rook runs against your real agent setup with no sandbox copy, and cannot undo anything the agent does while being tested. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/agent-assurance-overview/" title="www.testmuai.com/support/docs/agent-assurance-overview" rel="noopener noreferrer">testmuai.com page: agent assurance overview</a>)</span></li>
+<li>It logs each tool call and its inputs, but not which agent made it or what order calls came in across several agents. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/agent-assurance-overview/" title="www.testmuai.com/support/docs/agent-assurance-overview" rel="noopener noreferrer">testmuai.com page: agent assurance overview</a>)</span></li>
+<li>A finding from its code scan is a suspicion until a test run proves it, a clean scan proves little, and one passing scenario shows only that one path worked once. <span class="claim-src">(<a href="https://www.testmuai.com/agent-security/" title="www.testmuai.com/agent-security" rel="noopener noreferrer">testmuai.com page: agent security</a>, <a href="https://www.testmuai.com/support/docs/rook-scan/" title="www.testmuai.com/support/docs/rook-scan" rel="noopener noreferrer">testmuai.com page: rook scan</a>, <a href="https://www.testmuai.com/support/docs/agent-assurance-quickstart/" title="www.testmuai.com/support/docs/agent-assurance-quickstart" rel="noopener noreferrer">testmuai.com page: agent assurance quickstart</a>)</span></li>
+<li>It costs from $49 per unit a month, or $44 when billed yearly, after a free trial of 7 days. <span class="claim-src">(<a href="https://www.testmuai.com/agent-assurance/" title="www.testmuai.com/agent-assurance" rel="noopener noreferrer">testmuai.com page: agent assurance</a>)</span></li>
+<li>The tool reports usage data about itself unless you set ROOK_TELEMETRY to off. <span class="claim-src">(<a href="https://www.testmuai.com/agent-security/" title="www.testmuai.com/agent-security" rel="noopener noreferrer">testmuai.com page: agent security</a>)</span></li>
+<li>The quickstart asks for a TestMu account with a plan or trial, though the product page also mentions a one-hour trial without one. Installing through npm requires Node.js 20 or newer, and even an offline scan requires signing in. <span class="claim-src">(<a href="https://www.testmuai.com/agent-assurance/" title="www.testmuai.com/agent-assurance" rel="noopener noreferrer">testmuai.com page: agent assurance</a>, <a href="https://www.testmuai.com/agent-security/" title="www.testmuai.com/agent-security" rel="noopener noreferrer">testmuai.com page: agent security</a>, <a href="https://www.testmuai.com/support/docs/rook-scan/" title="www.testmuai.com/support/docs/rook-scan" rel="noopener noreferrer">testmuai.com page: rook scan</a>, <a href="https://www.testmuai.com/support/docs/agent-assurance-quickstart/" title="www.testmuai.com/support/docs/agent-assurance-quickstart" rel="noopener noreferrer">testmuai.com page: agent assurance quickstart</a>)</span></li>
+<li>Steps that rely on an AI model send data out, limited to the context the task requires and encrypted in transit with TLS. <span class="claim-src">(<a href="https://www.testmuai.com/support/docs/agent-assurance-technical-security/" title="www.testmuai.com/support/docs/agent-assurance-technical-security" rel="noopener noreferrer">testmuai.com page: agent assurance technical security</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -63,24 +85,33 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about TestMu AI; the advisories published on GitHub for LambdaTest/rook, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: upguard.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><a href="https://github.com/LambdaTest/rook/blob/d2bc00b2d6dbb32e4f5653adc2af72e45ab8a1ec/README.md" title="github.com/LambdaTest/rook/blob/d2bc00b2d6dbb32e4f5653adc2af72e45ab8a1ec/README.md" rel="noopener noreferrer">GitHub page: rook, README</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/agent-assurance/" title="www.testmuai.com/agent-assurance" rel="noopener noreferrer">testmuai.com page: agent assurance</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/agent-security/" title="www.testmuai.com/agent-security" rel="noopener noreferrer">testmuai.com page: agent security</a> <span class="claim-src">(read 2026-12-29)</span></li>
+<li><a href="https://www.testmuai.com/agent-assurance/" title="www.testmuai.com/agent-assurance" rel="noopener noreferrer">testmuai.com page: agent assurance</a> <span class="claim-src">(read 2026-12-29, 2026-12-30)</span></li>
+<li><a href="https://www.testmuai.com/agent-security/" title="www.testmuai.com/agent-security" rel="noopener noreferrer">testmuai.com page: agent security</a> <span class="claim-src">(read 2026-12-29, 2026-12-30)</span></li>
 <li><a href="https://www.testmuai.com/pricing.md" title="www.testmuai.com/pricing.md" rel="noopener noreferrer">testmuai.com page: pricing</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/rook-cli/" title="www.testmuai.com/rook-cli" rel="noopener noreferrer">testmuai.com page: rook cli</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/agent-assurance-ci-cd/" title="www.testmuai.com/support/docs/agent-assurance-ci-cd" rel="noopener noreferrer">testmuai.com page: agent assurance ci cd</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/support/docs/agent-assurance-overview/" title="www.testmuai.com/support/docs/agent-assurance-overview" rel="noopener noreferrer">testmuai.com page: agent assurance overview</a> <span class="claim-src">(read 2026-12-29)</span></li>
+<li><a href="https://www.testmuai.com/support/docs/agent-assurance-overview/" title="www.testmuai.com/support/docs/agent-assurance-overview" rel="noopener noreferrer">testmuai.com page: agent assurance overview</a> <span class="claim-src">(read 2026-12-29, 2026-12-30)</span></li>
+<li><a href="https://www.testmuai.com/support/docs/agent-assurance-quickstart/" title="www.testmuai.com/support/docs/agent-assurance-quickstart" rel="noopener noreferrer">testmuai.com page: agent assurance quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/agent-assurance-results-and-evidence/" title="www.testmuai.com/support/docs/agent-assurance-results-and-evidence" rel="noopener noreferrer">testmuai.com page: agent assurance results and evidence</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/agent-assurance-revocation-testing/" title="www.testmuai.com/support/docs/agent-assurance-revocation-testing" rel="noopener noreferrer">testmuai.com page: agent assurance revocation testing</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/support/docs/agent-assurance-technical-security/" title="www.testmuai.com/support/docs/agent-assurance-technical-security" rel="noopener noreferrer">testmuai.com page: agent assurance technical security</a> <span class="claim-src">(read 2026-12-29)</span></li>
+<li><a href="https://www.testmuai.com/support/docs/agent-assurance-technical-security/" title="www.testmuai.com/support/docs/agent-assurance-technical-security" rel="noopener noreferrer">testmuai.com page: agent assurance technical security</a> <span class="claim-src">(read 2026-12-29, 2026-12-30)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/rook-coding-agents/" title="www.testmuai.com/support/docs/rook-coding-agents" rel="noopener noreferrer">testmuai.com page: rook coding agents</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/rook-environment-and-secrets/" title="www.testmuai.com/support/docs/rook-environment-and-secrets" rel="noopener noreferrer">testmuai.com page: rook environment and secrets</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/rook-installation/" title="www.testmuai.com/support/docs/rook-installation" rel="noopener noreferrer">testmuai.com page: rook installation</a> <span class="claim-src">(read 2026-12-29)</span></li>
 <li><a href="https://www.testmuai.com/support/docs/rook-permissions-and-safety/" title="www.testmuai.com/support/docs/rook-permissions-and-safety" rel="noopener noreferrer">testmuai.com page: rook permissions and safety</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/support/docs/rook-scan/" title="www.testmuai.com/support/docs/rook-scan" rel="noopener noreferrer">testmuai.com page: rook scan</a> <span class="claim-src">(read 2026-12-29)</span></li>
-<li><a href="https://www.testmuai.com/support/docs/agent-assurance-overview/" title="www.testmuai.com/support/docs/agent-assurance-overview" rel="noopener noreferrer">testmuai.com page: agent assurance overview</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://www.testmuai.com/support/docs/rook-scan/" title="www.testmuai.com/support/docs/rook-scan" rel="noopener noreferrer">testmuai.com page: rook scan</a> <span class="claim-src">(read 2026-12-29, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-29; confirm on the vendor&#x27;s page.</p>

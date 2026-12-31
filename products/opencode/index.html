@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>OpenCode</h1>
-<p class="standfirst">A terminal coding agent that holds the loop, chooses tools, and manages context, published as a public repository with readable source code.</p>
+<p class="standfirst">An open-source coding agent for developers, used in the terminal, as a desktop app or on the web.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An open-source program that uses AI to read, explain and change code. It works on Windows, macOS and Linux computers. You bring the AI model: one command links your account with a model provider, and a second picks the model.</p>
+<p>Options include signing in with ChatGPT (Plus or Pro), a Gemini key or an optional OpenCode Go subscription at $10 a month. It ships with two main agents: a build agent with full access for development work, and a plan agent for looking through code and planning changes. Ordered rules decide whether an agent may use a tool freely, must ask you first or is refused.</p>
+<p class="claim-src">From <a href="https://opencode.ai/docs" title="opencode.ai/docs" rel="noopener noreferrer">OpenCode page: docs</a>, <a href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode" rel="noopener noreferrer">GitHub page: opencode</a>, <a href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers" rel="noopener noreferrer">OpenCode page: providers</a>, <a href="https://opencode.ai/docs/config/" title="opencode.ai/docs/config" rel="noopener noreferrer">OpenCode page: config</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Many model providers are supported out of the box. <span class="claim-src">(<a href="https://opencode.ai/docs" title="opencode.ai/docs" rel="noopener noreferrer">OpenCode page: docs</a>, <a href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers" rel="noopener noreferrer">OpenCode page: providers</a>)</span></li>
+<li>The plan agent explores without editing your normal project files, though it may write plan files when asked. <span class="claim-src">(<a href="https://opencode.ai/docs/agents/" title="opencode.ai/docs/agents" rel="noopener noreferrer">OpenCode page: agents</a>)</span></li>
+<li>You can define your own agents in a short text file, for example a read-only one that reviews code changes. <span class="claim-src">(<a href="https://opencode.ai/docs/agents/" title="opencode.ai/docs/agents" rel="noopener noreferrer">OpenCode page: agents</a>)</span></li>
+<li>An organization can set machine-wide settings that users and projects cannot override. <span class="claim-src">(<a href="https://opencode.ai/docs/config/" title="opencode.ai/docs/config" rel="noopener noreferrer">OpenCode page: config</a>)</span></li>
+<li>Long sessions are compacted (shortened) automatically before they reach the model&#x27;s input limit. <span class="claim-src">(<a href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers" rel="noopener noreferrer">OpenCode page: providers</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>By default, the build agent is allowed to use tools and reach files outside the project; reading sensitive environment files asks first. <span class="claim-src">(<a href="https://opencode.ai/docs/agents/" title="opencode.ai/docs/agents" rel="noopener noreferrer">OpenCode page: agents</a>)</span></li>
+<li>Some older processors, among them AMD&#x27;s Phenom II and Intel&#x27;s Core 2, cannot run it. <span class="claim-src">(<a href="https://opencode.ai/docs" title="opencode.ai/docs" rel="noopener noreferrer">OpenCode page: docs</a>)</span></li>
+<li>On Windows, the curl install command needs bash; otherwise use WinGet or npm. <span class="claim-src">(<a href="https://opencode.ai/docs" title="opencode.ai/docs" rel="noopener noreferrer">OpenCode page: docs</a>)</span></li>
+<li>Signing in with Google AI Ultra is a pilot, and Google logs prompts, code and replies to improve its models, with possible human review. <span class="claim-src">(<a href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers" rel="noopener noreferrer">OpenCode page: providers</a>)</span></li>
+<li>Organizations need policies, not settings alone, to stop users adding their own providers or plugins. <span class="claim-src">(<a href="https://opencode.ai/docs/config/" title="opencode.ai/docs/config" rel="noopener noreferrer">OpenCode page: config</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,8 +55,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Harness / agent client</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode, read 2026-10-22" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode, read 2026-10-22" rel="noopener noreferrer">desktop app</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode, read 2026-10-24" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode, read 2026-12-31" rel="noopener noreferrer">desktop app</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode, read 2026-10-24; github.com/anomalyco/opencode, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers, read 2026-10-19" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://opencode.ai/v2/docs/providers/" title="opencode.ai/v2/docs/providers, read 2026-10-23" rel="noopener noreferrer">the model company&#x27;s cloud</a> (<a class="svc" href="../openai-api/#data-and-compliance" title="Where OpenAI&#x27;s compliance items are shown: the data and compliance section of its catalog page">OpenAI</a>)</td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers, read 2026-10-19" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers, read 2026-10-19; settings: baseURL, options, provider" rel="noopener noreferrer">How to set it up</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-providers" aria-label="Models from different providers in one session: One session can use models from different providers, for example one agent on one maker&#x27;s model and another on a second maker&#x27;s. Switching the single model for the whole session does not count on its own. A tool that is itself a gateway or library routing to the providers its page names counts.">Several providers in one session<span class="tip" aria-hidden="true">One session can use models from different providers, for example one agent on one maker&#x27;s model and another on a second maker&#x27;s. Switching the single model for the whole session does not count on its own. A tool that is itself a gateway or library routing to the providers its page names counts.</span></span></td><td><a class="cell-word" href="https://opencode.ai/docs/agents/" title="opencode.ai/docs/agents, read 2026-10-21; opencode.ai/docs/config, read 2026-10-19" rel="noopener noreferrer">Partly</a><a class="setup-link" href="https://opencode.ai/docs/agents/" title="opencode.ai/docs/agents, read 2026-10-21; settings: agent, model, opencode.json" rel="noopener noreferrer">How to set it up</a></td></tr>
@@ -80,21 +101,40 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>TechCrunch, report</strong>, October 19, 2026. TechCrunch reported on October 19, 2026 that OpenCode said it had &quot;a security breach&quot; of an older system reaching 1.4% of people who use OpenCode Console, its online platform, where some users store the keys they use with AI providers. The report quotes the company as saying it had emailed all of those users, and a co-founder as saying the keys involved were in Console and not OpenCode itself. It says users reported unauthorized charges on their AI accounts, and that the company told those affected to cancel their keys with each provider and create new ones, said refunds were being made, and called the incident still ongoing. <span class="claim-src">(<a href="https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/" rel="noopener noreferrer">techcrunch.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>anomalyco, CVE-2026-22813</strong>, January 12, 2026. The advisory says a malicious website could run commands on the user&#x27;s computer through the locally served OpenCode web interface once the user opens a crafted link. anomalyco rates it Critical and lists 1.1.10 as patched. <span class="claim-src">(<a href="https://github.com/anomalyco/opencode/security/advisories/GHSA-c83v-7274-4vgp" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>anomalyco, CVE-2026-154438</strong>, December 12, 2026. The advisory says a malicious webpage could lead to remote code execution on a user&#x27;s machine when the user has paired the web UI within the past 30 days. anomalyco rates it High and lists 2.2.6 as patched. <span class="claim-src">(<a href="https://github.com/anomalyco/opencode/security/advisories/GHSA-6rrh-crf8-pfvx" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>anomalyco, GHSA-632h-h47v-g4x4</strong>, September 24, 2026. The advisory says a visited web page could make a running OpenCode server install an attacker&#x27;s package and run its code, where OpenCode came from npm, pnpm, or Bun. anomalyco rates it High and lists 1.18.22 as patched. <span class="claim-src">(<a href="https://github.com/anomalyco/opencode/security/advisories/GHSA-632h-h47v-g4x4" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/anomalyco/opencode/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about anomalyco; the advisories published on GitHub for anomalyco/opencode, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode" rel="noopener noreferrer">GitHub page: opencode</a> <span class="claim-src">(read 2026-10-22, 2026-10-24)</span></li>
+<li><a href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode" rel="noopener noreferrer">GitHub page: opencode</a> <span class="claim-src">(read 2026-10-24, 2026-12-30, 2026-12-31)</span></li>
 <li><a href="https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites" title="help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites" rel="noopener noreferrer">help.openai.com page: using your chatgpt plan in other apps and sites</a> <span class="claim-src">(read 2026-10-23)</span></li>
 <li><a href="https://learn.chatgpt.com/docs/sign-in-with-chatgpt" title="learn.chatgpt.com/docs/sign-in-with-chatgpt" rel="noopener noreferrer">learn.chatgpt.com page: sign in with chatgpt</a> <span class="claim-src">(read 2026-10-23)</span></li>
-<li><a href="https://opencode.ai/docs/agents/" title="opencode.ai/docs/agents" rel="noopener noreferrer">OpenCode page: agents</a> <span class="claim-src">(read 2026-10-21)</span></li>
-<li><a href="https://opencode.ai/docs/config/" title="opencode.ai/docs/config" rel="noopener noreferrer">OpenCode page: config</a> <span class="claim-src">(read 2026-10-19)</span></li>
+<li><a href="https://opencode.ai/docs" title="opencode.ai/docs" rel="noopener noreferrer">OpenCode page: docs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://opencode.ai/docs/agents/" title="opencode.ai/docs/agents" rel="noopener noreferrer">OpenCode page: agents</a> <span class="claim-src">(read 2026-10-21, 2026-12-30)</span></li>
+<li><a href="https://opencode.ai/docs/config/" title="opencode.ai/docs/config" rel="noopener noreferrer">OpenCode page: config</a> <span class="claim-src">(read 2026-10-19, 2026-12-30)</span></li>
 <li><a href="https://opencode.ai/docs/models/" title="opencode.ai/docs/models" rel="noopener noreferrer">OpenCode page: docs models</a> <span class="claim-src">(read 2026-10-19)</span></li>
-<li><a href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers" rel="noopener noreferrer">OpenCode page: docs providers</a> <span class="claim-src">(read 2026-10-19, 2026-10-21)</span></li>
+<li><a href="https://opencode.ai/docs/providers/" title="opencode.ai/docs/providers" rel="noopener noreferrer">OpenCode page: docs providers</a> <span class="claim-src">(read 2026-10-19, 2026-10-21, 2026-12-30)</span></li>
 <li><a href="https://opencode.ai/v2/docs/models/" title="opencode.ai/v2/docs/models" rel="noopener noreferrer">OpenCode page: v2 docs models</a> <span class="claim-src">(read 2026-10-23)</span></li>
 <li><a href="https://opencode.ai/v2/docs/providers/" title="opencode.ai/v2/docs/providers" rel="noopener noreferrer">OpenCode page: v2 docs providers</a> <span class="claim-src">(read 2026-10-23)</span></li>
-<li><a href="https://github.com/anomalyco/opencode" title="github.com/anomalyco/opencode" rel="noopener noreferrer">GitHub page: opencode</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-10-24); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Local models</p>
 <ul>
 <li class="claim" id="c-90019" data-claim="90019">OpenCode&#x27;s page says it supports 75+ LLM providers and running local models. <span class="claim-src">(<a href="https://opencode.ai/docs/providers/" rel="noopener noreferrer">opencode.ai page</a>, read 2026-10-19)</span></li>
@@ -145,6 +185,7 @@
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-14" data-claim="pl-14">OpenCode&#x27;s README says OpenCode also comes as a desktop application, which it marks as a beta. <span class="claim-src">(<a href="https://github.com/anomalyco/opencode" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-wr-24" data-claim="wr-24">An install script puts it on your computer. <span class="claim-src">(<a href="https://github.com/anomalyco/opencode" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opik · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Opik">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/opik/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Opik</h1>
+<p class="standfirst">Traces, tests and monitors apps and agents built on large language models, from first build to live use.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Opik is an open source platform from Comet, under the Apache 2.0 license, for seeing and checking what LLM (large language model) apps and agents do. Host it yourself for free, or use Comet&#x27;s hosted version, free or paid. It is aimed at engineers building agents and teams taking prototypes into production; less technical people can review traces or run experiments. To start, create a free Comet account, run it with Docker Compose on your machine, or install it on Kubernetes for larger use.</p>
+<p>Your app reports to it through Python or TypeScript libraries, or from other languages through OpenTelemetry, an open format for traces. It records model calls and agent activity, scores results against test datasets, and watches production with automatic scoring rules. Cursor, Codex, Claude Code and other coding agents can read the traces and run evaluations from chat.</p>
+<p class="claim-src">From <a href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik" rel="noopener noreferrer">GitHub page: opik</a>, <a href="https://www.comet.com/docs/opik/faq" title="www.comet.com/docs/opik/faq" rel="noopener noreferrer">comet.com page: faq</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The open source release includes the server and web app, and these can be self-hosted without a commercial license. <span class="claim-src">(<a href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik" rel="noopener noreferrer">GitHub page: opik</a>)</span></li>
+<li>Built for volume: the maker cites more than 40 million traces a day. <span class="claim-src">(<a href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik" rel="noopener noreferrer">GitHub page: opik</a>)</span></li>
+<li>More than 30 built-in scoring measures, including a model acting as judge to spot hallucinations (made-up answers), plus your own. <span class="claim-src">(<a href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik" rel="noopener noreferrer">GitHub page: opik</a>, <a href="https://www.comet.com/site/pricing/" title="www.comet.com/site/pricing" rel="noopener noreferrer">comet.com page: pricing</a>)</span></li>
+<li>Optimization methods try prompt variations against your data and measures, without manual trial and error. <span class="claim-src">(<a href="https://www.comet.com/docs/opik/" title="www.comet.com/docs/opik" rel="noopener noreferrer">comet.com page: opik</a>)</span></li>
+<li>Test suites can grow out of real production failures. <span class="claim-src">(<a href="https://www.comet.com/docs/opik/" title="www.comet.com/docs/opik" rel="noopener noreferrer">comet.com page: opik</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The Python library is the most complete one; other languages can call its REST web interface directly. <span class="claim-src">(<a href="https://www.comet.com/docs/opik/faq" title="www.comet.com/docs/opik/faq" rel="noopener noreferrer">comet.com page: faq</a>)</span></li>
+<li>User management, billing and support come with the hosted Opik Cloud, on top of the open source features. <span class="claim-src">(<a href="https://www.comet.com/docs/opik/faq" title="www.comet.com/docs/opik/faq" rel="noopener noreferrer">comet.com page: faq</a>)</span></li>
+<li>The Docker Compose setup is meant for local development and testing; production self-hosting is pointed to Kubernetes. <span class="claim-src">(<a href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik" rel="noopener noreferrer">GitHub page: opik</a>)</span></li>
+<li>The maker lists known clashes between its prompt optimizer and certain releases of other Python packages, which can cause errors. <span class="claim-src">(<a href="https://www.comet.com/docs/opik/development/optimization-runs/known_issues" title="www.comet.com/docs/opik/development/optimization-runs/known_issues" rel="noopener noreferrer">comet.com page: known issues</a>)</span></li>
+<li>On Comet&#x27;s hosted version, the Free Cloud plan covers 25,000 spans (recorded steps) a month and keeps data for 60 days; Pro Cloud, at $19 a month, covers 100,000 spans. <span class="claim-src">(<a href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik" rel="noopener noreferrer">GitHub page: opik</a>, <a href="https://www.comet.com/site/pricing/" title="www.comet.com/site/pricing" rel="noopener noreferrer">comet.com page: pricing</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Comet, notice</strong>, October 27, 2026. The Comet notice of October 27, 2026 says an unauthorized party used an inactive account&#x27;s key to enter some of Comet&#x27;s own test workspaces on comet.com between October 24 and 26. It says 29 keys Comet itself used for outside AI services were taken and then revoked, and that nothing belonging to customers was accessed. It says self-hosted and open-source Opik were not part of the incident. It also says earlier open-source releases had the same flaw, usable by an account allowed to edit provider settings, and it recommends upgrading. <span class="claim-src">(<a href="https://www.comet.com/site/blog/security-incident-october-2026/" rel="noopener noreferrer">comet.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>comet-ml, GHSA-h4vj-xv36-qc25</strong>, December 31, 2026. The advisory says one workspace&#x27;s prompts or agent settings could reach another, because the Python and TypeScript SDKs share a cache when one process connects to several workspaces or servers. comet-ml rates it High and lists 2.5.17 as patched. <span class="claim-src">(<a href="https://github.com/comet-ml/opik/security/advisories/GHSA-h4vj-xv36-qc25" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>comet-ml, GHSA-323r-qx5h-352v</strong>, December 31, 2026. The advisory says in the TypeScript SDK, a crafted jinja2 prompt template could run code with your application&#x27;s privileges if someone you do not fully trust can edit the prompt. comet-ml rates it High and lists 2.5.13 as patched. <span class="claim-src">(<a href="https://github.com/comet-ml/opik/security/advisories/GHSA-323r-qx5h-352v" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>comet-ml, GHSA-gcrp-7c5w-rj7j</strong>, December 31, 2026. The advisory says in the Python SDK, a jinja2 prompt template from an untrusted source could run code in your application if a jinja2 version older than 3.1.6 is installed. comet-ml rates it High and lists 2.5.13 as patched. <span class="claim-src">(<a href="https://github.com/comet-ml/opik/security/advisories/GHSA-gcrp-7c5w-rj7j" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/comet-ml/opik/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about comet-ml; the advisories published on GitHub for comet-ml/opik, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/comet-ml/opik" title="github.com/comet-ml/opik" rel="noopener noreferrer">GitHub page: opik</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://www.comet.com/docs/opik/" title="www.comet.com/docs/opik" rel="noopener noreferrer">comet.com page: opik</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.comet.com/docs/opik/development/optimization-runs/known_issues" title="www.comet.com/docs/opik/development/optimization-runs/known_issues" rel="noopener noreferrer">comet.com page: known issues</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.comet.com/docs/opik/faq" title="www.comet.com/docs/opik/faq" rel="noopener noreferrer">comet.com page: faq</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.comet.com/site/pricing/" title="www.comet.com/site/pricing" rel="noopener noreferrer">comet.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-372" data-claim="wr-372">Self-hosting options include running it locally as well as on your own infrastructure. <span class="claim-src">(<a href="https://github.com/comet-ml/opik" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-81" data-claim="wr-81">Larger self-hosted setups use a Helm chart on Kubernetes. <span class="claim-src">(<a href="https://github.com/comet-ml/opik" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-82" data-claim="wr-82">The maker offers a hosted cloud option. <span class="claim-src">(<a href="https://github.com/comet-ml/opik" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

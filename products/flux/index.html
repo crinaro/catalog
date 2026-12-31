@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>Flux</h1>
-<p class="standfirst">A command-line tool and a set of Kubernetes controllers, installed into a cluster with the CLI, that keep the cluster in sync with configuration held in Git repositories and OCI artifacts.</p>
+<p class="standfirst">Keeps Kubernetes clusters matched to files in Git, so a team changes what runs by changing its repository.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Flux is a delivery tool for Kubernetes, the system that runs apps in containers across many machines. It has a command-line program and controllers, which are services that run inside the cluster, and it is a graduated project of the Cloud Native Computing Foundation (CNCF). Teams write down in Git, a version-control system, how everything should look: apps, settings, dashboards and more. Flux syncs the cluster to match on its own, so nobody has to type kubectl commands, the usual Kubernetes tool. Pull requests, proposed changes waiting to be merged, are how everything is controlled.</p>
+<p>To start, you download the Flux CLI and run its bootstrap command with admin rights on the cluster. That installs the controllers and points them at a Git repository. It works with GitHub, GitLab, Bitbucket, container image stores and S3-style storage buckets. Through Cluster API, a tool for managing clusters themselves, one cluster running Flux can look after apps in others and create new ones.</p>
+<p class="claim-src">From <a href="https://fluxcd.io/" title="fluxcd.io" rel="noopener noreferrer">fluxcd.io home page</a>, <a href="https://fluxcd.io/flux/installation/" title="fluxcd.io/flux/installation" rel="noopener noreferrer">fluxcd.io page: installation</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>History you can return to: because changes pass through Git, the maker says any earlier snapshot can be used to restore state. <span class="claim-src">(<a href="https://fluxcd.io/" title="fluxcd.io" rel="noopener noreferrer">fluxcd.io home page</a>)</span></li>
+<li>Limited access: it pulls changes instead of having them pushed in, and acts within Kubernetes role permissions (RBAC). <span class="claim-src">(<a href="https://fluxcd.io/" title="fluxcd.io" rel="noopener noreferrer">fluxcd.io home page</a>)</span></li>
+<li>Fleets of clusters: the maker says Cluster API support for running apps and infrastructure across several of them needs no extra setup. <span class="claim-src">(<a href="https://fluxcd.io/" title="fluxcd.io" rel="noopener noreferrer">fluxcd.io home page</a>)</span></li>
+<li>Image updates: it can write newer container image versions back to Git for you. <span class="claim-src">(<a href="https://fluxcd.io/" title="fluxcd.io" rel="noopener noreferrer">fluxcd.io home page</a>)</span></li>
+<li>Fits existing tooling: Helm and Kustomize for packaging settings, policy checks with OPA or Kyverno, and alerts in Slack or other chat apps. <span class="claim-src">(<a href="https://fluxcd.io/" title="fluxcd.io" rel="noopener noreferrer">fluxcd.io home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Installing it takes cluster admin rights on the target cluster. <span class="claim-src">(<a href="https://fluxcd.io/flux/installation/" title="fluxcd.io/flux/installation" rel="noopener noreferrer">fluxcd.io page: installation</a>)</span></li>
+<li>It expects a current Kubernetes release. It may run on older ones such as 1.32, but the maker advises against end-of-life versions in production and offers no support for them. <span class="claim-src">(<a href="https://fluxcd.io/flux/installation/" title="fluxcd.io/flux/installation" rel="noopener noreferrer">fluxcd.io page: installation</a>)</span></li>
+<li>Hand edits do not last: changes made with kubectl are reverted to match Git unless you suspend updates for that part. <span class="claim-src">(<a href="https://fluxcd.io/flux/get-started/" title="fluxcd.io/flux/get-started" rel="noopener noreferrer">fluxcd.io page: flux get started</a>)</span></li>
+<li>Gradual rollouts, such as canaries that try a change on part of the traffic first, need Flagger, a companion tool. <span class="claim-src">(<a href="https://fluxcd.io/" title="fluxcd.io" rel="noopener noreferrer">fluxcd.io home page</a>)</span></li>
+<li>A Git host outside its listed providers has to be set up with the generic bootstrap procedure. <span class="claim-src">(<a href="https://fluxcd.io/flux/installation/" title="fluxcd.io/flux/installation" rel="noopener noreferrer">fluxcd.io page: installation</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -50,9 +71,26 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>fluxcd, GHSA-mwcp-qpcg-fr7c</strong>, August 11, 2026. The advisory says a malicious workload in any namespace could inject forged events or deny service when the default network policy leaves the event server open cluster-wide. fluxcd rates it High and lists v2.9.4 as patched. <span class="claim-src">(<a href="https://github.com/fluxcd/flux2/security/advisories/GHSA-mwcp-qpcg-fr7c" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-47680</strong>, June 5, 2026. The advisory says an actor who can influence bucket contents referenced by a Bucket resource could cause source-controller to write data to paths outside its working directory. GitHub rates it Medium and lists 1.8.5 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-jjrm-hr5f-673x" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-40109</strong>, April 10, 2026. The advisory says an attacker who knows the webhook URL could trigger Flux reconciliations by presenting any valid Google token to the GCR Receiver. GitHub rates it Low and lists 1.8.3 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-h9cx-xjg6-5v2w" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/fluxcd/flux2/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about fluxcd; the advisories published on GitHub for fluxcd/flux2, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: github.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://fluxcd.io/flux/installation/" title="fluxcd.io/flux/installation" rel="noopener noreferrer">Flux page: installation</a> <span class="claim-src">(read 2026-11-18)</span></li>
+<li><a href="https://fluxcd.io/" title="fluxcd.io" rel="noopener noreferrer">Flux home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://fluxcd.io/flux/get-started/" title="fluxcd.io/flux/get-started" rel="noopener noreferrer">Flux page: flux get started</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://fluxcd.io/flux/installation/" title="fluxcd.io/flux/installation" rel="noopener noreferrer">Flux page: installation</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
 <li><a href="https://github.com/fluxcd/flux2" title="github.com/fluxcd/flux2" rel="noopener noreferrer">GitHub page: flux2</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
@@ -62,6 +100,10 @@
 <li class="claim" id="c-pl-54" data-claim="pl-54">Flux&#x27;s installation page says the Flux CLI is used to deploy the Flux controllers on the reader&#x27;s clusters and to configure a first GitOps delivery pipeline. <span class="claim-src">(<a href="https://fluxcd.io/flux/installation/" rel="noopener noreferrer">fluxcd.io page</a>, read 2026-11-18)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

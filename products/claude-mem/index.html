@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>claude-mem</h1>
-<p class="standfirst">A CLI tool and plugin you install into IDEs like Claude Code or OpenCode, which captures session observations, compresses them and stores them in a local SQLite database.</p>
+<p class="standfirst">Keeps notes while a coding agent works, so the next session starts knowing what happened before.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>By the maker&#x27;s account, a coding agent starts each session from nothing, reading the same files again and repeating mistakes you already fixed with it. Claude-mem adds a helper agent that takes notes alongside it. Your next session begins from a brief index of the important points, pulling in detail only when needed. It works with Claude Code, OpenCode, Cursor, Codex and 11 more agents.</p>
+<p>You install it with one npx command (npx runs a JavaScript package); it finds your agents, asks which to set up and opens a browser page for choices. Your memory is stored on your machine, and you can search it by keyword, file, type or concept. Syncing across devices is an option called Cloud Sync: free for 30 days, then $12 a month. Its code is open source, with an Apache 2.0 license.</p>
+<p class="claim-src">From <a href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem" rel="noopener noreferrer">GitHub page: claude-mem</a>, <a href="https://docs.claude-mem.ai/usage/getting-started" title="docs.claude-mem.ai/usage/getting-started" rel="noopener noreferrer">claude-mem page: usage getting started</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Note-taking starts with your very first prompt, so a project&#x27;s second session already remembers the first. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem" rel="noopener noreferrer">GitHub page: claude-mem</a>)</span></li>
+<li>It reveals memory in stages to save tokens: the index costs about 50 to 200 of these units, with details pulled in on request. <span class="claim-src">(<a href="https://docs.claude-mem.ai/usage/getting-started" title="docs.claude-mem.ai/usage/getting-started" rel="noopener noreferrer">claude-mem page: usage getting started</a>)</span></li>
+<li>Its updater installs only releases the maker has promoted, never an older one, and waits for a quiet spell. <span class="claim-src">(<a href="https://docs.claude-mem.ai/auto-update" title="docs.claude-mem.ai/auto-update" rel="noopener noreferrer">claude-mem page: auto update</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>With Copilot CLI, Goose, Roo Code, Warp, Zed and Amp you can search memory, but their sessions are not recorded. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem" rel="noopener noreferrer">GitHub page: claude-mem</a>)</span></li>
+<li>Usage analytics are on by default under a random install ID; a command turns them off. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem" rel="noopener noreferrer">GitHub page: claude-mem</a>)</span></li>
+<li>It updates itself by default, checking daily, and if you stay busy it goes ahead anyway after a day. A setting disables this. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem" rel="noopener noreferrer">GitHub page: claude-mem</a>)</span></li>
+<li>With Cloud Sync on, what it has saved (prompts, memories, summaries) is shared with your online account. <span class="claim-src">(<a href="https://docs.claude-mem.ai/installation" title="docs.claude-mem.ai/installation" rel="noopener noreferrer">claude-mem page: installation</a>)</span></li>
+<li>Installing it globally with npm gives only the code library; the full plugin needs the npx installer or Claude Code&#x27;s plugin commands. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem" rel="noopener noreferrer">GitHub page: claude-mem</a>)</span></li>
+<li>It needs two programs that run JavaScript, which are Node.js (version 20.19 or newer within 20, or version 22.12 and up) and Bun 1.2.16 or newer, at least 1.4.1 on macOS 27. Its installer adds Bun when it is missing. <span class="claim-src">(<a href="https://docs.claude-mem.ai/architecture/overview" title="docs.claude-mem.ai/architecture/overview" rel="noopener noreferrer">claude-mem page: architecture overview</a>, <a href="https://docs.claude-mem.ai/installation" title="docs.claude-mem.ai/installation" rel="noopener noreferrer">claude-mem page: installation</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span>, <span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a>, <a class="form-word" href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem, read 2026-12-31; github.com/thedotmack/claude-mem, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,41 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>thedotmack, GHSA-w94x-f842-fvjv</strong>, December 24, 2026. The advisory says a secret in tool output or a prompt could be exposed to anyone with local database access and could reach the model provider or synced copies when cloud sync is enabled. thedotmack rates it Medium and lists 17.19.0 as patched. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem/security/advisories/GHSA-w94x-f842-fvjv" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-11330</strong>, June 5, 2026. The advisory says a weak hash used for stored observations could let someone with local access create matching hashes, in an attack rated as highly complex. GitHub rates it Low and lists 12.0.0 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-5gvr-v6qv-h5mm" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/thedotmack/claude-mem/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about thedotmack; the advisories published on GitHub for thedotmack/claude-mem, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem" rel="noopener noreferrer">GitHub page: claude-mem</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.claude-mem.ai/architecture/overview" title="docs.claude-mem.ai/architecture/overview" rel="noopener noreferrer">claude-mem page: architecture overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.claude-mem.ai/auto-update" title="docs.claude-mem.ai/auto-update" rel="noopener noreferrer">claude-mem page: auto update</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.claude-mem.ai/installation" title="docs.claude-mem.ai/installation" rel="noopener noreferrer">claude-mem page: installation</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.claude-mem.ai/usage/getting-started" title="docs.claude-mem.ai/usage/getting-started" rel="noopener noreferrer">claude-mem page: usage getting started</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/thedotmack/claude-mem" title="github.com/thedotmack/claude-mem" rel="noopener noreferrer">GitHub page: claude-mem</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-312" data-claim="wr-312">It installs as a plugin inside Claude Code. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-313" data-claim="wr-313">An installer command is run from your computer. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-314" data-claim="wr-314">For Grok Bot, memory goes to the maker&#x27;s hosted CMEM Pro service by default. <span class="claim-src">(<a href="https://github.com/thedotmack/claude-mem" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

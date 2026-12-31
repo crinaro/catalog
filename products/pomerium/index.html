@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>Pomerium</h1>
-<p class="standfirst">An Apache-2.0 reverse proxy written in Go that sits in front of internal web apps and other services and decides access from who is asking and the context of the request.</p>
+<p class="standfirst">Lets people reach internal web apps and services without a VPN, checking who they are on every request.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Pomerium is an open source proxy, a server in front of your applications that checks visitors before passing them on; its code is under Apache 2.0. It replaces the usual VPN routine: people open internal apps in a web browser with no client software to install. Users sign in through the company&#x27;s existing identity provider, then Pomerium checks its access rules and forwards allowed traffic to the app.</p>
+<p>Pomerium Core is the server you install, configure and operate yourself. A hosted option with a web management screen, Pomerium Zero, is also offered. Builds are published for Linux and macOS, plus container images, and it works across cloud, on-premises and mixed setups.</p>
+<p class="claim-src">From <a href="https://github.com/pomerium/pomerium" title="github.com/pomerium/pomerium" rel="noopener noreferrer">GitHub page: pomerium</a>, <a href="https://www.pomerium.com/docs" title="www.pomerium.com/docs" rel="noopener noreferrer">pomerium page: docs</a>, <a href="https://www.pomerium.com/pricing" title="www.pomerium.com/pricing" rel="noopener noreferrer">pomerium page: pricing</a>, <a href="https://www.pomerium.com/docs/deploy/core" title="www.pomerium.com/docs/deploy/core" rel="noopener noreferrer">pomerium page: core</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Checks each protected request before passing it upstream. <span class="claim-src">(<a href="https://www.pomerium.com/" title="www.pomerium.com" rel="noopener noreferrer">pomerium home page</a>)</span></li>
+<li>Rules can grant one HTTP method and path instead of opening up a whole application. <span class="claim-src">(<a href="https://www.pomerium.com/" title="www.pomerium.com" rel="noopener noreferrer">pomerium home page</a>)</span></li>
+<li>Access decisions for internal applications and services are logged. <span class="claim-src">(<a href="https://www.pomerium.com/" title="www.pomerium.com" rel="noopener noreferrer">pomerium home page</a>)</span></li>
+<li>Access policies can be managed through Git. <span class="claim-src">(<a href="https://www.pomerium.com/" title="www.pomerium.com" rel="noopener noreferrer">pomerium home page</a>)</span></li>
+<li>It can control single MCP tools (actions an AI agent can call), for instance letting only data analysts use database tools. <span class="claim-src">(<a href="https://www.pomerium.com/docs/capabilities/mcp/limit-mcp-tools" title="www.pomerium.com/docs/capabilities/mcp/limit-mcp-tools" rel="noopener noreferrer">pomerium page: limit mcp tools</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The free tier of the hosted option, Zero Personal, stops at one Core cluster, ten routes (protected addresses) and five access policies. <span class="claim-src">(<a href="https://www.pomerium.com/pricing" title="www.pomerium.com/pricing" rel="noopener noreferrer">pomerium page: pricing</a>)</span></li>
+<li>The paid hosted plan, Zero Business, costs $9 per user a month when billed monthly, or $7 when billed annually. <span class="claim-src">(<a href="https://www.pomerium.com/pricing" title="www.pomerium.com/pricing" rel="noopener noreferrer">pomerium page: pricing</a>)</span></li>
+<li>The downloadable builds (binaries, packages, container images) come under an altered version of Apache 2.0, not quite the license on the source code. <span class="claim-src">(<a href="https://github.com/pomerium/pomerium" title="github.com/pomerium/pomerium" rel="noopener noreferrer">GitHub page: pomerium</a>)</span></li>
+<li>Reaching databases and other services over TCP takes the separate Pomerium CLI or Desktop program; SSH also works with ordinary SSH clients. <span class="claim-src">(<a href="https://www.pomerium.com/docs/get-started/quickstart" title="www.pomerium.com/docs/get-started/quickstart" rel="noopener noreferrer">pomerium page: quickstart</a>, <a href="https://www.pomerium.com/pricing" title="www.pomerium.com/pricing" rel="noopener noreferrer">pomerium page: pricing</a>)</span></li>
+<li>Running it on port 443 without root rights may need extra system capabilities, or a different port. <span class="claim-src">(<a href="https://www.pomerium.com/docs/deploy/core" title="www.pomerium.com/docs/deploy/core" rel="noopener noreferrer">pomerium page: core</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -50,10 +71,30 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>Pomerium, GHSA-fr88-cxv8-762p</strong>, December 16, 2026. The advisory says someone who can set their own email at an identity provider that accepts quoted addresses could pass Pomerium&#x27;s domain check and reach every route it guards. Pomerium rates it High and lists 0.34.4 as patched. <span class="claim-src">(<a href="https://github.com/pomerium/pomerium/security/advisories/GHSA-fr88-cxv8-762p" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Pomerium, CVE-2026-50285</strong>, June 4, 2026. The advisory says an attacker could crash the proxy by sending crafted HPKE payloads to its callback endpoint on deployments using the stateless hosted authentication flow. Pomerium rates it High and lists v0.32.8 as patched. <span class="claim-src">(<a href="https://github.com/pomerium/pomerium/security/advisories/GHSA-ggw3-5987-rx77" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Pomerium, GHSA-2mw7-pp2q-hw2f</strong>, December 14, 2026. The advisory says a caller without an email address could reach the Kubernetes API as the service account itself when that account holds permissions beyond impersonation. Pomerium rates it Medium and lists v0.34.3, main as patched. <span class="claim-src">(<a href="https://github.com/pomerium/pomerium/security/advisories/GHSA-2mw7-pp2q-hw2f" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/pomerium/pomerium/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Pomerium; the advisories published on GitHub for pomerium/pomerium, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: groups.google.com, pomerium.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.pomerium.com/docs/deploy/core" title="www.pomerium.com/docs/deploy/core" rel="noopener noreferrer">Pomerium page: core</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://github.com/pomerium/pomerium" title="github.com/pomerium/pomerium" rel="noopener noreferrer">GitHub page: pomerium</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/pomerium/pomerium" title="github.com/pomerium/pomerium" rel="noopener noreferrer">GitHub page: pomerium</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.pomerium.com/" title="www.pomerium.com" rel="noopener noreferrer">Pomerium home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.pomerium.com/docs" title="www.pomerium.com/docs" rel="noopener noreferrer">Pomerium page: docs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.pomerium.com/docs/capabilities/mcp/limit-mcp-tools" title="www.pomerium.com/docs/capabilities/mcp/limit-mcp-tools" rel="noopener noreferrer">Pomerium page: limit mcp tools</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.pomerium.com/docs/deploy/core" title="www.pomerium.com/docs/deploy/core" rel="noopener noreferrer">Pomerium page: core</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
+<li><a href="https://www.pomerium.com/docs/get-started/quickstart" title="www.pomerium.com/docs/get-started/quickstart" rel="noopener noreferrer">Pomerium page: quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.pomerium.com/pricing" title="www.pomerium.com/pricing" rel="noopener noreferrer">Pomerium page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>

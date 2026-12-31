@@ -21,12 +21,32 @@
 <header class="hero">
 <div class="wrap">
 <h1>LM Studio</h1>
-<p class="standfirst">A closed desktop application that downloads and serves models on a workstation, with its command-line tool published separately as a public repository.</p>
+<p class="standfirst">A desktop app for downloading AI language models and running them on your own computer.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>LM Studio is a desktop program from Element Labs for Mac, Windows and Linux that runs models such as Qwen, Llama or DeepSeek on your own hardware. You get the installer from the download page, search for a model inside the app (it draws on Hugging Face, a site that hosts models), download it, load it and chat. You can also attach documents to a chat and ask about them offline.</p>
+<p>Developers can have it serve a model to other programs, on the same machine or across a network, through interfaces shaped like OpenAI&#x27;s, and use its Python and JavaScript libraries. For servers without a screen there is llmster, a version with no desktop app. Models run on llama.cpp and, on Apple Silicon Macs, also on Apple&#x27;s MLX. Cloud models and web search are optional features that you buy.</p>
+<p class="claim-src">From <a href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app" rel="noopener noreferrer">LM Studio page: app</a>, <a href="https://lmstudio.ai/privacy" title="lmstudio.ai/privacy" rel="noopener noreferrer">LM Studio page: privacy</a>, <a href="https://lmstudio.ai/docs/app/basics" title="lmstudio.ai/docs/app/basics" rel="noopener noreferrer">LM Studio page: basics</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>For models you download and run locally, the maker says messages, chat history and documents are never sent off your computer. <span class="claim-src">(<a href="https://lmstudio.ai/privacy" title="lmstudio.ai/privacy" rel="noopener noreferrer">LM Studio page: privacy</a>)</span></li>
+<li>Local models can use MCP servers, a common way to connect outside tools, which you install in the app. <span class="claim-src">(<a href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app" rel="noopener noreferrer">LM Studio page: app</a>)</span></li>
+<li>A command-line tool, lms, handles chat, downloads and the server, and LM Studio can connect to coding tools such as Codex and Claude Code. <span class="claim-src">(<a href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app" rel="noopener noreferrer">LM Studio page: app</a>)</span></li>
+<li>The maker says the app has no telemetry (usage reporting) and does not track individual users. <span class="claim-src">(<a href="https://lmstudio.ai/privacy" title="lmstudio.ai/privacy" rel="noopener noreferrer">LM Studio page: privacy</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Generally supported, the maker says, are Apple Silicon Macs (Apple&#x27;s own chips), Windows PCs with x64 or ARM64 processors and Linux PCs with x64. Its system requirements listing also names ARM64 Linux, so check there. <span class="claim-src">(<a href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app" rel="noopener noreferrer">LM Studio page: app</a>, <a href="https://lmstudio.ai/docs/app/basics" title="lmstudio.ai/docs/app/basics" rel="noopener noreferrer">LM Studio page: basics</a>)</span></li>
+<li>Its REST programming interface is labeled beta. <span class="claim-src">(<a href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app" rel="noopener noreferrer">LM Studio page: app</a>)</span></li>
+<li>It still contacts outside servers to search for and download models and to check for updates; update checks send app version, operating system and IP address. <span class="claim-src">(<a href="https://lmstudio.ai/privacy" title="lmstudio.ai/privacy" rel="noopener noreferrer">LM Studio page: privacy</a>)</span></li>
+<li>The cloud models and web search are paid features that send your request off your machine; the maker says it is not kept afterward. <span class="claim-src">(<a href="https://lmstudio.ai/privacy" title="lmstudio.ai/privacy" rel="noopener noreferrer">LM Studio page: privacy</a>)</span></li>
+<li>Downloadable models come under different licenses and degrees of openness. <span class="claim-src">(<a href="https://lmstudio.ai/docs/app/basics" title="lmstudio.ai/docs/app/basics" rel="noopener noreferrer">LM Studio page: basics</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,9 +54,9 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Model server</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer), <a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">desktop app</span>, <a class="form-word" href="https://lmstudio.ai/docs/cli" title="lmstudio.ai/docs/cli, read 2026-10-22" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://lmstudio.ai/docs/cli" title="lmstudio.ai/docs/cli, read 2026-10-22" rel="noopener noreferrer">model server</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app, read 2026-10-19" rel="noopener noreferrer">Your machine</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app, read 2026-10-20; lmstudio.ai/privacy, read 2026-10-24" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app, read 2026-12-31" rel="noopener noreferrer">desktop app</a>, <a class="form-word" href="https://lmstudio.ai/docs/cli" title="lmstudio.ai/docs/cli, read 2026-10-22" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://lmstudio.ai/docs/cli" title="lmstudio.ai/docs/cli, read 2026-10-22" rel="noopener noreferrer">model server</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app, read 2026-10-19; lmstudio.ai/docs/app, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app, read 2026-10-20; lmstudio.ai/privacy, read 2026-10-24; lmstudio.ai/docs/app, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app, read 2026-10-20" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://lmstudio.ai/docs/developer/core/server" title="lmstudio.ai/docs/developer/core/server, read 2026-10-22; settings: Developer tab, Start server" rel="noopener noreferrer">How to set it up</a></td></tr>
 </table>
 </div>
@@ -75,13 +95,27 @@
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
+<li><strong>Compliance</strong>: SOC 2 Type II (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
 <li><strong>Data</strong>: Training use, default retention and zero-retention option <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Installed: a desktop application; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-02-09.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://trust.lmstudio.ai/" rel="noopener noreferrer">trust page, trust.lmstudio.ai</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-133994</strong>, December 9, 2026. The advisory says an authenticated remote attacker could create arbitrary files and execute code on affected systems through the plugin sandbox. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-22r5-72pm-65fp" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-133995</strong>, December 9, 2026. The advisory says remote attackers could run arbitrary code on affected LM Studio installations without needing to authenticate. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-p2q2-3rpc-wrgq" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-133992</strong>, December 9, 2026. The advisory says a remote attacker could combine weak credentials in the CLI identity mechanism with other vulnerabilities to get past LM Studio&#x27;s authentication. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-8vp5-ccjf-rmmr" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about LM Studio; the advisories published on GitHub for lmstudio-ai/lms, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="also-covers">Also covers</h2>
 <p>The vendor's own pages present these as parts or modes of this product, so each is described here and has no page of its own.</p>
 <h3 id="also-lms">lms</h3>
@@ -103,13 +137,14 @@
 <h2 id="sources">Sources</h2>
 <ul>
 <li><a href="https://lmstudio.ai/blog/claudecode" title="lmstudio.ai/blog/claudecode" rel="noopener noreferrer">LM Studio page: claudecode</a> <span class="claim-src">(read 2026-10-21)</span></li>
-<li><a href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app" rel="noopener noreferrer">LM Studio page: app</a> <span class="claim-src">(read 2026-10-19, 2026-10-20)</span></li>
+<li><a href="https://lmstudio.ai/docs/app" title="lmstudio.ai/docs/app" rel="noopener noreferrer">LM Studio page: app</a> <span class="claim-src">(read 2026-10-19, 2026-10-20, 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://lmstudio.ai/docs/app/basics" title="lmstudio.ai/docs/app/basics" rel="noopener noreferrer">LM Studio page: basics</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://lmstudio.ai/docs/cli" title="lmstudio.ai/docs/cli" rel="noopener noreferrer">LM Studio page: cli</a> <span class="claim-src">(read 2026-10-22)</span></li>
-<li><a href="https://lmstudio.ai/privacy" title="lmstudio.ai/privacy" rel="noopener noreferrer">LM Studio page: privacy</a> <span class="claim-src">(read 2026-10-24)</span></li>
+<li><a href="https://lmstudio.ai/privacy" title="lmstudio.ai/privacy" rel="noopener noreferrer">LM Studio page: privacy</a> <span class="claim-src">(read 2026-10-24, 2026-12-30)</span></li>
 <li><a href="https://lmstudio.ai/" title="lmstudio.ai" rel="noopener noreferrer">LM Studio home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-10-24); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Local models</p>
 <ul>
 <li class="claim" id="c-91020" data-claim="91020">LM Studio offers guidance on executing Llama, DeepSeek, Qwen, Phi, and additional LLMs on local systems. <span class="claim-src">(<a href="https://lmstudio.ai/docs/app" rel="noopener noreferrer">lmstudio.ai page</a>, read 2026-10-20)</span></li>
@@ -125,9 +160,14 @@
 </ul>
 <p class="eyebrow">About the product</p>
 <ul>
-<li class="claim" id="c-pl-30" data-claim="pl-30">LM Studio&#x27;s privacy page says it can run entirely on the user&#x27;s device. <span class="claim-src">(<a href="https://lmstudio.ai/privacy" rel="noopener noreferrer">lmstudio.ai page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-pl-30" data-claim="pl-30">LM Studio&#x27;s privacy page says the whole program can work on the user&#x27;s own device. <span class="claim-src">(<a href="https://lmstudio.ai/privacy" rel="noopener noreferrer">lmstudio.ai page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-wr-198" data-claim="wr-198">LM Studio lets you chat with open-weight models that execute on your own hardware. <span class="claim-src">(<a href="https://lmstudio.ai/docs/app" rel="noopener noreferrer">lmstudio.ai page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

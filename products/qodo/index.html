@@ -21,36 +21,93 @@
 <header class="hero">
 <div class="wrap">
 <h1>Qodo</h1>
-<p class="standfirst">A hosted AI code review service that checks each pull request against rules derived from your codebase and review history, and checks changes across repositories.</p>
+<p class="standfirst">Uses AI to check proposed code changes for development teams, against rules the team sets.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-10-22; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="status-note"><strong>Status:</strong> its editor plugin was retired on October 30, 2026 <span class="claim-src">(<a href="https://www.qodo.ai" rel="noopener noreferrer">www.qodo.ai page</a>, read 2026-12-30)</span></p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A code review platform, sold to teams of any size, that examines every pull request (a proposed change to the code) and helps oversee the AI tools writing that code. You pay by usage, not per seat. Each workspace begins with a free trial of 14 days, and use stops afterward unless paid billing is set up. The maker&#x27;s case: review was designed around one senior developer able to keep all the code in mind, while AI agents now write it faster than people can check.</p>
+<p>It reviews pull requests in your Git host, the service that stores your repositories. It can also check work earlier, within an AI coding assistant (Claude Code, Codex or Kiro, for example), or through its command-line tool. To begin, you log in using Google, GitHub or an email address and add Qodo to your repositories, which takes admin rights. Reviews then start. Several specialized AI reviewers report problems, each with a severity level and a suggested remedy.</p>
+<p class="claim-src">From <a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a>, <a href="https://docs.qodo.ai/pricing-and-usage" title="docs.qodo.ai/pricing-and-usage" rel="noopener noreferrer">Qodo page: pricing and usage</a>, <a href="https://www.qodo.ai/pricing" title="www.qodo.ai/pricing" rel="noopener noreferrer">Qodo page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Turns comments that keep coming up, and reviewers&#x27; decisions, into rules that run on every pull request. The maker says rules that lose their value fade out, and a web portal measures them. <span class="claim-src">(<a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a>)</span></li>
+<li>Looks across repositories that depend on each other: a change to a shared library that could break its users is flagged before merge, even between GitHub and GitLab. <span class="claim-src">(<a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a>)</span></li>
+<li>Ranks open pull requests by risk and impact, so a team sees which need attention first and where review is stuck. <span class="claim-src">(<a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a>)</span></li>
+<li>Can approve pull requests on its own when they meet conditions you set, such as severity, how far a change reaches and your rules. <span class="claim-src">(<a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Its documentation caps a trial workspace at 100 code reviews daily across all repositories until a plan is chosen, while its website describes trial reviews as unlimited. <span class="claim-src">(<a href="https://docs.qodo.ai/pricing-and-usage" title="docs.qodo.ai/pricing-and-usage" rel="noopener noreferrer">Qodo page: pricing and usage</a>, <a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a>)</span></li>
+<li>On the Pro Team plan, reviews draw on credits, its unit of review activity, at $0.015 per credit, shared across the team; no yearly commitment is required. <span class="claim-src">(<a href="https://www.qodo.ai/pricing" title="www.qodo.ai/pricing" rel="noopener noreferrer">Qodo page: pricing</a>)</span></li>
+<li>Supplying your own AI model keys is shown as not included in the Pro Team plan. <span class="claim-src">(<a href="https://www.qodo.ai/pricing" title="www.qodo.ai/pricing" rel="noopener noreferrer">Qodo page: pricing</a>)</span></li>
+<li>One account cannot hold more than one workspace. <span class="claim-src">(<a href="https://docs.qodo.ai/pricing-and-usage" title="docs.qodo.ai/pricing-and-usage" rel="noopener noreferrer">Qodo page: pricing and usage</a>)</span></li>
+<li>Some settings depend on your Git host: Bitbucket Cloud and Data Center handle only basic formatting, so not every feature is available there. <span class="claim-src">(<a href="https://docs.qodo.ai/install-qodo/git-provider-feature-support" title="docs.qodo.ai/install-qodo/git-provider-feature-support" rel="noopener noreferrer">Qodo page: git provider feature support</a>)</span></li>
+<li>Its code editor plug-in (IDE plug-in) has been retired, as of October 30, 2026; checking code on your own machine now happens through a coding agent. <span class="claim-src">(<a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-code-review">Code review</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://www.qodo.ai" title="www.qodo.ai, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://www.qodo.ai" title="www.qodo.ai, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://www.qodo.ai" title="www.qodo.ai, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://docs.qodo.ai/on-prem" title="docs.qodo.ai/on-prem, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://www.qodo.ai" title="www.qodo.ai, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
-<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Compliance</strong>: GDPR (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Qodo, notice</strong>, December 30, 2025. Qodo&#x27;s notice of December 30, 2025 says security researchers found a flaw in its Git integration and, while showing its effect, reached sensitive credentials. It says the flaw has been fixed, that users need to do nothing, and that Qodo had so far found no sign of real-world misuse or exposed customer data. <span class="claim-src">(<a href="https://www.qodo.ai/blog/our-response-to-a-recent-vulnerability-disclosure-actions-taken-continuous-improvement/" rel="noopener noreferrer">qodo.ai</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2025-62356</strong>, October 17, 2025. The advisory says the Qodo Gen IDE component could allow a threat actor to read local files beyond the current project on a user&#x27;s system through direct access or indirect prompt injection. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-8ff7-83pv-r7gf" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Qodo; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.qodo.ai/install-qodo/git-provider-feature-support" title="docs.qodo.ai/install-qodo/git-provider-feature-support" rel="noopener noreferrer">Qodo page: git provider feature support</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.qodo.ai/on-prem" title="docs.qodo.ai/on-prem" rel="noopener noreferrer">Qodo page: on prem</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.qodo.ai/pricing-and-usage" title="docs.qodo.ai/pricing-and-usage" rel="noopener noreferrer">Qodo page: pricing and usage</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.qodo.ai" title="www.qodo.ai" rel="noopener noreferrer">Qodo home page</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://www.qodo.ai/pricing" title="www.qodo.ai/pricing" rel="noopener noreferrer">Qodo page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-273" data-claim="wr-273">On Enterprise plans, a single-tenant hosted version is available. <span class="claim-src">(<a href="https://www.qodo.ai" rel="noopener noreferrer">www.qodo.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-274" data-claim="wr-274">You can deploy the Qodo platform yourself on Kubernetes, setting up the components your environment needs. <span class="claim-src">(<a href="https://docs.qodo.ai/on-prem" rel="noopener noreferrer">docs.qodo.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-275" data-claim="wr-275">Local checks run from inside your coding agent on your computer. <span class="claim-src">(<a href="https://www.qodo.ai" rel="noopener noreferrer">www.qodo.ai page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

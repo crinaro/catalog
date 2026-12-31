@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HashiCorp Vault · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="HashiCorp Vault">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/hashicorp-vault/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>HashiCorp Vault</h1>
+<p class="standfirst">Keeps passwords, API keys and certificates behind one interface, controls who can get them and logs access.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Vault, from HashiCorp, is server software you can run yourself to manage secrets such as API keys, passwords and certificates. It has a Community edition and an Enterprise edition that needs a license. The problem: modern systems need many secrets, and knowing who reads which, replacing keys and keeping records is very hard without something built for it. Security teams and developers use it to protect applications&#x27; credentials and data, on their own premises, in the cloud or in a mix of both.</p>
+<p>You download or install it; applications then sign in with a token, LDAP (a company directory) or a cloud identity, and request secrets by path. Its data can sit in storage built into Vault, in an outside system such as a cloud service or MySQL, or only in memory for experiments. Plugins connect it to the systems you already have.</p>
+<p class="claim-src">From <a href="https://github.com/hashicorp/vault" title="github.com/hashicorp/vault" rel="noopener noreferrer">GitHub page: vault</a>, <a href="https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault" title="developer.hashicorp.com/vault/docs/about-vault/what-is-vault" rel="noopener noreferrer">developer.hashicorp.com page: what is vault</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Can issue credentials as they are requested for certain systems, like AWS or SQL databases, and revokes them when their lease (time limit) ends. <span class="claim-src">(<a href="https://github.com/hashicorp/vault" title="github.com/hashicorp/vault" rel="noopener noreferrer">GitHub page: vault</a>)</span></li>
+<li>Encrypts data before storing it, so getting at the raw storage is not enough to read your secrets. <span class="claim-src">(<a href="https://github.com/hashicorp/vault" title="github.com/hashicorp/vault" rel="noopener noreferrer">GitHub page: vault</a>)</span></li>
+<li>Records all activity, including attempts that fail sign-in or permission checks. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault" title="developer.hashicorp.com/vault/docs/about-vault/what-is-vault" rel="noopener noreferrer">developer.hashicorp.com page: what is vault</a>)</span></li>
+<li>Can revoke whole sets of secrets at once, such as everything one user read, which helps when replacing keys or after a break-in. <span class="claim-src">(<a href="https://github.com/hashicorp/vault" title="github.com/hashicorp/vault" rel="noopener noreferrer">GitHub page: vault</a>)</span></li>
+<li>Can encrypt an application&#x27;s data without storing it, so developers need not design their own encryption. <span class="claim-src">(<a href="https://github.com/hashicorp/vault" title="github.com/hashicorp/vault" rel="noopener noreferrer">GitHub page: vault</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>HashiCorp says it can be overwhelming if your secret management needs are few or simple, and suggests that organizations just starting out consider its managed version, HCP Vault Dedicated, instead. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault" title="developer.hashicorp.com/vault/docs/about-vault/what-is-vault" rel="noopener noreferrer">developer.hashicorp.com page: what is vault</a>)</span></li>
+<li>Stored records have size limits: 1 MiB by default with built-in storage, 512 KiB with Consul storage. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/internals/limits" title="developer.hashicorp.com/vault/docs/internals/limits" rel="noopener noreferrer">developer.hashicorp.com page: limits</a>)</span></li>
+<li>By default an operation may last 90 seconds, and the client stops waiting after 60. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/internals/limits" title="developer.hashicorp.com/vault/docs/internals/limits" rel="noopener noreferrer">developer.hashicorp.com page: limits</a>)</span></li>
+<li>A very large number of leases can slow it down, so the maker advises short lifetimes for tokens and leases. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/internals/limits" title="developer.hashicorp.com/vault/docs/internals/limits" rel="noopener noreferrer">developer.hashicorp.com page: limits</a>)</span></li>
+<li>Each plugin runs as a separate process and uses extra processor, memory and network resources. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/internals/limits" title="developer.hashicorp.com/vault/docs/internals/limits" rel="noopener noreferrer">developer.hashicorp.com page: limits</a>)</span></li>
+<li>Each replica or standby copy adds considerable load on the main server, because every write is copied to all standbys. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/internals/limits" title="developer.hashicorp.com/vault/docs/internals/limits" rel="noopener noreferrer">developer.hashicorp.com page: limits</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault" title="developer.hashicorp.com/vault/docs/about-vault/what-is-vault, read 2026-12-30" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault" title="developer.hashicorp.com/vault/docs/about-vault/what-is-vault, read 2026-12-30" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://developer.hashicorp.com/vault/install" title="developer.hashicorp.com/vault/install, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://developer.hashicorp.com/vault/docs/platform/k8s" title="developer.hashicorp.com/vault/docs/platform/k8s, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault" title="developer.hashicorp.com/vault/docs/about-vault/what-is-vault, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>HashiCorp, security bulletin</strong>, December 7, 2026. HashiCorp&#x27;s bulletin HCSEC-2026-64, updated December 17, 2026, says harmful activity on December 5 exposed internal automation credentials in its build systems. The bulletin says HashiCorp found no evidence that published releases, including Vault, were tampered with or that signing keys were taken. <span class="claim-src">(<a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" rel="noopener noreferrer">discuss.hashicorp.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2025-6000</strong>, August 1, 2025. The advisory says an operator with root-namespace privileges and write access to audit settings could execute code on the underlying host when a plugin directory is configured. GitHub rates it Critical and lists 1.20.1 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-mr4h-qf9j-f665" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-5807</strong>, April 17, 2026. The advisory says an unauthenticated attacker could tie up the single operation slot by reinitiating or canceling root token generation or rekey workflows, blocking legitimate operators. GitHub rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-88v5-9hxc-f85r" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-3605</strong>, April 17, 2026. The advisory says a user who is logged in and has policy access to a kvv2 path with a glob could delete unauthorized secrets, resulting in denial-of-service. GitHub rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-m2w4-8ggf-rj47" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/hashicorp/vault/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about hashicorp; the advisories published on GitHub for hashicorp/vault, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault" title="developer.hashicorp.com/vault/docs/about-vault/what-is-vault" rel="noopener noreferrer">developer.hashicorp.com page: what is vault</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://developer.hashicorp.com/vault/docs/internals/limits" title="developer.hashicorp.com/vault/docs/internals/limits" rel="noopener noreferrer">developer.hashicorp.com page: limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developer.hashicorp.com/vault/docs/platform/k8s" title="developer.hashicorp.com/vault/docs/platform/k8s" rel="noopener noreferrer">developer.hashicorp.com page: k8s</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://developer.hashicorp.com/vault/install" title="developer.hashicorp.com/vault/install" rel="noopener noreferrer">developer.hashicorp.com page: install</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/hashicorp/vault" title="github.com/hashicorp/vault" rel="noopener noreferrer">GitHub page: vault</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-148" data-claim="wr-148">A managed edition runs the same software in the cloud. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault" rel="noopener noreferrer">developer.hashicorp.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-149" data-claim="wr-149">You can install the free edition with a package manager. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/install" rel="noopener noreferrer">developer.hashicorp.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-354" data-claim="wr-354">HashiCorp publishes a Helm chart for running Vault on Kubernetes. <span class="claim-src">(<a href="https://developer.hashicorp.com/vault/docs/platform/k8s" rel="noopener noreferrer">developer.hashicorp.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

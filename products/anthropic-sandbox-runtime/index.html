@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic Sandbox Runtime · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Anthropic Sandbox Runtime">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/anthropic-sandbox-runtime/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Anthropic Sandbox Runtime</h1>
+<p class="standfirst">Puts file and network limits on any program, using the operating system&#x27;s own features instead of a container.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Anthropic Sandbox Runtime, whose command is srt, is a small open source tool that fences in programs such as AI agents, shell commands and local MCP servers (connectors that give agents tools). Anthropic developed it for Claude Code, its coding agent, and offers it as an early research preview to others building agent systems. The worry it answers: a hijacked program could copy out SSH keys (login files for remote machines) or connect to any server it likes.</p>
+<p>It relies on sandbox-exec on macOS and bubblewrap on Linux; on Windows it runs the program under a separate account with system-wide network filters. You list in a settings file what the program may read, write and reach, then start it through srt, or call the tool from your own code as a library. By default the program cannot use the network, and can write only to a few built-in locations until you list more paths and domains.</p>
+<p class="claim-src">From <a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>No container needed: the limits apply directly to programs running on your computer. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>Fine control over reading: you can block a broad area, such as all user folders, and reopen chosen paths inside it. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>Network traffic is sent through proxies (go-between servers on your machine) that check web and other TCP connections against your allowed and blocked domains. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>Network rules can be changed while a program is still running, and an update that is not valid is dropped, leaving the old rules in force. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>Blocked actions are recorded and can be traced back to the command that caused them. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It is labeled a beta research preview, so its programming interfaces and settings formats may change. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>Reading is open by default: the program can read any file you have not blocked. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>On Windows the network filters miss two cases: a program that switches identity on one of its threads, and traffic a system service sends on its behalf. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>On Linux, blocking of Unix sockets (channels to other programs on the machine) works only on x64 and arm64 processors; without it they stay open, with a warning. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>On Linux, wildcard read blocks cover only files that exist when the command starts, and some patterns are skipped, leaving matching files readable. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+<li>Opening encrypted web traffic for inspection is experimental and handles 256 connections at once by default; further ones are refused. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>Anthropic, CVE-2025-66479</strong>, December 4, 2025. The advisory says this could let code running inside the sandbox reach external networks when no allowed domains are listed in the sandbox policy. Anthropic rates it Low and lists 0.0.16 as patched. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime/security/advisories/GHSA-9gqj-5w7c-vx47" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/anthropics/sandbox-runtime/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Anthropic; the advisories published on GitHub for anthropics/sandbox-runtime, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/anthropics/sandbox-runtime" title="github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">GitHub page: sandbox-runtime</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-29" data-claim="wr-29">The package offers sandboxing from the shell or from code. <span class="claim-src">(<a href="https://github.com/anthropics/sandbox-runtime" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

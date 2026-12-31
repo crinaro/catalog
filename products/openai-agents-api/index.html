@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI Agents API · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="OpenAI Agents API">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/openai-agents-api/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>OpenAI Agents API</h1>
+<p class="standfirst">Lets developers run AI agents inside their own apps, while OpenAI manages the sessions and the machinery around the model.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>The Agents API is a paid web service from OpenAI giving your application the Codex harness, the software around a model that lets it run commands and use tools. Models are billed at API rates. OpenAI looks after sessions (lasting runs of an agent), coordination, trimming of long histories and recovery. Your application supplies the tools and chooses where code runs. An agent can work in an optional sandbox (a sealed-off computer), running code, editing files, connecting to MCP servers (links to outside tools) and producing files.</p>
+<p>You create a session with a model, instructions, tools and environment, give it a task, follow its progress, then send more work or steer it. OpenAI&#x27;s sample apps investigate alerts, answer requests in Slack, query data with read-only SQL, reproduce GitHub bug reports and review documents.</p>
+<p class="claim-src">From <a href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page: agents api overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Removes much of the plumbing, since session handling and recovery from failures are run for you. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page: agents api overview</a>)</span></li>
+<li>For OpenAI-hosted sessions, OpenAI also sets up and manages the sandbox. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page: agents api overview</a>)</span></li>
+<li>Big jobs can be split into subtasks and handed to subagents (helper agents). <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page: agents api overview</a>)</span></li>
+<li>Earlier work is summarized to fit the model&#x27;s context window (what it can hold at once), and sessions resume where they stopped. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page: agents api overview</a>)</span></li>
+<li>A session can carry a spending limit, which the service attempts to hold to, and reports what has been spent. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" title="developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" rel="noopener noreferrer">developers.openai.com page: manage</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Actual spend can exceed a session&#x27;s budget, and work can continue if the service cannot check spending. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" title="developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" rel="noopener noreferrer">developers.openai.com page: manage</a>)</span></li>
+<li>A session created without a spending limit is unlimited. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" title="developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" rel="noopener noreferrer">developers.openai.com page: manage</a>)</span></li>
+<li>Once the service detects a session has reached its limit, it rejects new input until you raise or remove the limit. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" title="developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" rel="noopener noreferrer">developers.openai.com page: manage</a>)</span></li>
+<li>Charges add up: model use, OpenAI&#x27;s tools at their standard rates and, for hosted sandboxes, container rates. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page: agents api overview</a>)</span></li>
+<li>Its software kits call it through a beta interface with a required beta header. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page: agents api overview</a>, <a href="https://developers.openai.com/api/docs/guides/agents-api/quickstart" title="developers.openai.com/api/docs/guides/agents-api/quickstart" rel="noopener noreferrer">developers.openai.com page: quickstart</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview, read 2026-12-30" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: SOC 2 Type II (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 42001:2023 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>; ChatGPT Edu, ChatGPT Enterprise); DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use <span class="term" tabindex="0" data-term="status-unreadable" aria-label="Page could not be read: A page that could answer returned no readable text.">page could not be read<span class="tip" aria-hidden="true">A page that could answer returned no readable text.</span></span>; default retention and data residency <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; zero-retention option <span class="term" tabindex="0" data-term="status-stated-excluded" aria-label="Excluded on the maker&#x27;s page: The page places this product, or a plan or option of it, outside the item.">excluded on the maker&#x27;s page<span class="tip" aria-hidden="true">The page places this product, or a plan or option of it, outside the item.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://openai.com/product-compliance-status/" rel="noopener noreferrer">trust page, openai.com</a>.</li>
+</ul>
+<p><strong>Limits stated on vendor pages</strong></p>
+<ul class="limits">
+<li><strong>Zero retention</strong>: OpenAI&#x27;s Agents API overview says zero data retention is unavailable for this API. <a href="https://developers.openai.com/api/docs/guides/agents-api/overview.md" rel="noopener noreferrer">developers.openai.com</a>, read 2026-12-31.</li>
+</ul>
+<p class="small-print">Each applies only to the product, plan or setup named with it. This is not a full list.</p>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about OpenAI; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://developers.openai.com/api/docs/guides/agents-api/overview" title="developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page: agents api overview</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://developers.openai.com/api/docs/guides/agents-api/quickstart" title="developers.openai.com/api/docs/guides/agents-api/quickstart" rel="noopener noreferrer">developers.openai.com page: quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" title="developers.openai.com/api/docs/guides/agents-api/sessions/manage.md" rel="noopener noreferrer">developers.openai.com page: manage</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-251" data-claim="wr-251">In hosted sessions OpenAI executes the agent and manages its sandbox. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/agents-api/overview" rel="noopener noreferrer">developers.openai.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

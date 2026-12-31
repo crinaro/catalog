@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>context7</h1>
-<p class="standfirst">An MCP server that supplies up-to-date library documentation to a coding agent.</p>
+<p class="standfirst">Feeds coding agents current documentation and code examples for the library version you are using.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-09-09; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>AI coding tools can write outdated code or call functions that do not exist, because their training data is old. Context7 pulls documentation and examples for a specific version from the source and hands them to the coding agent. It works either as a command-line tool with a skill (instructions the agent follows) or as an MCP server, a standard connector for AI tools.</p>
+<p>One setup command, npx ctx7 setup, signs you in, creates a key and installs the chosen option. You then add a phrase such as &quot;use context7&quot; to a request, for example when asking for a login check in a web framework. The GitHub repository named for it holds the source code of its MCP server.</p>
+<p class="claim-src">From <a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Mention a version in your prompt and it returns documentation for that release, or the closest one it has. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+<li>If you know the library&#x27;s identifier, adding it skips the matching step. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+<li>The maker says you stop switching tabs and get no invented functions or outdated code. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+<li>Setup can be aimed at particular agents, including Cursor, Claude Code and OpenCode. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The command-line tool needs Node.js, a JavaScript runtime, version 22.13 or newer. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+<li>Higher rate limits (more requests in a given time) come with a free API key, which the maker advises getting. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+<li>The listed libraries belong to their own developers; Context7 does not build or maintain them. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+<li>The maker says use is at your own risk and judgment. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+<li>Community members contribute the documentation, and the maker says it cannot promise that all of it is accurate or complete. <span class="claim-src">(<a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">server you run</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://context7.com/docs/enterprise/on-premise" title="context7.com/docs/enterprise/on-premise, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/upstash/context7" title="github.com/upstash/context7, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://github.com/upstash/context7" title="github.com/upstash/context7, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/upstash/context7" title="github.com/upstash/context7, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://context7.com/docs/enterprise/on-premise" title="context7.com/docs/enterprise/on-premise, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://github.com/upstash/context7" title="github.com/upstash/context7, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://context7.com/docs/enterprise/on-premise" title="context7.com/docs/enterprise/on-premise, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a> and <a class="form-word" href="https://context7.com/docs/enterprise/on-premise" title="context7.com/docs/enterprise/on-premise, read 2026-12-31" rel="noopener noreferrer">a cloud provider&#x27;s model service</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,38 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-75130</strong>, August 18, 2026. The advisory says an attacker could gain access to your credentials or delete files via the Custom AI Instructions feature when your AI coding agent requests library documentation. GitHub rates it Medium. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-97r6-3rgm-v39r" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about upstash; the advisories published on GitHub for upstash/context7, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: context7.com, upstash.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://context7.com/docs/enterprise/on-premise" title="context7.com/docs/enterprise/on-premise" rel="noopener noreferrer">context7 page: on premise</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/upstash/context7" title="github.com/upstash/context7" rel="noopener noreferrer">GitHub page: context7</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-333" data-claim="wr-333">Its ctx7 tool runs on Node.js on your computer. <span class="claim-src">(<a href="https://github.com/upstash/context7" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-334" data-claim="wr-334">The Enterprise on-premise edition deploys with Docker or Kubernetes. <span class="claim-src">(<a href="https://context7.com/docs/enterprise/on-premise" rel="noopener noreferrer">context7.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-335" data-claim="wr-335">A server hosted by Context7 is reached by URL. <span class="claim-src">(<a href="https://github.com/upstash/context7" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-336" data-claim="wr-336">The Enterprise on-premise edition uses a provider you pick, including OpenAI or Anthropic. <span class="claim-src">(<a href="https://context7.com/docs/enterprise/on-premise" rel="noopener noreferrer">context7.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-337" data-claim="wr-337">Bedrock and Vertex AI are also selectable providers in the Enterprise on-premise edition. <span class="claim-src">(<a href="https://context7.com/docs/enterprise/on-premise" rel="noopener noreferrer">context7.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

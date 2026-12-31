@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>nimbalyst</h1>
-<p class="standfirst">A free, MIT-licensed desktop application for macOS, Windows and Linux that wraps coding agents like Claude Code and Codex in a visual workspace.</p>
+<p class="standfirst">A desktop workspace for running several coding agents at once and checking what they changed.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A free desktop application for Linux, Windows and macOS, joined by an iOS phone app. Both are open source under the MIT license. Its makers argue that agents were added piecemeal to old terminal tools, so they built a single home for agent sessions and the files being worked on. Developers run Claude Code or OpenAI Codex in it. You sign in with a Claude or ChatGPT subscription you already have, or use an API key.</p>
+<p>Agents write their changes to disk, and the app then shows them as red and green line-by-line differences to keep or undo before committing. Files are kept locally in their normal formats, and the project works with or without the app. A board tracks sessions, and agents read and update lists of bugs, plans and to-dos beside you.</p>
+<p class="claim-src">From <a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a>, <a href="https://nimbalyst.com/pricing/" title="nimbalyst.com/pricing" rel="noopener noreferrer">nimbalyst page: pricing</a>, <a href="https://github.com/nimbalyst/nimbalyst" title="github.com/nimbalyst/nimbalyst" rel="noopener noreferrer">GitHub page: nimbalyst</a>, <a href="https://nimbalyst.com/about/" title="nimbalyst.com/about" rel="noopener noreferrer">nimbalyst page: about</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Several agents can run side by side, each in its own git worktree (a separate copy of the project&#x27;s files on its own branch), which the maker says reduces accidental overlap. <span class="claim-src">(<a href="https://github.com/nimbalyst/nimbalyst" title="github.com/nimbalyst/nimbalyst" rel="noopener noreferrer">GitHub page: nimbalyst</a>, <a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a>)</span></li>
+<li>Built-in visual editors cover formatted text, diagrams, page mockups, spreadsheets, data models and code. <span class="claim-src">(<a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a>)</span></li>
+<li>Missing a file type? Describe it, and your agent writes an editor for it, installs it and loads it. <span class="claim-src">(<a href="https://github.com/nimbalyst/nimbalyst" title="github.com/nimbalyst/nimbalyst" rel="noopener noreferrer">GitHub page: nimbalyst</a>, <a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a>)</span></li>
+<li>The maker says your work is kept on your own machine, with its servers involved only if you turn on extras such as sync, sharing or Teams. <span class="claim-src">(<a href="https://nimbalyst.com/trust/" title="nimbalyst.com/trust" rel="noopener noreferrer">nimbalyst page: trust</a>, <a href="https://nimbalyst.com/privacy-policy/" title="nimbalyst.com/privacy-policy" rel="noopener noreferrer">nimbalyst page: privacy policy</a>)</span></li>
+<li>A paired phone lets you follow runs, answer prompts and steer sessions remotely. <span class="claim-src">(<a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Only Claude Code and Codex are first-class. OpenCode and GitHub Copilot are in alpha, an early test stage, and Gemini arrives through an extension. <span class="claim-src">(<a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a>)</span></li>
+<li>The red and green change review is supported in the markdown (formatted text), code and mockup editors. <span class="claim-src">(<a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a>)</span></li>
+<li>The agents run on your own account: you need a Claude or ChatGPT subscription, or an API key. <span class="claim-src">(<a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a>)</span></li>
+<li>Usage analytics are on by default; you can turn them off in settings. <span class="claim-src">(<a href="https://nimbalyst.com/privacy-policy/" title="nimbalyst.com/privacy-policy" rel="noopener noreferrer">nimbalyst page: privacy policy</a>, <a href="https://github.com/nimbalyst/nimbalyst" title="github.com/nimbalyst/nimbalyst" rel="noopener noreferrer">GitHub page: nimbalyst</a>)</span></li>
+<li>Backing up the data stored on your device is your own job. <span class="claim-src">(<a href="https://nimbalyst.com/privacy-policy/" title="nimbalyst.com/privacy-policy" rel="noopener noreferrer">nimbalyst page: privacy policy</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer), <a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">desktop app</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/nimbalyst/nimbalyst" title="github.com/nimbalyst/nimbalyst, read 2026-12-31" rel="noopener noreferrer">desktop app</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/nimbalyst/nimbalyst" title="github.com/nimbalyst/nimbalyst, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,31 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about nimbalyst; the advisories published on GitHub for nimbalyst/nimbalyst, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: nimbalyst.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/nimbalyst/nimbalyst" title="github.com/nimbalyst/nimbalyst" rel="noopener noreferrer">GitHub page: nimbalyst</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/nimbalyst/nimbalyst" title="github.com/nimbalyst/nimbalyst" rel="noopener noreferrer">GitHub page: nimbalyst</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://nimbalyst.com/about/" title="nimbalyst.com/about" rel="noopener noreferrer">nimbalyst page: about</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://nimbalyst.com/pricing/" title="nimbalyst.com/pricing" rel="noopener noreferrer">nimbalyst page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://nimbalyst.com/privacy-policy/" title="nimbalyst.com/privacy-policy" rel="noopener noreferrer">nimbalyst page: privacy policy</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://nimbalyst.com/product/" title="nimbalyst.com/product" rel="noopener noreferrer">nimbalyst page: product</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://nimbalyst.com/trust/" title="nimbalyst.com/trust" rel="noopener noreferrer">nimbalyst page: trust</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-233" data-claim="wr-233">It is a desktop program for the three main systems. <span class="claim-src">(<a href="https://github.com/nimbalyst/nimbalyst" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

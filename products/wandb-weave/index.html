@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>wandb/weave</h1>
-<p class="standfirst">Weights &amp; Biases&#x27; toolkit for tracing and evaluating LLM applications, built on the same company&#x27;s established experiment-tracking product for traditional ML training.</p>
+<p class="standfirst">Records what an AI agent does, step by step, and helps developers score how well it does it.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Weave is a toolkit for Python developers from Weights &amp; Biases that traces and evaluates AI agents. It needs a Weights &amp; Biases account, which has a free tier. Tracing means recording each step: conversations, turns, calls to a language model and uses of tools. Evaluation scores the agent or application. To start, you get an API key and call one setup function, weave.init(), before running your agent.</p>
+<p>For agents built with the OpenAI Agents SDK, Claude Agent SDK or Google ADK (kits for building agents), that call is all it needs. If you wrote your own agent loop, you wrap it with short commands that mark each conversation, turn and model call. Adding @weave.op above an ordinary function traces it too. Such traces appear in a Calls tab, and agent runs in an Agents tab.</p>
+<p class="claim-src">From <a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Shows the inner steps of an agent run, down to each model call and tool call. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+<li>Little setup for supported agent kits: they are picked up automatically once it is initialized. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+<li>Ordinary calls to the OpenAI Python library are traced automatically as well. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+<li>Also runs evaluations and scorers on agents and applications. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+<li>In Python, the blocks that mark a custom agent&#x27;s steps close themselves when an error is raised. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>You need Python 3.10 or later, a Weights &amp; Biases account and an API key. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+<li>Work on its engine and boards components has been paused so the team can concentrate on tracing and evaluation. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+<li>When you record a model call by hand, you have to state which company serves the model; Weave does not guess it from the name. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+<li>The older session-style calls are deprecated and should not be used in new code. <span class="claim-src">(<a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/wandb/weave" title="github.com/wandb/weave, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/wandb/weave" title="github.com/wandb/weave, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,26 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about wandb; the advisories published on GitHub for wandb/weave, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: site.wandb.ai. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/wandb/weave" title="github.com/wandb/weave" rel="noopener noreferrer">GitHub page: weave</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-344" data-claim="wr-344">You install it into your Python environment. <span class="claim-src">(<a href="https://github.com/wandb/weave" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

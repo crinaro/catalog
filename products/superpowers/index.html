@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>superpowers</h1>
-<p class="standfirst">A methodology shipped as files, 14 skill directories plus hooks, scripts and tests, with a separate plugin manifest for each of eight harnesses.</p>
+<p class="standfirst">Makes a coding agent agree on what you want and plan the work before it writes code.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from not_maintainer_prose, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An open-source (MIT license) plug-in of skills, written instructions that a coding agent loads, which set how it goes about its work. Jesse Vincent and the team at Prime Radiant build it, and commercial support is offered to companies. Rather than jumping into code, the agent first asks what you are really trying to do.</p>
+<p>It installs into several agents, among them Claude Code, Antigravity, OpenCode and Qwen Code. After you approve a design, it writes a detailed plan, then works through the tasks and reviews the results. At the end it checks the tests and offers to merge the work, open a pull request or keep the branch.</p>
+<p class="claim-src">From <a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The maker says the agent often works alone for a couple of hours without straying from the plan, though it can sometimes ignore it. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+<li>Skills start on their own, so there is nothing special to remember. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+<li>Enforces test-first coding: write a failing test, then the code that passes it, and delete code written before its test. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+<li>Can give each task to a fresh helper agent with a review after each, or do all tasks in one session with one review at the end. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+<li>Sets up a separate workspace on a new branch and checks that tests pass before starting. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Installation differs between agents, and each one you use needs its own install. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+<li>Its workflows are mandatory rather than optional. The maker notes a skill can fire wrongly or stay silent, and a session can use more tokens (the units models bill in) than expected. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+<li>In Hermes Agent, a very long session can lose the startup instructions; the maker says to start a new one if skills stop triggering. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+<li>An optional visual companion loads a logo from the maker&#x27;s website by default, sending the version number; an environment setting turns this off. <span class="claim-src">(<a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/obra/superpowers" title="github.com/obra/superpowers, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/obra/superpowers" title="github.com/obra/superpowers, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,26 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about obra; the advisories published on GitHub for obra/superpowers, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: ox.security, skills.sh. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/obra/superpowers" title="github.com/obra/superpowers" rel="noopener noreferrer">GitHub page: superpowers</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-240" data-claim="wr-240">You add it to your coding agent as a plugin from a marketplace. <span class="claim-src">(<a href="https://github.com/obra/superpowers" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>hermes-agent</h1>
-<p class="standfirst">A Python-based agent you install with a terminal script or download as a desktop app, with a command-line interface, a messaging gateway for platforms like Telegram and Discord, and a learning loop that creates and improves skills from experience.</p>
+<p class="standfirst">Runs a personal AI agent that remembers you between sessions and can be reached from your phone.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Hermes Agent comes from Nous Research: an AI agent with open source code under the MIT license. You can install and run it yourself, or have the maker&#x27;s Nous Portal host it in the cloud. It keeps your preferences, searches earlier conversations, and writes reusable skills (saved ways of doing a job) after complex tasks. You can run it on a laptop or server and continue from a phone, or have it do scheduled jobs such as daily reports and backups on its own.</p>
+<p>One command installs it on Linux, macOS, Windows or WSL2 (Linux inside Windows); you then start it and choose a model. Models can come from Nous Portal (the maker&#x27;s subscription service), OpenRouter, OpenAI or your own server, and you switch with one command. It can run locally, in Docker, over SSH or on cloud sandboxes such as Modal, and you can talk to it through apps like Telegram, Slack or email.</p>
+<p class="claim-src">From <a href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent" rel="noopener noreferrer">GitHub page: hermes-agent</a>, <a href="https://portal.nousresearch.com/" title="portal.nousresearch.com" rel="noopener noreferrer">portal.nousresearch.com home page</a>, <a href="https://hermesagent.com/" title="hermesagent.com" rel="noopener noreferrer">hermes-agent home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>A built-in learning loop: the maker says it creates skills from experience and improves them as it uses them. <span class="claim-src">(<a href="https://hermesagent.com/docs" title="hermesagent.com/docs" rel="noopener noreferrer">hermes-agent page: docs</a>)</span></li>
+<li>It can search past sessions and have a model summarize what it finds, so earlier work is not lost. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent" rel="noopener noreferrer">GitHub page: hermes-agent</a>)</span></li>
+<li>One gateway process connects more than 20 messaging platforms, including WhatsApp, Signal, Discord and Microsoft Teams. <span class="claim-src">(<a href="https://hermesagent.com/docs" title="hermesagent.com/docs" rel="noopener noreferrer">hermes-agent page: docs</a>)</span></li>
+<li>On Daytona or Modal, its environment sleeps when idle and wakes when needed, which the maker says costs almost nothing between sessions. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent" rel="noopener noreferrer">GitHub page: hermes-agent</a>)</span></li>
+<li>It can start separate subagents to work on several things at once. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent" rel="noopener noreferrer">GitHub page: hermes-agent</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>You choose where its model comes from: a provider or server of your own, or Nous Portal, which includes some free options. The maker says Portal hosting costs come out of your credits, and also that each paid subscription covers one hosted agent, up to a size limit set by the plan. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent" rel="noopener noreferrer">GitHub page: hermes-agent</a>, <a href="https://portal.nousresearch.com/" title="portal.nousresearch.com" rel="noopener noreferrer">portal.nousresearch.com home page</a>)</span></li>
+<li>Nous&#x27;s privacy policy lets prompts and outputs from its services be shared with others and used for training. Its Privacy Mode stops them being stored or used to train models, with stated exceptions. <span class="claim-src">(<a href="https://portal.nousresearch.com/privacy" title="portal.nousresearch.com/privacy" rel="noopener noreferrer">portal.nousresearch.com page: privacy</a>)</span></li>
+<li>Privacy Mode may work only from when you turn it on, and does not change how outside services handle what you send them. <span class="claim-src">(<a href="https://portal.nousresearch.com/privacy" title="portal.nousresearch.com/privacy" rel="noopener noreferrer">portal.nousresearch.com page: privacy</a>)</span></li>
+<li>Turning Privacy Mode on may affect what some features do or whether they are available. <span class="claim-src">(<a href="https://portal.nousresearch.com/privacy" title="portal.nousresearch.com/privacy" rel="noopener noreferrer">portal.nousresearch.com page: privacy</a>)</span></li>
+<li>Forked copies need their own Google sign-in client and lack Connect with Gemini unless Google approves it. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent" rel="noopener noreferrer">GitHub page: hermes-agent</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer), <a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a>, <a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span>, <span class="form-word" title="from our list of products; no page was read for this form">desktop app</span></td></tr>
+<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span>, <a class="form-word" href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent, read 2026-12-31" rel="noopener noreferrer">desktop app</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,36 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>NousResearch, CVE-2026-154437</strong>, December 30, 2026. The advisory says the Kanban dispatcher could execute a file from a cloned workspace on the host with operator credentials before any approval when a task is dispatched. NousResearch rates it High and lists 1.0.0 as patched. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-48fj-w457-wgp8" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>NousResearch, CVE-2026-153027</strong>, December 30, 2026. The advisory says a malicious webpage an operator visits could inject input into the embedded PTY of the default dashboard to execute host commands. NousResearch rates it High and lists 0.23.4 as patched. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-hg2m-hp4w-q3cf" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>NousResearch, GHSA-2x44-5wj9-476c</strong>, December 29, 2026. The advisory says recovering an untrusted database with partial recovery enabled could let embedded schema text run commands as the operator who ran it. NousResearch rates it High and lists 1.1.0 as patched. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-2x44-5wj9-476c" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/NousResearch/hermes-agent/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about NousResearch; the advisories published on GitHub for NousResearch/hermes-agent, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: incidentdatabase.ai. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent" rel="noopener noreferrer">GitHub page: hermes-agent</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/NousResearch/hermes-agent" title="github.com/NousResearch/hermes-agent" rel="noopener noreferrer">GitHub page: hermes-agent</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://hermesagent.com/" title="hermesagent.com" rel="noopener noreferrer">hermes-agent home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://hermesagent.com/docs" title="hermesagent.com/docs" rel="noopener noreferrer">hermes-agent page: docs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://portal.nousresearch.com/" title="portal.nousresearch.com" rel="noopener noreferrer">portal.nousresearch.com home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://portal.nousresearch.com/privacy" title="portal.nousresearch.com/privacy" rel="noopener noreferrer">portal.nousresearch.com page: privacy</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-235" data-claim="wr-235">It can live on a personal computer or a server, reachable from a phone. <span class="claim-src">(<a href="https://github.com/NousResearch/hermes-agent" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,19 +21,43 @@
 <header class="hero">
 <div class="wrap">
 <h1>little-coder</h1>
-<p class="standfirst">A CLI you install globally through npm, bun or a curl script that runs the pi agent with a fixed set of bundled extensions and skill files, optimized for small local models like Qwen3.6-35B-A3B.</p>
+<p class="standfirst">A coding agent for the terminal, tuned for small AI models that run on your own computer.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>little-coder is a coding agent, published on GitHub by itayinbarr, built on top of pi, a minimal framework for running AI agents. Its premise is that a small model does much better when the software around it is shaped to fit that model. To pi it adds extensions, skill files (short instruction documents) and a benchmark harness for testing.</p>
+<p>Run it in your project folder and type requests in everyday English; it reads and edits files and runs commands there. It needs Node.js (a JavaScript runtime) 22.19 or newer and installs with a one-line script, npm or bun. The tuned setup is a model served on your machine by llama.cpp, a program that runs models locally. Ollama, LM Studio and cloud models work too. A plan mode asks you a few questions and writes a plan before editing, and a research mode produces a cited report as a file.</p>
+<p class="claim-src">From <a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>, <a href="https://itayinbarr.github.io/little-coder/" title="itayinbarr.github.io/little-coder" rel="noopener noreferrer">itayinbarr.github.io page: little coder</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Gains for small models: the maker reports that fitting the software to the model lifted a 9.7-billion-parameter model on Aider Polyglot, a coding test of 225 exercises, from a score of 19% to one of 45%. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>Long jobs such as builds or training run in the background, and what happens in the job, not a timer, wakes the model. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>Sub-coders, side sessions that are read-only by default, research a question in your code and online and report back without cluttering the chat. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>You can plan with a larger model and do the work with a smaller one. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>A file has to be read before it can be edited, so changes match its current text. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Node.js 22.19 or newer is required even if you install with bun. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>The maker says its command filter is a speed bump, not a sandbox; a real boundary takes a container, a virtual machine or manual approval. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>By default, shell commands outside an allowed list are blocked, including rm and sudo, as is code typed inline to an interpreter. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>With a single local llama.cpp server, switching between planning and working models reloads the model and can stall for about 15 seconds. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>Packages you installed for pi do not load inside it by default; you have to opt in. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+<li>On Windows, versions up to 1.9.5 cannot update themselves and need one manual reinstall. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +71,28 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about itayinbarr; the advisories published on GitHub for itayinbarr/little-coder, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/itayinbarr/little-coder" title="github.com/itayinbarr/little-coder" rel="noopener noreferrer">GitHub page: little-coder</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://itayinbarr.github.io/little-coder/" title="itayinbarr.github.io/little-coder" rel="noopener noreferrer">itayinbarr.github.io page: little coder</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-157" data-claim="wr-157">npm installs the agent globally. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-158" data-claim="wr-158">Its main setup points at a llama.cpp server on your own computer. <span class="claim-src">(<a href="https://github.com/itayinbarr/little-coder" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

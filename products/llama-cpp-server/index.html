@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>llama.cpp server</h1>
-<p class="standfirst">A C/C++ inference engine whose bundled HTTP server, llama-server, loads a local model file and answers over HTTP.</p>
+<p class="standfirst">Runs AI language models on your own hardware or in the cloud, for programs and a web page to talk to.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-10-21.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>llama.cpp server is a web server program written in C and C++, part of the llama.cpp project from ggml-org. The project&#x27;s aim is to run language models with little setup on many kinds of hardware. It comes with Llama Chat, a built-in chat app that you open in a web browser at the server&#x27;s address.</p>
+<p>Other programs send it prompts over HTTP, including through a chat interface that follows OpenAI&#x27;s format, and get generated text back. You start it by pointing it at a model file, either by running llama-server directly or through a Docker image (a packaged program). Container images cover ordinary processors and graphics hardware, including NVIDIA (CUDA), AMD (ROCm), Intel (SYCL) and Vulkan.</p>
+<p class="claim-src">From <a href="https://github.com/ggml-org/llama.cpp" title="github.com/ggml-org/llama.cpp" rel="noopener noreferrer">GitHub page: llama.cpp</a>, <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>, <a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" title="github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" rel="noopener noreferrer">GitHub page: llama.cpp, docker</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The project states a goal of minimal setup and cutting-edge speed across many kinds of hardware, at home or in the cloud. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp" title="github.com/ggml-org/llama.cpp" rel="noopener noreferrer">GitHub page: llama.cpp</a>)</span></li>
+<li>Output can be forced to follow a grammar or a JSON schema, a description of the shape data must take. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>)</span></li>
+<li>With a cache directory set, prompts pushed out of memory are kept on disk, survive a restart and can be loaded again when a new prompt matches. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>)</span></li>
+<li>It can run MCP servers (MCP is a common way to give a model tools) as local programs, including scripts you write yourself. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>)</span></li>
+<li>Optional built-in tools let a model in Llama Chat reach the local file system; you can switch on all of them or only named ones. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Models must be in the GGUF file format. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/HEAD/docs/models.md" title="github.com/ggml-org/llama.cpp/blob/HEAD/docs/models.md" rel="noopener noreferrer">GitHub page: llama.cpp, models</a>)</span></li>
+<li>Multimodal support, where prompts carry files along with text, is experimental. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>)</span></li>
+<li>The graphics-card container images are built by the project&#x27;s automated pipeline but not otherwise tested there. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" title="github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" rel="noopener noreferrer">GitHub page: llama.cpp, docker</a>)</span></li>
+<li>The built-in tools and MCP server support are labeled experimental, and the maker warns against turning them on in environments you do not trust. The tools can read and change files and run shell commands; once they are on, only web pages served from the same machine can reach the server unless you change that default. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>)</span></li>
+<li>It supports only MCP servers run as local programs, and each gets the same rights as llama-server itself, so the maker says to list only commands you trust. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>)</span></li>
+<li>Cached prompts on disk are not scrambled: anyone who can read the files can read them, and on Windows the files take the folder&#x27;s permissions. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -73,12 +95,28 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>ggml-org, CVE-2026-34159</strong>, March 26, 2026. The advisory says an attacker with network access to the rpc backend port could execute commands remotely when the rpc feature is enabled. ggml-org rates it Critical and lists no patched version. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-j8rj-fmpv-wcxw" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>ggml-org, CVE-2026-33298</strong>, March 18, 2026. The advisory says an attacker who supplies a crafted GGUF model file could cause a heap overflow when it is loaded, which could allow remote code execution. ggml-org rates it High and lists b7824 as patched. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-96jg-mvhq-q7q7" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>ggml-org, CVE-2026-27940</strong>, March 12, 2026. The advisory says a crafted GGUF model file processed by the gguf loader could trigger memory corruption leading to arbitrary code execution on the host. ggml-org rates it High and lists &gt;= b8146 as patched. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-3p4r-fq3f-q74v" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/ggml-org/llama.cpp/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about ggml-org; the advisories published on GitHub for ggml-org/llama.cpp, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://github.com/ggml-org/llama.cpp" title="github.com/ggml-org/llama.cpp" rel="noopener noreferrer">GitHub page: llama.cpp</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://github.com/ggml-org/llama.cpp/blob/HEAD/docs/docker.md" title="github.com/ggml-org/llama.cpp/blob/HEAD/docs/docker.md" rel="noopener noreferrer">GitHub page: llama.cpp, docs docker</a> <span class="claim-src">(read 2026-10-22)</span></li>
-<li><a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" title="github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" rel="noopener noreferrer">GitHub page: llama.cpp, docs docker (2)</a> <span class="claim-src">(read 2026-10-24)</span></li>
-<li><a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a> <span class="claim-src">(read 2026-10-21)</span></li>
-<li><a href="https://github.com/ggml-org/llama.cpp" title="github.com/ggml-org/llama.cpp" rel="noopener noreferrer">GitHub page: llama.cpp</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/ggml-org/llama.cpp/blob/HEAD/docs/models.md" title="github.com/ggml-org/llama.cpp/blob/HEAD/docs/models.md" rel="noopener noreferrer">GitHub page: llama.cpp, models</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" title="github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" rel="noopener noreferrer">GitHub page: llama.cpp, docs docker (2)</a> <span class="claim-src">(read 2026-10-24, 2026-12-30)</span></li>
+<li><a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" title="github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md" rel="noopener noreferrer">GitHub page: llama.cpp, README</a> <span class="claim-src">(read 2026-10-21, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-21 to 2026-10-24); confirm on the vendor&#x27;s page.</p>

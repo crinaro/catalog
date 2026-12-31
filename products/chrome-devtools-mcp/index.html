@@ -21,19 +21,43 @@
 <header class="hero">
 <div class="wrap">
 <h1>chrome-devtools-mcp</h1>
-<p class="standfirst">An npm package you run as an MCP server or CLI that controls a live Chrome browser through Puppeteer, exposing DevTools capabilities like performance tracing, network analysis and screenshots to coding agents.</p>
+<p class="standfirst">Lets a coding agent control Chrome and look inside it, to test and debug web code.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An agent writing web code can check it by using the page: testing it, acting as a user would and catching bugs before release. Google&#x27;s Chrome DevTools for agents gives assistants such as Claude, Cursor or Copilot the developer tools built into Chrome. It comes as an MCP server (MCP is a common way for agents to use outside tools) and as a command-line tool.</p>
+<p>An agent can record performance traces, read network requests and console messages, take screenshots, act on pages and run Lighthouse audits, which check accessibility, search ranking and speed. Setup depends on the agent: Codex and Gemini CLI have install commands, and agents without plugin support can take skill folders, instructions for the agent, from the npm package. You need a long-term support release of Node.js, a JavaScript engine, and a current Chrome.</p>
+<p class="claim-src">From <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a>, <a href="https://developer.chrome.com/docs/devtools/agents" title="developer.chrome.com/docs/devtools/agents" rel="noopener noreferrer">developer.chrome.com page: agents</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It records traces and pulls out performance insights, and can set lab results beside data from real users. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a>)</span></li>
+<li>Debugging covers network requests, screenshots and console messages, with error traces mapped back to your source code. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a>)</span></li>
+<li>It performs actions in Chrome and waits for their results by itself. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a>)</span></li>
+<li>The command-line version can chain steps into scripts that rerun without a conversation turn or an AI agent, including in build containers that lack MCP support. <span class="claim-src">(<a href="https://developer.chrome.com/docs/devtools/agents/cli.md.txt" title="developer.chrome.com/docs/devtools/agents/cli.md.txt" rel="noopener noreferrer">developer.chrome.com page: cli.md.txt</a>)</span></li>
+<li>It can attach to the Chrome session you are using, to inspect, pause and troubleshoot it. <span class="claim-src">(<a href="https://developer.chrome.com/docs/devtools/agents" title="developer.chrome.com/docs/devtools/agents" rel="noopener noreferrer">developer.chrome.com page: agents</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Connected clients can see and change anything in the browser, so the maker warns against exposing personal or sensitive data to them. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a>)</span></li>
+<li>Google collects usage statistics by default; a startup flag turns that off. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a>)</span></li>
+<li>Performance tools may send page addresses to Google to fetch real-user speed data, unless you switch that off. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a>)</span></li>
+<li>Only Google Chrome and Chrome for Testing are officially supported; other browsers built on Chromium may behave unexpectedly. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a>)</span></li>
+<li>Memory snapshot analysis is off unless a memory debugging option is set at startup. <span class="claim-src">(<a href="https://developer.chrome.com/docs/devtools/agents/memory.md.txt" title="developer.chrome.com/docs/devtools/agents/memory.md.txt" rel="noopener noreferrer">developer.chrome.com page: memory.md.txt</a>)</span></li>
+<li>The command-line tool can reach your whole file system for saving and uploading files unless you restrict it to the temporary folder. <span class="claim-src">(<a href="https://developer.chrome.com/docs/devtools/agents/cli.md.txt" title="developer.chrome.com/docs/devtools/agents/cli.md.txt" rel="noopener noreferrer">developer.chrome.com page: cli.md.txt</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span>, <span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span></td></tr>
+<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span>, <a class="form-word" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +71,35 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>Google, GHSA-5hw5-4q87-m6x9</strong>, October 22, 2026. The advisory says an attacker who places a symlink at the rewritten output path could cause the server to write outside configured workspace roots when a tool targets that path. Google rates it Medium and lists 1.5.0 as patched. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp/security/advisories/GHSA-5hw5-4q87-m6x9" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Google, GHSA-xfxg-8r4q-wj4v</strong>, October 22, 2026. The advisory says If a page within the allowed origins sets up a service worker, fetches it issues could reach blocked origins that the network policy should have stopped. Google rates it Medium and lists 1.4.0 as patched. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp/security/advisories/GHSA-xfxg-8r4q-wj4v" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Google, CVE-2026-53766</strong>, June 16, 2026. The advisory says the path validation in validatePath could be bypassed via a symlink, letting file operations reach outside workspace roots when a symlink inside the workspace points outward. Google rates it Medium and lists 1.1.0 as patched. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp/security/advisories/GHSA-8qf9-62x2-82pp" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Google; the advisories published on GitHub for ChromeDevTools/chrome-devtools-mcp, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://developer.chrome.com/docs/devtools/agents" title="developer.chrome.com/docs/devtools/agents" rel="noopener noreferrer">developer.chrome.com page: agents</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developer.chrome.com/docs/devtools/agents/cli.md.txt" title="developer.chrome.com/docs/devtools/agents/cli.md.txt" rel="noopener noreferrer">developer.chrome.com page: cli.md.txt</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developer.chrome.com/docs/devtools/agents/memory.md.txt" title="developer.chrome.com/docs/devtools/agents/memory.md.txt" rel="noopener noreferrer">developer.chrome.com page: memory.md.txt</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" title="github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">GitHub page: chrome-devtools-mcp</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-67" data-claim="wr-67">A global npm install puts the terminal tool on your computer. <span class="claim-src">(<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

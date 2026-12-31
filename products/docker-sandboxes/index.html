@@ -21,37 +21,91 @@
 <header class="hero">
 <div class="wrap">
 <h1>Docker Sandboxes</h1>
-<p class="standfirst">Docker&#x27;s microVM sandbox for coding agents.</p>
+<p class="standfirst">Gives a coding agent its own small virtual machine, so it can install and run things without having the run of your computer.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-11; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A coding agent edits files, installs software and runs commands for you; Docker&#x27;s case is that it should do this in an environment of its own, within limits you set. Docker Sandboxes puts each agent in a microVM, a lightweight virtual machine with its own kernel, files and Docker Engine, and lets you decide which folders, network addresses and credentials it can reach. Developers use it to leave agents such as Claude Code, Codex, Cursor or GitHub Copilot running without approving every command.</p>
+<p>You install the sbx command-line tool, sign in to Docker, open a project folder and start the agent with one command. If you share the folder, its edits show up in your editor as they happen, while anything it installs stays inside the sandbox. A sandbox can run on macOS, Windows or Linux, or in Docker&#x27;s cloud, where it carries on when your computer is off but starts without your project files, so you clone or copy them in.</p>
+<p class="claim-src">From <a href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes" rel="noopener noreferrer">docker.com page: docker sandboxes</a>, <a href="https://docs.docker.com/sandboxes/" title="docs.docker.com/sandboxes" rel="noopener noreferrer">docs.docker.com page: sandboxes</a>, <a href="https://docs.docker.com/sandboxes/get-started/" title="docs.docker.com/sandboxes/get-started" rel="noopener noreferrer">docs.docker.com page: sandboxes get started</a>, <a href="https://docs.docker.com/sandboxes/local-and-cloud/" title="docs.docker.com/sandboxes/local-and-cloud" rel="noopener noreferrer">docs.docker.com page: local and cloud</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>A stronger boundary than a container, by Docker&#x27;s account: containers share the host&#x27;s kernel, while each sandbox has its own. <span class="claim-src">(<a href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes" rel="noopener noreferrer">docker.com page: docker sandboxes</a>)</span></li>
+<li>Moves between your laptop and the cloud: one command takes the sandbox and whatever was installed or saved inside it, though a project folder you shared stays behind. <span class="claim-src">(<a href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes" rel="noopener noreferrer">docker.com page: docker sandboxes</a>, <a href="https://docs.docker.com/sandboxes/local-and-cloud/" title="docs.docker.com/sandboxes/local-and-cloud" rel="noopener noreferrer">docs.docker.com page: local and cloud</a>, <a href="https://docs.docker.com/sandboxes/get-started/" title="docs.docker.com/sandboxes/get-started" rel="noopener noreferrer">docs.docker.com page: sandboxes get started</a>)</span></li>
+<li>Repeatable setup for a team: one settings file, called a kit, sets up an agent&#x27;s tools, network rules and access to credentials, while each person keeps their own secrets. <span class="claim-src">(<a href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes" rel="noopener noreferrer">docker.com page: docker sandboxes</a>, <a href="https://docs.docker.com/sandboxes/faq/" title="docs.docker.com/sandboxes/faq" rel="noopener noreferrer">docs.docker.com page: faq</a>)</span></li>
+<li>Free on your own computer, commercial use included, and you can bring your own model provider. <span class="claim-src">(<a href="https://docs.docker.com/sandboxes/faq/" title="docs.docker.com/sandboxes/faq" rel="noopener noreferrer">docs.docker.com page: faq</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>A folder shared directly is open to the agent, which can edit or delete files in it or change scripts that later run on your computer. In clone mode the agent edits its own copy and yours stays read-only. <span class="claim-src">(<a href="https://docs.docker.com/sandboxes/security/" title="docs.docker.com/sandboxes/security" rel="noopener noreferrer">docs.docker.com page: security</a>)</span></li>
+<li>Some connected tools reach past the sandbox: an MCP server of the local kind runs on your computer with your computer&#x27;s permissions, so Docker advises thinking through what it could do first. <span class="claim-src">(<a href="https://docs.docker.com/sandboxes/security/" title="docs.docker.com/sandboxes/security" rel="noopener noreferrer">docs.docker.com page: security</a>)</span></li>
+<li>Some agents start in a mode that runs commands without asking first; if you want to approve them, Docker points you to that agent&#x27;s permission setting. <span class="claim-src">(<a href="https://docs.docker.com/sandboxes/security/" title="docs.docker.com/sandboxes/security" rel="noopener noreferrer">docs.docker.com page: security</a>)</span></li>
+<li>Cloud time costs money, from $0.07 to $1.12 an hour by size. A sandbox billed at those rates has a one-hour limit unless you set another, and Docker warns it may be erased at the deadline. <span class="claim-src">(<a href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes" rel="noopener noreferrer">docker.com page: docker sandboxes</a>, <a href="https://docs.docker.com/sandboxes/local-and-cloud/" title="docs.docker.com/sandboxes/local-and-cloud" rel="noopener noreferrer">docs.docker.com page: local and cloud</a>, <a href="https://docs.docker.com/sandboxes/get-started/" title="docs.docker.com/sandboxes/get-started" rel="noopener noreferrer">docs.docker.com page: sandboxes get started</a>)</span></li>
+<li>Cloud sandboxes belong to one person&#x27;s account and cannot be shared by a team, though a kit can. <span class="claim-src">(<a href="https://docs.docker.com/sandboxes/faq/" title="docs.docker.com/sandboxes/faq" rel="noopener noreferrer">docs.docker.com page: faq</a>)</span></li>
+<li>Organization-wide rules need a separate governance subscription and cover only licensed members&#x27; local sandboxes; cloud ones have their own network policies. <span class="claim-src">(<a href="https://docs.docker.com/sandboxes/faq/" title="docs.docker.com/sandboxes/faq" rel="noopener noreferrer">docs.docker.com page: faq</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes, read 2026-11-11" rel="noopener noreferrer">command-line tool</a>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes, read 2026-11-11" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://docs.docker.com/ai/sandboxes/" title="docs.docker.com/ai/sandboxes, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://docs.docker.com/ai/sandboxes/" title="docs.docker.com/ai/sandboxes, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://docs.docker.com/ai/sandboxes/" title="docs.docker.com/ai/sandboxes, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
-<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Compliance</strong>: ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27701 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); GDPR (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use, default retention and zero-retention option <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>; data residency <span class="term" tabindex="0" data-term="status-plan-specific" aria-label="Only on some plans or options: Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.">only on some plans or options<span class="tip" aria-hidden="true">Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.</span></span> (Cloud sandboxes).</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://www.docker.com/trust/compliance/" rel="noopener noreferrer">trust page, www.docker.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-77179</strong>, September 15, 2026. The advisory says a malicious guest on a macOS host could swap a folder for a symlink to read or alter host files outside the shared workspace, possibly running host code. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-4x2g-7mfh-8rx6" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-126329</strong>, November 12, 2026. The advisory says a local unprivileged user could run commands as root when sbx or sandboxd is started as root with its home or state directory in a location they control. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-w92q-8xxw-h4r9" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-103916</strong>, November 3, 2026. The advisory says a sandbox could plant a symlink so a copy operation reads or writes host files beyond the workspace with the user&#x27;s own permissions. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-82h2-77xp-45m9" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Docker; the advisories published on GitHub for docker/sbx-releases, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes" rel="noopener noreferrer">docker.com page: docker sandboxes</a> <span class="claim-src">(read 2026-11-11)</span></li>
-<li><a href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes" rel="noopener noreferrer">docker.com page: docker sandboxes</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.docker.com/ai/sandboxes/" title="docs.docker.com/ai/sandboxes" rel="noopener noreferrer">docs.docker.com page: ai sandboxes</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.docker.com/sandboxes/" title="docs.docker.com/sandboxes" rel="noopener noreferrer">docs.docker.com page: sandboxes</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.docker.com/sandboxes/faq/" title="docs.docker.com/sandboxes/faq" rel="noopener noreferrer">docs.docker.com page: faq</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.docker.com/sandboxes/get-started/" title="docs.docker.com/sandboxes/get-started" rel="noopener noreferrer">docs.docker.com page: sandboxes get started</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.docker.com/sandboxes/local-and-cloud/" title="docs.docker.com/sandboxes/local-and-cloud" rel="noopener noreferrer">docs.docker.com page: local and cloud</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.docker.com/sandboxes/security/" title="docs.docker.com/sandboxes/security" rel="noopener noreferrer">docs.docker.com page: security</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.docker.com/products/docker-sandboxes/" title="www.docker.com/products/docker-sandboxes" rel="noopener noreferrer">docker.com page: docker sandboxes</a> <span class="claim-src">(read 2026-11-11, 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-100" data-claim="wr-100">Docker also lets you run them in its cloud. <span class="claim-src">(<a href="https://docs.docker.com/ai/sandboxes/" rel="noopener noreferrer">docs.docker.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-99" data-claim="wr-99">Sandboxes can run on your own laptop. <span class="claim-src">(<a href="https://www.docker.com/products/docker-sandboxes/" rel="noopener noreferrer">www.docker.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

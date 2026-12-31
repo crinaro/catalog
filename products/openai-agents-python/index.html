@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>openai-agents-python</h1>
-<p class="standfirst">A lightweight Python framework for building multi-agent workflows, including agents, handoffs between them, and guardrails, that is provider-agnostic.</p>
+<p class="standfirst">A Python library from OpenAI that developers use to build programs where several AI agents work together.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description and the project&#x27;s README, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A lightweight code library (a software development kit) for building workflows with more than one agent. Although OpenAI publishes it, it is not tied to OpenAI&#x27;s models: it also works with over 100 other language models. Developers define agents, each a language model with instructions, tools and checks, which can hand work to one another.</p>
+<p>You install it with pip or uv, two Python package tools. You then write a short program that creates an agent, runs it and reads back its final answer. Beyond text agents, it offers agents that work inside a container (an isolated environment) on longer tasks, live voice agents and speech pipelines.</p>
+<p class="claim-src">From <a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>One library can drive models from OpenAI or from many other suppliers. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+<li>Agents can delegate tasks to other agents and use tools, including your own functions and MCP (a common way to plug in outside services). <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+<li>Configurable checks validate what goes in and comes out, and there are built-in ways to bring a person into a run. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+<li>Sessions keep the conversation history across runs automatically. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+<li>Sandbox agents can inspect files, run commands and apply changes, keeping their workspace over long tasks. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The maker&#x27;s examples need an OpenAI API key set before they will run. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+<li>The local Unix sandbox works on macOS and Linux; on Windows you need a Docker-based or hosted one. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+<li>Voice support and Redis session storage (Redis is a data store) need optional extras installed. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+<li>Outside code contributions are not taken: only repository collaborators can open pull requests. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,27 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about OpenAI; the advisories published on GitHub for openai/openai-agents-python, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/openai/openai-agents-python" title="github.com/openai/openai-agents-python" rel="noopener noreferrer">GitHub page: openai-agents-python</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-252" data-claim="wr-252">You add the package to your Python environment. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-253" data-claim="wr-253">It talks to OpenAI&#x27;s interfaces and over a hundred other models. <span class="claim-src">(<a href="https://github.com/openai/openai-agents-python" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

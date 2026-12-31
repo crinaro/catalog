@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>tabby</h1>
-<p class="standfirst">An open-source coding assistant whose self-hosted server provides completion, chat and an answer engine to editor extensions.</p>
+<p class="standfirst">Gives a team its own AI code completion server, run on hardware it controls.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-22; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="status-note"><strong>Status:</strong> its GitHub repository is archived, with the last change on 2026-06-30 <span class="claim-src">(<a href="https://github.com/TabbyML/tabby" rel="noopener noreferrer">github.com page</a>, read 2026-12-30)</span></p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A free, open-source coding assistant from TabbyML that you host yourself: a server that offers code suggestions to the team&#x27;s developers. It runs on your own hardware, needs no database system or cloud service, and works with consumer-grade graphics cards (GPUs). To start, you deploy the server (Docker, which runs software in containers, is one route) and connect it through an extension in your code editor.</p>
+<p>You choose the coding model. CodeGen, StarCoder and CodeLlama are among those it works with, and you can combine models. For context, the server breaks relevant code into tags with Tree-sitter, a code-parsing library, and builds the model&#x27;s prompt from them. Beyond completion it has a chat, and can draw on team material such as your own documentation and GitLab merge requests.</p>
+<p class="claim-src">From <a href="https://tabby.tabbyml.com/docs/welcome/" title="tabby.tabbyml.com/docs/welcome" rel="noopener noreferrer">tabby page: welcome</a>, <a href="https://github.com/TabbyML/tabby" title="github.com/TabbyML/tabby" rel="noopener noreferrer">GitHub page: tabby</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>An OpenAPI interface (a standard description of a web service) eases connecting it to existing systems, a cloud-based editor for example. <span class="claim-src">(<a href="https://github.com/TabbyML/tabby" title="github.com/TabbyML/tabby" rel="noopener noreferrer">GitHub page: tabby</a>)</span></li>
+<li>The maker says its editor extensions deliver completions in under a second, using caching that adapts and canceling requests accurately. <span class="claim-src">(<a href="https://tabby.tabbyml.com/docs/welcome/" title="tabby.tabbyml.com/docs/welcome" rel="noopener noreferrer">tabby page: welcome</a>)</span></li>
+<li>Lets you use and combine preferred models without building the integration yourself. <span class="claim-src">(<a href="https://tabby.tabbyml.com/docs/welcome/" title="tabby.tabbyml.com/docs/welcome" rel="noopener noreferrer">tabby page: welcome</a>)</span></li>
+<li>Designed so the operations team finds setup easy and stays in control of the data. <span class="claim-src">(<a href="https://tabby.tabbyml.com/docs/welcome/" title="tabby.tabbyml.com/docs/welcome" rel="noopener noreferrer">tabby page: welcome</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>One server instance uses a single GPU. To use several, you start several instances and assign each a card. <span class="claim-src">(<a href="https://tabby.tabbyml.com/docs/faq/" title="tabby.tabbyml.com/docs/faq" rel="noopener noreferrer">tabby page: faq</a>)</span></li>
+<li>In its default mode with CUDA (NVIDIA&#x27;s GPU computing software), the CodeLlama-7B model needs about 8 GB of graphics memory. <span class="claim-src">(<a href="https://tabby.tabbyml.com/docs/faq/" title="tabby.tabbyml.com/docs/faq" rel="noopener noreferrer">tabby page: faq</a>)</span></li>
+<li>For AMD cards, using ROCm (AMD&#x27;s GPU software), the maker says the actual limits are largely untested. <span class="claim-src">(<a href="https://tabby.tabbyml.com/docs/faq/" title="tabby.tabbyml.com/docs/faq" rel="noopener noreferrer">tabby page: faq</a>)</span></li>
+<li>Its data folder should not live on a network file system such as NFS: the SQLite database it relies on can be corrupted there. <span class="claim-src">(<a href="https://tabby.tabbyml.com/docs/faq/" title="tabby.tabbyml.com/docs/faq" rel="noopener noreferrer">tabby page: faq</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">server you run</span>, <span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">editor extension</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://tabby.tabbyml.com/docs/quick-start/installation/docker" title="tabby.tabbyml.com/docs/quick-start/installation/docker, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/TabbyML/tabby" title="github.com/TabbyML/tabby, read 2026-12-31" rel="noopener noreferrer">editor extension</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/TabbyML/tabby" title="github.com/TabbyML/tabby, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://tabby.tabbyml.com/docs/quick-start/installation/docker" title="tabby.tabbyml.com/docs/quick-start/installation/docker, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,30 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about TabbyML; the advisories published on GitHub for TabbyML/tabby, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/TabbyML/tabby" title="github.com/TabbyML/tabby" rel="noopener noreferrer">GitHub page: tabby</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/TabbyML/tabby" title="github.com/TabbyML/tabby" rel="noopener noreferrer">GitHub page: tabby</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://tabby.tabbyml.com/docs/faq/" title="tabby.tabbyml.com/docs/faq" rel="noopener noreferrer">tabby page: faq</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://tabby.tabbyml.com/docs/quick-start/installation/docker" title="tabby.tabbyml.com/docs/quick-start/installation/docker" rel="noopener noreferrer">tabby page: docker</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://tabby.tabbyml.com/docs/welcome/" title="tabby.tabbyml.com/docs/welcome" rel="noopener noreferrer">tabby page: welcome</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-301" data-claim="wr-301">GPU use in Docker needs NVIDIA container tooling. <span class="claim-src">(<a href="https://tabby.tabbyml.com/docs/quick-start/installation/docker" rel="noopener noreferrer">tabby.tabbyml.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-302" data-claim="wr-302">The editor add-on installs on your computer. <span class="claim-src">(<a href="https://github.com/TabbyML/tabby" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

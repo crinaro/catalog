@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>agent-skills</h1>
-<p class="standfirst">A plugin repository of 25 skill directories named for lifecycle phases such as planning, TDD, code review, debugging, security and shipping.</p>
+<p class="standfirst">Gives AI coding agents written work routines so they plan, test and review code the way experienced engineers do.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from not_maintainer_prose, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>As its creator tells it, coding agents tend to take shortcuts, leaving out specifications, tests and reviews. Agent Skills gives them a set routine to follow instead. It is a free, MIT-licensed collection of 26 skills created by Addy Osmani. A skill is a text file of instructions with steps and checks. You drive the work with 10 slash commands (typed shortcuts beginning with /) that run from defining an idea through to shipping, and some skills start on their own when the task calls for them.</p>
+<p>To begin, you add the pack to the coding tool you already use, such as Claude Code, Gemini CLI or Codex, usually with a command or two. Because the skills are plain Markdown, a simple text format, other tools that read instruction files can use them too, sometimes by copying files into place.</p>
+<p class="claim-src">From <a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Proof is required: each skill ends by asking for evidence, such as passing tests or build output. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+<li>It anticipates excuses: every skill lists common reasons agents give for skipping a step, with answers to them. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+<li>Less hand-holding: after you approve a plan once, one command works through all the tasks, still testing and committing each, and stops to wait if something fails or looks risky. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+<li>Light on the model&#x27;s context: extra reference files load only when needed, which keeps token use (the text a model has to process) low. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+<li>It builds in engineering practices associated with Google, for API design, testing and code review. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>In GitHub Copilot the lifecycle slash commands do not appear; you call each skill by name instead. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+<li>For Cursor the repository ships no ready-made settings folder, so you place the skills and rules in your own project. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+<li>Some Antigravity CLI releases list the old commands as converted but cannot find them, so you call the skills directly. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+<li>Where a tool already has a command of the same name, such as /review, you have to type the longer prefixed form. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,26 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about addyosmani; the advisories published on GitHub for addyosmani/agent-skills, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/addyosmani/agent-skills" title="github.com/addyosmani/agent-skills" rel="noopener noreferrer">GitHub page: agent-skills</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-5" data-claim="wr-5">The skill files are copied into folders used by your coding agent. <span class="claim-src">(<a href="https://github.com/addyosmani/agent-skills" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

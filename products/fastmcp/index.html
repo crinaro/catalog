@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>FastMCP</h1>
-<p class="standfirst">A Python library for writing Model Context Protocol servers, clients and apps, in which a tool is declared as a Python function and the schema is generated from it.</p>
+<p class="standfirst">Helps developers build servers, clients and interactive screens that connect AI models to tools and data.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>MCP, the Model Context Protocol, is a common way for AI models to reach tools and data. FastMCP is a Python framework (a library developers build with) for MCP applications, open source under the Apache 2.0 license. Building a good MCP program is harder than it looks, its maker says. Prefect, the company behind it, also maintains a TypeScript version. Developers write three kinds of thing with it: servers that offer tools, data and prompts to AI models, clients that connect to servers, and apps with screens shown inside the chat.</p>
+<p>To start, you install it and mark an ordinary Python function as a tool. The framework then writes the description of its inputs, checks them and documents it. A server can talk through standard input and output, which suits command-line tools and desktop apps such as Claude Desktop, or run over HTTP as a web service at an address. A client can reach a server on the same computer or a remote one, given its address.</p>
+<p class="claim-src">From <a href="https://github.com/PrefectHQ/fastmcp" title="github.com/PrefectHQ/fastmcp" rel="noopener noreferrer">GitHub page: fastmcp</a>, <a href="https://gofastmcp.com/" title="gofastmcp.com" rel="noopener noreferrer">fastmcp home page</a>, <a href="https://gofastmcp.com/deployment/running-server" title="gofastmcp.com/deployment/running-server" rel="noopener noreferrer">fastmcp page: running server</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Little setup code: decorate a function and it is served as a tool, resource or prompt, with the technical description produced for you. <span class="claim-src">(<a href="https://github.com/PrefectHQ/fastmcp" title="github.com/PrefectHQ/fastmcp" rel="noopener noreferrer">GitHub page: fastmcp</a>, <a href="https://gofastmcp.com/" title="gofastmcp.com" rel="noopener noreferrer">fastmcp home page</a>)</span></li>
+<li>Connection chores are handled: choosing the transport, signing in and the protocol handshake are managed when you connect by web address. <span class="claim-src">(<a href="https://github.com/PrefectHQ/fastmcp" title="github.com/PrefectHQ/fastmcp" rel="noopener noreferrer">GitHub page: fastmcp</a>, <a href="https://gofastmcp.com/" title="gofastmcp.com" rel="noopener noreferrer">fastmcp home page</a>)</span></li>
+<li>Interactive screens: forms, tables and charts, built from a component library called Prefab, work in MCP clients that support them. <span class="claim-src">(<a href="https://gofastmcp.com/" title="gofastmcp.com" rel="noopener noreferrer">fastmcp home page</a>)</span></li>
+<li>Old and new clients together: one FastMCP 4 server answers several versions of the protocol from a single address, and each client picks. <span class="claim-src">(<a href="https://gofastmcp.com/docs/more/faq" title="gofastmcp.com/docs/more/faq" rel="noopener noreferrer">fastmcp page: faq</a>)</span></li>
+<li>A server can be tested in memory without starting another process, and it is ready for OpenTelemetry, a tracing standard, which does nothing until you set up collection. <span class="claim-src">(<a href="https://gofastmcp.com/" title="gofastmcp.com" rel="noopener noreferrer">fastmcp home page</a>, <a href="https://gofastmcp.com/docs/servers/telemetry" title="gofastmcp.com/docs/servers/telemetry" rel="noopener noreferrer">fastmcp page: telemetry</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Most servers move to FastMCP 4 unchanged, the maker says, but some code needs edits, such as switching custom httpx clients to httpx2 (web libraries). One old error handler for failed connections stops matching without any warning. <span class="claim-src">(<a href="https://gofastmcp.com/docs/more/faq" title="gofastmcp.com/docs/more/faq" rel="noopener noreferrer">fastmcp page: faq</a>)</span></li>
+<li>Newer sessionless connections have no ping or session ID, so code that depends on them must pin the older handshake. <span class="claim-src">(<a href="https://gofastmcp.com/docs/more/faq" title="gofastmcp.com/docs/more/faq" rel="noopener noreferrer">fastmcp page: faq</a>)</span></li>
+<li>The older SSE web transport still works but is less efficient for two-way traffic than the newer HTTP one. <span class="claim-src">(<a href="https://gofastmcp.com/deployment/running-server" title="gofastmcp.com/deployment/running-server" rel="noopener noreferrer">fastmcp page: running server</a>)</span></li>
+<li>Servers that use standard input and output do not stay running; the client starts them when needed. <span class="claim-src">(<a href="https://gofastmcp.com/deployment/running-server" title="gofastmcp.com/deployment/running-server" rel="noopener noreferrer">fastmcp page: running server</a>)</span></li>
+<li>Printing traces to the console clashes with that same mode, so the maker says to use HTTP servers for it. <span class="claim-src">(<a href="https://gofastmcp.com/docs/servers/telemetry" title="gofastmcp.com/docs/servers/telemetry" rel="noopener noreferrer">fastmcp page: telemetry</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -46,14 +67,33 @@
 <li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
 <li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Run by its operator.</li>
-<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination, unverified after 2027-02-16.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>Prefect, GHSA-gpgx-58w2-xwwf</strong>, October 16, 2026. The advisory says a malicious MCP server could execute code on the client when a crafted tool output schema is parsed during a successful tool call. Prefect rates it Critical and lists 3.4.8 and 4.0.11 as patched. <span class="claim-src">(<a href="https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-gpgx-58w2-xwwf" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Prefect, GHSA-6hqr-xhrp-282v</strong>, December 22, 2026. The advisory says an authenticated user could access another user&#x27;s session files and per-user state when authentication uses stateless HTTP or SSE. Prefect rates it High and lists 4.2.11 as patched. <span class="claim-src">(<a href="https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-6hqr-xhrp-282v" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Prefect, GHSA-c2xp-w798-5c6j</strong>, December 22, 2026. The advisory says a malicious MCP server could make the client invoke an incorrect internal function with attacker-chosen data, potentially executing arbitrary code in the client or proxy process. Prefect rates it High and lists 3.4.17 and 4.2.11 as patched. <span class="claim-src">(<a href="https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-c2xp-w798-5c6j" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/PrefectHQ/fastmcp/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Prefect; the advisories published on GitHub for PrefectHQ/fastmcp, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://gofastmcp.com/docs/deployment/running-server" title="gofastmcp.com/docs/deployment/running-server" rel="noopener noreferrer">FastMCP page: running server</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://github.com/PrefectHQ/fastmcp" title="github.com/PrefectHQ/fastmcp" rel="noopener noreferrer">GitHub page: fastmcp</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/PrefectHQ/fastmcp" title="github.com/PrefectHQ/fastmcp" rel="noopener noreferrer">GitHub page: fastmcp</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://gofastmcp.com/" title="gofastmcp.com" rel="noopener noreferrer">FastMCP home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://gofastmcp.com/deployment/running-server" title="gofastmcp.com/deployment/running-server" rel="noopener noreferrer">FastMCP page: deployment running server</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://gofastmcp.com/docs/deployment/running-server" title="gofastmcp.com/docs/deployment/running-server" rel="noopener noreferrer">FastMCP page: docs deployment running server</a> <span class="claim-src">(read 2026-11-18)</span></li>
+<li><a href="https://gofastmcp.com/docs/more/faq" title="gofastmcp.com/docs/more/faq" rel="noopener noreferrer">FastMCP page: faq</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://gofastmcp.com/docs/servers/telemetry" title="gofastmcp.com/docs/servers/telemetry" rel="noopener noreferrer">FastMCP page: telemetry</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>

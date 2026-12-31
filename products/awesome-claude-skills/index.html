@@ -21,19 +21,38 @@
 <header class="hero">
 <div class="wrap">
 <h1>awesome-claude-skills</h1>
-<p class="standfirst">Both a list and an implementation: 864 skill files, 832 of them in one automation directory per service and 32 elsewhere.</p>
+<p class="standfirst">A curated list of more than 1,000 ready-made skills and plugins that show AI agents how to handle particular jobs.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from not_maintainer_prose, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Once an agent has its tools and connections, skills spell out the steps to take, their sequence and the limits to respect. A skill is a package of instructions: a folder with a SKILL.md file and, optionally, scripts and reference material. This GitHub list gathers them for Claude.ai, Claude Code and coding agents such as Codex, Cursor and Gemini CLI, covering work from document handling to software development.</p>
+<p>The format came from Anthropic, which opened it up for others to adopt in December 2025. In Claude.ai you add skills from a marketplace or upload your own; for Claude Code you copy the folder into its skills directory. The set carries the Apache license, version 2.0.</p>
+<p class="claim-src">From <a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Light on context: an agent first sees only names and descriptions, about 100 tokens (pieces of text) per skill, and loads the rest when needed, so it can hold hundreds. <span class="claim-src">(<a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a>)</span></li>
+<li>The maker says a skill written once carries over between Claude.ai, Claude Code and the Claude API. <span class="claim-src">(<a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a>)</span></li>
+<li>Includes a plugin that lets Claude act in other apps, such as sending email or posting to Slack, through the Composio service. <span class="claim-src">(<a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Skills are neither tools nor MCP servers (the links that connect agents to outside systems), so access to those has to come separately. <span class="claim-src">(<a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a>)</span></li>
+<li>Individual skills can carry licenses other than the repository&#x27;s, so check each folder. <span class="claim-src">(<a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a>)</span></li>
+<li>The plugin for acting in apps asks for a Composio API key, which the maker says is free. <span class="claim-src">(<a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +66,26 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about ComposioHQ; the advisories published on GitHub for ComposioHQ/awesome-claude-skills, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/ComposioHQ/awesome-claude-skills" title="github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">GitHub page: awesome-claude-skills</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-83" data-claim="wr-83">The bundled plugin is loaded into Claude Code on your computer. <span class="claim-src">(<a href="https://github.com/ComposioHQ/awesome-claude-skills" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

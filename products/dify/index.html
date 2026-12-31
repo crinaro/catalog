@@ -21,19 +21,40 @@
 <header class="hero">
 <div class="wrap">
 <h1>dify</h1>
-<p class="standfirst">A server you run, or a hosted tier, that puts a builder over a workflow engine, a retrieval-augmented generation pipeline and model management.</p>
+<p class="standfirst">Lets teams build AI workflows, agents and chat apps in a visual editor, then publish them on the web or as an API.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Dify is an open-source platform, under the Apache 2.0 license, with a visual editor for connecting AI models, tools and data. You can use Dify Cloud, the hosted service, without running a server, or host it yourself with Docker. Cloud plans are compared on its pricing page. Teams build things like a draft reply to a support ticket, an assistant that answers from company manuals, or a chat that remembers earlier messages.</p>
+<p>It also builds agents, AI that uses tools, connected to MCP servers (a common connector for AI tools) or your own APIs, the interfaces programs use. Inside a walled-off space called a sandbox, they can execute commands and handle files. To try it, the quickstart walks you through a first workflow that writes social posts from a document. Self-hosting means copying a settings file, adding a generated token and starting the services with Docker Compose, a tool that runs several containers together. A finished app can be published as a web app, a chatbot embedded on your site, or a workflow that other programs call.</p>
+<p class="claim-src">From <a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Workflows that fit a process: requests can be routed by topic, held for a teammate&#x27;s review, run on a schedule or started by a webhook, a message from another system. <span class="claim-src">(<a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>)</span></li>
+<li>Control over document search: you pick how files and web pages are cut up and indexed, and can check which passages come back from a search. <span class="claim-src">(<a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>)</span></li>
+<li>Side-by-side trials: one prompt can be tried on hosted models and on ones you run yourself, and the results compared. <span class="claim-src">(<a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>)</span></li>
+<li>Agents can stand alone as a chat app or act as one step inside a workflow. <span class="claim-src">(<a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>)</span></li>
+<li>Run logs show slow steps and token usage (the units AI services bill by), and requests can be traced with Opik, Langfuse or Arize Phoenix. <span class="claim-src">(<a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Running your own copy takes Docker Compose version 2.35.0 or newer, OpenSSL, a live Docker service, and a machine with 4 GiB of memory and two processor cores or more. <span class="claim-src">(<a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>)</span></li>
+<li>A new self-hosted install needs you to generate a secret token for the agent sandbox and put it in the settings file before starting. <span class="claim-src">(<a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>)</span></li>
+<li>For role-based permissions, one company login (SSO) and dedicated support, the maker points to Dify Enterprise. <span class="claim-src">(<a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">server you run</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted or cloud agent</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/langgenius/dify" title="github.com/langgenius/dify, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/langgenius/dify" title="github.com/langgenius/dify, read 2026-12-31" rel="noopener noreferrer">hosted or cloud agent</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/langgenius/dify" title="github.com/langgenius/dify, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a> and <a class="form-word" href="https://github.com/langgenius/dify" title="github.com/langgenius/dify, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +68,37 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Dify, advisory</strong>, December 11, 2026. Dify&#x27;s advisory of December 11, 2026 says certain model plugins on its hosted service, Dify Cloud, were altered without permission between December 8 and 10, creating a risk that model provider API keys were exposed. It says the plugins were restored and possibly affected workspace owners were told to replace their keys. It says self-hosted and on-premises setups were not affected. <span class="claim-src">(<a href="https://dify.ai/blog/dify-cloud-model-plugins-security-update" rel="noopener noreferrer">dify.ai</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>langgenius, CVE-2026-154668</strong>, December 17, 2026. The advisory says an authenticated workspace Member could disable or re-enable models for the whole workspace, disrupting every application that depends on those models. langgenius rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/langgenius/dify/security/advisories/GHSA-94wf-cjw5-5974" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>langgenius, CVE-2026-105761</strong>, August 19, 2026. The advisory says an authenticated user in the same workspace could modify another application&#x27;s MCP server configuration through the PUT endpoint without proper authorization checks. langgenius rates it High and lists 1.16.0 as patched. <span class="claim-src">(<a href="https://github.com/langgenius/dify/security/advisories/GHSA-ccrj-frp2-c945" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>langgenius, GHSA-9c9q-5rj5-mjj2</strong>, July 15, 2026. The advisory says an authenticated console user could view another tenant&#x27;s uploaded file content if they know the target file ID. langgenius rates it High and lists 1.14.2 as patched. <span class="claim-src">(<a href="https://github.com/langgenius/dify/security/advisories/GHSA-9c9q-5rj5-mjj2" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/langgenius/dify/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about langgenius; the advisories published on GitHub for langgenius/dify, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/langgenius/dify" title="github.com/langgenius/dify" rel="noopener noreferrer">GitHub page: dify</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-190" data-claim="wr-190">Running your own copy needs Docker and Docker Compose. <span class="claim-src">(<a href="https://github.com/langgenius/dify" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-191" data-claim="wr-191">You can start on the maker&#x27;s hosted edition instead of your own machine or server. <span class="claim-src">(<a href="https://github.com/langgenius/dify" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

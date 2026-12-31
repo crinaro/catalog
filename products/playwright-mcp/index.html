@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playwright MCP · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Playwright MCP">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/playwright-mcp/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Playwright MCP</h1>
+<p class="standfirst">Lets an AI assistant drive a web browser: open pages, click and type.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A server program that gives an AI assistant control of a browser. It connects through MCP (Model Context Protocol), a shared way for assistants to use outside tools, and builds on Playwright, software for automating browsers. Instead of screenshots, the model gets a text outline of the page: what each element is, what it says, and a reference code used to act on it. To start, you add the server to your assistant (Cursor, VS Code or Claude Code, for instance), then ask it to do something on a web page.</p>
+<p>It drives Chrome, Firefox, WebKit (a browser engine) or Microsoft Edge, and shows the browser window unless you set it otherwise. Built-in tools cover common browser actions, including uploading files. The maker sees it suiting agents that stay with one browser over many steps, such as exploratory testing or tests that repair themselves.</p>
+<p class="claim-src">From <a href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp" rel="noopener noreferrer">GitHub page: playwright-mcp</a>, <a href="https://playwright.dev/docs/getting-started-mcp" title="playwright.dev/docs/getting-started-mcp" rel="noopener noreferrer">playwright.dev page: getting started mcp</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>No vision model needed: it works from the page&#x27;s accessibility tree (a structured outline of its elements), not from pixels. <span class="claim-src">(<a href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp" rel="noopener noreferrer">GitHub page: playwright-mcp</a>, <a href="https://playwright.dev/docs/getting-started-mcp" title="playwright.dev/docs/getting-started-mcp" rel="noopener noreferrer">playwright.dev page: getting started mcp</a>)</span></li>
+<li>Less rereading for the model: after a small change it also lists what differs, and a search tool returns just the matching parts of a large page. <span class="claim-src">(<a href="https://playwright.dev/docs/getting-started-mcp" title="playwright.dev/docs/getting-started-mcp" rel="noopener noreferrer">playwright.dev page: getting started mcp</a>)</span></li>
+<li>Sign-ins and cookies carry over between sessions by default. You can instead keep the profile only in memory, or use an extension to reach tabs already open in Chrome or Edge. <span class="claim-src">(<a href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp" rel="noopener noreferrer">GitHub page: playwright-mcp</a>, <a href="https://playwright.dev/docs/getting-started-mcp" title="playwright.dev/docs/getting-started-mcp" rel="noopener noreferrer">playwright.dev page: getting started mcp</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Tool descriptions and page outlines use up tokens (the units of text a model reads) and fill its working memory. The maker says coding agents may be better served by its separate command-line tool. <span class="claim-src">(<a href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp" rel="noopener noreferrer">GitHub page: playwright-mcp</a>)</span></li>
+<li>The tool for running your own scripts executes any JavaScript inside the server process. The maker says this amounts to remote code execution, so enable it only for clients you trust. <span class="claim-src">(<a href="https://playwright.dev/docs/getting-started-mcp" title="playwright.dev/docs/getting-started-mcp" rel="noopener noreferrer">playwright.dev page: getting started mcp</a>)</span></li>
+<li>By default the browser may request any web address, and the allow and block lists for addresses are not a security boundary. They also do not affect redirects. <span class="claim-src">(<a href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp" rel="noopener noreferrer">GitHub page: playwright-mcp</a>)</span></li>
+<li>A saved browser profile serves one browser at a time, so two assistants working in the same project folder will clash. <span class="claim-src">(<a href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp" rel="noopener noreferrer">GitHub page: playwright-mcp</a>)</span></li>
+<li>By default it reaches files only inside the project folders and cannot open file:// addresses. <span class="claim-src">(<a href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp" rel="noopener noreferrer">GitHub page: playwright-mcp</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp, read 2026-12-30" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2025-9611</strong>, January 7, 2026. The advisory says an attacker could reach every exposed tool on a running MCP server through a victim&#x27;s web browser via DNS rebinding. GitHub rates it High and lists 0.0.40 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-6fg3-hvw7-2fwq" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/microsoft/playwright-mcp/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Microsoft; the advisories published on GitHub for microsoft/playwright-mcp, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/microsoft/playwright-mcp" title="github.com/microsoft/playwright-mcp" rel="noopener noreferrer">GitHub page: playwright-mcp</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://playwright.dev/docs/getting-started-mcp" title="playwright.dev/docs/getting-started-mcp" rel="noopener noreferrer">playwright.dev page: getting started mcp</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-218" data-claim="wr-218">Your coding client launches it through an npx command. <span class="claim-src">(<a href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-219" data-claim="wr-219">A Docker image can run it as a service. <span class="claim-src">(<a href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

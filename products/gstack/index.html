@@ -21,19 +21,43 @@
 <header class="hero">
 <div class="wrap">
 <h1>gstack</h1>
-<p class="standfirst">A set of Markdown slash commands for Claude Code that provides specialized roles for product, engineering, design, code, and security reviews, as well as QA and release tasks.</p>
+<p class="standfirst">Adds commands to a coding agent that question an idea, review your changes and open a pull request listing what was checked.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README and the project&#x27;s GitHub description, as of 2026-10-02.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A free, MIT-licensed (open-source) set of commands, called skills, made by Garry Tan, President and CEO of Y Combinator. It is for people who build software with Claude Code, Codex CLI or another coding agent. A pull request is a proposed change offered for others to merge. To install it, you ask the agent to get gstack from its GitHub page, then type commands such as /review; in Codex CLI they start with $.</p>
+<p>/office-hours questions you on your idea, one point at a time, and writes a design document, and /review reads all the work on your branch, saved to history or not. /gstack-ship runs your tests, fixes the documentation, scans for leaked keys and opens the pull request; asked to release, it also merges and checks the live site. You need Git and Bun 1.4.2 or later, a tool that runs JavaScript programs.</p>
+<p class="claim-src">From <a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Review fixes bugs it is able to prove, puts design choices to you, and never commits or pushes. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>Typing /careful makes it ask before risky commands. In the maker&#x27;s replay on version 1.115.0.0, all the checks combined flagged 931 of 948 destructive ones; the checks had been tuned on that set, so the maker does not offer it as a forecast. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>It stays light until used: the default install adds 797 tokens (pieces of text) to a new Claude Code session, and full instructions load only when run. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>It can run several agents at once, on your own machine or on Capy, a hosted platform. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>The maker tests it against the same model without it, publishes the losses and says it removes what loses. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The maker says no skill has yet proved clearly helpful on Claude Opus 5.6. On 11 pull requests, /review in version 1.115.0.0 and a plain review found the same 7 bugs, at an average of $9.36 against $0.58. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>By default the command check refuses only wipes of a disk or of home, system or personal folders, and some can slip past, so keep backups. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>When nobody is there to answer, as in automated runs, the checks mostly only warn; in the maker&#x27;s replay they blocked 5 of 948 destructive commands. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>Windows gets only basic support and also needs Node.js; macOS and Linux are fully supported. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>A new install records usage with no name or ID attached; you are told before anything is sent and can turn it off. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+<li>Asking for a second opinion sends your code or plan to Codex or Claude Code under your own login. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +71,30 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>garrytan, GHSA-249x-w96r-pw6c</strong>, October 20, 2026. The advisory says the repository you run in could supply configuration and code that affect a gstack user under that user&#x27;s privileges, including when reviewing an untrusted pull request. garrytan rates it High and lists 1.91.159.0 as patched. <span class="claim-src">(<a href="https://github.com/garrytan/gstack/security/advisories/GHSA-249x-w96r-pw6c" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/garrytan/gstack/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about garrytan; the advisories published on GitHub for garrytan/gstack, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: github.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/garrytan/gstack" title="github.com/garrytan/gstack" rel="noopener noreferrer">GitHub page: gstack</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-114" data-claim="wr-114">Setup links a set of skills into your Claude folder. <span class="claim-src">(<a href="https://github.com/garrytan/gstack" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

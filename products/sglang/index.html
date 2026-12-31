@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>sglang</h1>
-<p class="standfirst">A serving framework for large language and multimodal models that you run on your own machines.</p>
+<p class="standfirst">Server software that runs AI models on your own hardware and answers requests, built for heavy live use.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-22; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>SGLang is open source software that loads a trained AI model and returns its answers to other programs (an inference server). The non-profit organization LMSYS hosts the project. It serves language models, models that also read images, and models that generate images, video or audio. It is designed for fast replies and high volume, from a single GPU (graphics processor) up to large clusters of machines.</p>
+<p>To begin, you download its ready-made Docker image or install the Python package, launch a server for your chosen model and query it. Programs can talk to it through interfaces that follow OpenAI&#x27;s, covering chat, image input and embeddings (lists of numbers that capture meaning). It runs natively on NVIDIA and AMD chips, Intel Xeon processors, Google TPUs and other accelerators.</p>
+<p class="claim-src">From <a href="https://github.com/sgl-project/sglang" title="github.com/sgl-project/sglang" rel="noopener noreferrer">GitHub page: sglang</a>, <a href="https://docs.sglang.io/" title="docs.sglang.io" rel="noopener noreferrer">sglang home page</a>, <a href="https://docs.sglang.io/docs/basic_usage/overview" title="docs.sglang.io/docs/basic_usage/overview" rel="noopener noreferrer">sglang page: basic usage overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Speed and volume: it reuses work on repeated prompt openings (prefix caching) and can spread a model across several GPUs. <span class="claim-src">(<a href="https://docs.sglang.io/" title="docs.sglang.io" rel="noopener noreferrer">sglang home page</a>)</span></li>
+<li>Works with Llama, Qwen, DeepSeek and more, and fits tools written for Hugging Face or OpenAI&#x27;s interfaces. <span class="claim-src">(<a href="https://docs.sglang.io/" title="docs.sglang.io" rel="noopener noreferrer">sglang home page</a>)</span></li>
+<li>Used at large scale: the project says it generates trillions of tokens (chunks of text) a day on more than 400,000 GPUs. <span class="claim-src">(<a href="https://docs.sglang.io/" title="docs.sglang.io" rel="noopener noreferrer">sglang home page</a>)</span></li>
+<li>Connects with major frameworks for reinforcement learning, a way of training models by rewarding good results. <span class="claim-src">(<a href="https://docs.sglang.io/" title="docs.sglang.io" rel="noopener noreferrer">sglang home page</a>)</span></li>
+<li>It can stream replies as they are produced, request tool calls and process several prompts at once from Python. <span class="claim-src">(<a href="https://docs.sglang.io/" title="docs.sglang.io" rel="noopener noreferrer">sglang home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The main setup guide is written for Linux with NVIDIA GPUs and a driver that works with CUDA 13, NVIDIA&#x27;s GPU computing software. Apple Silicon Macs have their own instructions. <span class="claim-src">(<a href="https://docs.sglang.io/docs/get-started/install" title="docs.sglang.io/docs/get-started/install" rel="noopener noreferrer">sglang page: install</a>, <a href="https://docs.sglang.io/docs/get-started/examples" title="docs.sglang.io/docs/get-started/examples" rel="noopener noreferrer">sglang page: examples</a>)</span></li>
+<li>Support for CUDA 12 has ended: version 0.5.19 was the last release that offered it. <span class="claim-src">(<a href="https://docs.sglang.io/docs/get-started/install" title="docs.sglang.io/docs/get-started/install" rel="noopener noreferrer">sglang page: install</a>)</span></li>
+<li>The plain Python install mixes a CUDA 13.2 build of PyTorch, the underlying machine learning library, with SGLang parts built for 13.4, a pairing its automated tests do not cover. <span class="claim-src">(<a href="https://docs.sglang.io/docs/get-started/install" title="docs.sglang.io/docs/get-started/install" rel="noopener noreferrer">sglang page: install</a>)</span></li>
+<li>FlashInfer, the default engine for the attention step, works only on NVIDIA chips rated sm75 or higher. <span class="claim-src">(<a href="https://docs.sglang.io/docs/get-started/install" title="docs.sglang.io/docs/get-started/install" rel="noopener noreferrer">sglang page: install</a>)</span></li>
+<li>Building from source needs Rust&#x27;s build tool, cargo, and fails without it. <span class="claim-src">(<a href="https://docs.sglang.io/docs/get-started/install" title="docs.sglang.io/docs/get-started/install" rel="noopener noreferrer">sglang page: install</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">model server</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/sgl-project/sglang" title="github.com/sgl-project/sglang, read 2026-12-31" rel="noopener noreferrer">model server</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/sgl-project/sglang" title="github.com/sgl-project/sglang, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/sgl-project/sglang" title="github.com/sgl-project/sglang, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/sgl-project/sglang" title="github.com/sgl-project/sglang, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,38 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>sgl-project, CVE-2026-126021</strong>, December 16, 2026. The advisory says any client able to reach a diffusion video server could run code on it without credentials by naming a frame-interpolation checkpoint that the attacker controls. sgl-project rates it Critical and lists 0.5.23 as patched. <span class="claim-src">(<a href="https://github.com/sgl-project/sglang/security/advisories/GHSA-6c2x-4694-jcfw" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>sgl-project, CVE-2026-93088</strong>, December 16, 2026. The advisory says any client that could reach the orchestrator&#x27;s scheduler port in a diffusion disaggregated serving setup could run arbitrary code on that host. sgl-project rates it Critical and lists 1.0.0 as patched. <span class="claim-src">(<a href="https://github.com/sgl-project/sglang/security/advisories/GHSA-fm7p-7wpc-xq28" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>sgl-project, CVE-2026-15978</strong>, December 16, 2026. The advisory says an attacker could steal or replace model weights on any server whose HTTP port is reachable and has no API key configured. sgl-project rates it Critical and lists 1.0.0 as patched. <span class="claim-src">(<a href="https://github.com/sgl-project/sglang/security/advisories/GHSA-cpqq-22v3-2wfm" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/sgl-project/sglang/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about sgl-project; the advisories published on GitHub for sgl-project/sglang, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: kb.cert.org. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/sgl-project/sglang" title="github.com/sgl-project/sglang" rel="noopener noreferrer">GitHub page: sglang</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.sglang.io/" title="docs.sglang.io" rel="noopener noreferrer">sglang home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.sglang.io/docs/basic_usage/overview" title="docs.sglang.io/docs/basic_usage/overview" rel="noopener noreferrer">sglang page: basic usage overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.sglang.io/docs/get-started/examples" title="docs.sglang.io/docs/get-started/examples" rel="noopener noreferrer">sglang page: examples</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.sglang.io/docs/get-started/install" title="docs.sglang.io/docs/get-started/install" rel="noopener noreferrer">sglang page: install</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/sgl-project/sglang" title="github.com/sgl-project/sglang" rel="noopener noreferrer">GitHub page: sglang</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-292" data-claim="wr-292">A published Docker image contains the server and its dependencies. <span class="claim-src">(<a href="https://github.com/sgl-project/sglang" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-293" data-claim="wr-293">It can also be installed with Python packaging tools. <span class="claim-src">(<a href="https://github.com/sgl-project/sglang" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-294" data-claim="wr-294">The containerized server is what serves the models. <span class="claim-src">(<a href="https://github.com/sgl-project/sglang" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

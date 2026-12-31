@@ -21,12 +21,32 @@
 <header class="hero">
 <div class="wrap">
 <h1>Microsoft Fabric Activator</h1>
-<p class="standfirst">Activator, Microsoft Fabric&#x27;s engine for detecting events and applying rules.</p>
+<p class="standfirst">Watches incoming data and starts an action, such as a Teams message or an email, when a condition you set is met.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A no-code event detection service inside Microsoft Fabric, a hosted data platform. It turns streams of data into automatic actions. Each activator is tied to a Fabric capacity, and pay-as-you-go cost builds up only while rules are actively running. Events such as sensor readings or file arrivals come from eventstreams (Fabric&#x27;s live data feeds, fed by IoT devices, Azure Event Hubs and other sources), or from Power BI reports and Real-Time dashboards.</p>
+<p>Events are grouped by a shared ID, for instance one group per device, and each is checked against rules: a threshold, a rising or falling value, leaving a range, or data that stops arriving. A rule that fires can run a Fabric pipeline or notebook, start a Power Automate flow (Microsoft&#x27;s workflow tool), send a Teams message or connect to outside systems. You deploy an activator in a workspace and tie it to data sources; several can watch one stream.</p>
+<p class="claim-src">From <a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduc…" rel="noopener noreferrer">learn.microsoft.com page: activator introduction</a>, <a href="https://learn.microsoft.com/en-us/fabric/security/security-overview" title="learn.microsoft.com/en-us/fabric/security/security-overview" rel="noopener noreferrer">learn.microsoft.com page: security overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Quick reaction: Microsoft cites delays below a second for rules that keep no state, applied to live streams. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduc…" rel="noopener noreferrer">learn.microsoft.com page: activator introduction</a>)</span></li>
+<li>It remembers each object&#x27;s state over time, so it can spot patterns, and it fires when a value crosses a threshold rather than merely staying past it. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduc…" rel="noopener noreferrer">learn.microsoft.com page: activator introduction</a>)</span></li>
+<li>Before turning a rule on, you can preview how often it would have fired on past data, which helps avoid floods of alerts. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduc…" rel="noopener noreferrer">learn.microsoft.com page: activator introduction</a>)</span></li>
+<li>Separate activators can apply different business rules to the same stream side by side. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduc…" rel="noopener noreferrer">learn.microsoft.com page: activator introduction</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Alerts cannot be created from reports using Dynamic M parameters or from the Capacity Metrics app, and SQL analytics endpoints are not currently supported. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitations" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitati…" rel="noopener noreferrer">learn.microsoft.com page: activator limitations</a>)</span></li>
+<li>Email alerts reach only addresses in the creator&#x27;s domain or other verified domains of their organization&#x27;s Microsoft Entra directory; outside and guest addresses are refused. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitations" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitati…" rel="noopener noreferrer">learn.microsoft.com page: activator limitations</a>)</span></li>
+<li>On Power BI report maps, only the Location field works; latitude and longitude fields are not supported. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitations" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitati…" rel="noopener noreferrer">learn.microsoft.com page: activator limitations</a>)</span></li>
+<li>A dashboard tile behind an alert must use a KQL query (Microsoft&#x27;s query language) on changing data, one predefined time range and no time series. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitations" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitati…" rel="noopener noreferrer">learn.microsoft.com page: activator limitations</a>)</span></li>
+<li>Every distinct object key uses memory and compute, and Microsoft advises careful profiling above 10,000 objects. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-rules-overview" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-rules-ov…" rel="noopener noreferrer">learn.microsoft.com page: activator rules overview</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -46,14 +66,31 @@
 <li><strong>Compliance</strong>: ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HIPAA BAA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HITRUST (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); GDPR (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
 <li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-23: <a href="https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-dod-il5" rel="noopener noreferrer">trust page, learn.microsoft.com</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-dod-il5" rel="noopener noreferrer">trust page, learn.microsoft.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<p>These advisories are about Microsoft Fabric, the platform Activator is part of. They may not apply to Activator itself.</p>
+<ul>
+<li><strong>GitHub, CVE-2026-69843</strong>, September 18, 2026. The advisory says an unauthorized attacker could elevate privileges over a network through a spoofing issue in Microsoft Fabric. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-v78g-wqrm-wm64" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-63509</strong>, August 20, 2026. The advisory says an authorized attacker could elevate their privileges over the network through a path traversal issue. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-3r75-wcfw-gxm8" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-70178</strong>, September 3, 2026. The advisory says an authorized attacker could gain elevated privileges over a network because Microsoft Fabric lacks an authorization check. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-cxfp-3qwv-3cv4" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Microsoft; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://learn.microsoft.com/en-us/fabric/security/security-overview" title="learn.microsoft.com/en-us/fabric/security/security-overview" rel="noopener noreferrer">learn.microsoft.com page: security overview</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduc…" rel="noopener noreferrer">learn.microsoft.com page: activator introduction</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduc…" rel="noopener noreferrer">learn.microsoft.com page: activator introduction</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitations" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-limitati…" rel="noopener noreferrer">learn.microsoft.com page: activator limitations</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-rules-overview" title="learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-rules-ov…" rel="noopener noreferrer">learn.microsoft.com page: activator rules overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/fabric/security/security-overview" title="learn.microsoft.com/en-us/fabric/security/security-overview" rel="noopener noreferrer">learn.microsoft.com page: security overview</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>
@@ -62,6 +99,10 @@
 <li class="claim" id="c-pl-67" data-claim="pl-67">Microsoft&#x27;s Fabric security overview says Fabric is a SaaS platform. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/fabric/security/security-overview" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-11-18)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

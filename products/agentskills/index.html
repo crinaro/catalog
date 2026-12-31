@@ -21,19 +21,38 @@
 <header class="hero">
 <div class="wrap">
 <h1>agentskills</h1>
-<p class="standfirst">A specification for the frontmatter fields of a skill file, plus a validator.</p>
+<p class="standfirst">A shared, open format for giving AI agents new know-how by putting instructions in a folder.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the maintainer&#x27;s own site, as of 2026-09-10.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Capable agents often lack the background to do real work reliably. Skills put procedures and company or personal context into folders an agent loads when needed. A skill is a folder with a file called SKILL.md, which holds a name, a description and instructions. It can also carry scripts, reference documents and templates. Anthropic created the format and released it as an open standard, and others can contribute to it.</p>
+<p>An agent first reads only each skill&#x27;s name and description. When a task matches, it reads the full instructions, then follows them, running bundled code if needed. People start with the documentation, specification and example skills, and use skills in the many agent tools that support them. Code in the project&#x27;s repository is under Apache 2.0 and its documentation under CC-BY-4.0.</p>
+<p class="claim-src">From <a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Specialist knowledge, from legal review to data analysis, can be captured once as reusable instructions. <span class="claim-src">(<a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a>)</span></li>
+<li>Jobs with several steps become consistent procedures that can be audited. <span class="claim-src">(<a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a>)</span></li>
+<li>One skill can be used by any agent that supports the format. <span class="claim-src">(<a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a>)</span></li>
+<li>Agents can keep many skills available while using little of their context, the limited text a model can consider at once. <span class="claim-src">(<a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Reuse across products is promised for agents compatible with the format; the project keeps a showcase of tools that support it. <span class="claim-src">(<a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a>)</span></li>
+<li>Every skill needs a SKILL.md file giving at least a name, a description and instructions for the task. <span class="claim-src">(<a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span>, <span class="form-word" title="from our list of products; no page was read for this form">validator</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a>, <span class="form-word" title="from our list of products; no page was read for this form">validator</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,9 +66,18 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about agentskills; the advisories published on GitHub for agentskills/agentskills, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/agentskills/agentskills" title="github.com/agentskills/agentskills" rel="noopener noreferrer">GitHub page: agentskills</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>

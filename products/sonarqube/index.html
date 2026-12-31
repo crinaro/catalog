@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SonarQube · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="SonarQube">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/sonarqube/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>SonarQube</h1>
+<p class="standfirst">Checks source code for bugs and security holes before release, whether people or AI agents wrote it.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A code analysis platform from SonarSource. It examines source code for bugs, security holes and structural problems, and says what to fix and why. Its Community Build costs nothing, is open source and runs on your own machines. The paid editions are SonarQube Server, which you also host, and SonarQube Cloud. The maker&#x27;s case: AI now produces code more quickly than people can review it, so changes ship before anyone has confirmed their behavior.</p>
+<p>For your own server, the maker suggests a Docker image or Helm chart (ready-made packages for running it in containers). You then install scanners where the analysis will run. Findings appear in your CI (automated build and test) pipeline, in pull requests, and in editors such as VS Code, IntelliJ, Visual Studio or Eclipse through SonarQube for IDE. SonarQube Cloud, the hosted service, has two paid plans, Enterprise and Team; Team starts at $34 a month for up to 100,000 lines of code. A free tier covers non-public projects up to 50,000 lines of code. Server editions are priced per instance per year, by lines of code.</p>
+<p class="claim-src">From <a href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube" rel="noopener noreferrer">GitHub page: sonarqube</a>, <a href="https://docs.sonarsource.com/sonarqube-server/" title="docs.sonarsource.com/sonarqube-server" rel="noopener noreferrer">docs.sonarsource.com page: sonarqube server</a>, <a href="https://docs.sonarsource.com/sonarqube-server/server-installation/introduction" title="docs.sonarsource.com/sonarqube-server/server-installation/introduction" rel="noopener noreferrer">docs.sonarsource.com page: server installation introduction</a>, <a href="https://www.sonarsource.com/plans-and-pricing/" title="www.sonarsource.com/plans-and-pricing" rel="noopener noreferrer">sonarsource.com page: plans and pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Repeatable results: the same code gives the same findings, each traceable and explaining what is wrong and why it matters. <span class="claim-src">(<a href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube" rel="noopener noreferrer">GitHub page: sonarqube</a>)</span></li>
+<li>A Quality Gate, a pass-or-fail test on newly changed code, is set once and enforced automatically. Checking pull requests comes with the commercial editions, Server and Cloud. <span class="claim-src">(<a href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube" rel="noopener noreferrer">GitHub page: sonarqube</a>, <a href="https://www.sonarsource.com/plans-and-pricing/" title="www.sonarsource.com/plans-and-pricing" rel="noopener noreferrer">sonarsource.com page: plans and pricing</a>)</span></li>
+<li>Paid editions trace outside input through functions and files to find injection flaws (hostile commands slipped in as data), with fewer false alarms, the maker says. <span class="claim-src">(<a href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube" rel="noopener noreferrer">GitHub page: sonarqube</a>, <a href="https://www.sonarsource.com/products/sonarqube/" title="www.sonarsource.com/products/sonarqube" rel="noopener noreferrer">sonarsource.com page: sonarqube</a>)</span></li>
+<li>The self-run server is aimed at teams required to keep their code and results on their own infrastructure. <span class="claim-src">(<a href="https://www.sonarsource.com/products/sonarqube/" title="www.sonarsource.com/products/sonarqube" rel="noopener noreferrer">sonarsource.com page: sonarqube</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The free Community Build covers only some of the more than 40 supported languages. <span class="claim-src">(<a href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube" rel="noopener noreferrer">GitHub page: sonarqube</a>)</span></li>
+<li>Analysis of branches and pull requests, secrets detection and infrastructure-code checks come with Server and Cloud, not the free build. <span class="claim-src">(<a href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube" rel="noopener noreferrer">GitHub page: sonarqube</a>)</span></li>
+<li>Dependency scanning, among other capabilities, needs the Advanced Security subscription as well, offered with SonarQube Cloud&#x27;s Team and Enterprise plans and with SonarQube Server&#x27;s Enterprise edition. <span class="claim-src">(<a href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube" rel="noopener noreferrer">GitHub page: sonarqube</a>, <a href="https://www.sonarsource.com/plans-and-pricing/" title="www.sonarsource.com/plans-and-pricing" rel="noopener noreferrer">sonarsource.com page: plans and pricing</a>)</span></li>
+<li>On SonarQube Server, the AI agent features are optional extras for the Enterprise and Data Center editions. They run only as containers, and each agent needs its own subscription. <span class="claim-src">(<a href="https://docs.sonarsource.com/sonarqube-server/server-installation/introduction" title="docs.sonarsource.com/sonarqube-server/server-installation/introduction" rel="noopener noreferrer">docs.sonarsource.com page: server installation introduction</a>)</span></li>
+<li>On SonarQube Server, default permissions let members of the standard user group view branch status for every project. <span class="claim-src">(<a href="https://docs.sonarsource.com/sonarqube-server/server-installation/introduction" title="docs.sonarsource.com/sonarqube-server/server-installation/introduction" rel="noopener noreferrer">docs.sonarsource.com page: server installation introduction</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-code-review">Code review</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube, read 2026-12-30" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube, read 2026-12-30" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2020-37020</strong>, January 29, 2026. The advisory says local attackers could gain elevated system privileges on the host by replacing the wrapper executable before a service restart. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-xfp6-9wpp-48px" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2025-62292</strong>, October 10, 2025. The advisory says a logged-in user with basic permissions could retrieve administrator-level user details such as email addresses belonging to other accounts through a specific endpoint. GitHub rates it Medium. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-8x4q-773g-q756" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about SonarSource; the advisories published on GitHub for SonarSource/sonarqube, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://docs.sonarsource.com/sonarqube-server/" title="docs.sonarsource.com/sonarqube-server" rel="noopener noreferrer">docs.sonarsource.com page: sonarqube server</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.sonarsource.com/sonarqube-server/server-installation/introduction" title="docs.sonarsource.com/sonarqube-server/server-installation/introduction" rel="noopener noreferrer">docs.sonarsource.com page: server installation introduction</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/SonarSource/sonarqube" title="github.com/SonarSource/sonarqube" rel="noopener noreferrer">GitHub page: sonarqube</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.sonarsource.com/plans-and-pricing/" title="www.sonarsource.com/plans-and-pricing" rel="noopener noreferrer">sonarsource.com page: plans and pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.sonarsource.com/products/sonarqube/" title="www.sonarsource.com/products/sonarqube" rel="noopener noreferrer">sonarsource.com page: sonarqube</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Cloudflare AI Gateway</h1>
-<p class="standfirst">A gateway feature of Cloudflare&#x27;s edge platform that adds usage analytics, response caching, rate limiting and automatic model fallback in front of one or more model providers.</p>
+<p class="standfirst">Sits between your AI application and the model providers, to show what is being used and limit what it costs.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Teams building AI features need to see how people use them and keep the traffic under control. AI Gateway is Cloudflare&#x27;s service for that. You connect your application to it, and requests then pass through on their way to providers such as OpenAI, Anthropic, Google or Cloudflare&#x27;s own Workers AI. A dashboard reports how many requests were made, how many tokens (the chunks of text models bill by) were used, what it cost, and where errors happened.</p>
+<p>It can answer repeated requests from a cache, cap how many requests arrive, retry failed ones and fall back to another model. Getting started takes a Cloudflare account and, the maker says, a single line of code. It is available on all plans, and core features including analytics, caching and rate limiting are currently free.</p>
+<p class="claim-src">From <a href="https://developers.cloudflare.com/ai-gateway/" title="developers.cloudflare.com/ai-gateway" rel="noopener noreferrer">developers.cloudflare.com page: ai gateway</a>, <a href="https://developers.cloudflare.com/ai-gateway/reference/pricing/" title="developers.cloudflare.com/ai-gateway/reference/pricing" rel="noopener noreferrer">developers.cloudflare.com page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Identical requests are served from Cloudflare&#x27;s cache, which the maker says cuts delay by up to 90% and avoids paying the provider again. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/features/" title="developers.cloudflare.com/ai-gateway/features" rel="noopener noreferrer">developers.cloudflare.com page: features</a>)</span></li>
+<li>Dollar budgets: it blocks requests once spending reaches a limit for a time window, which can be set by model, provider, user or team. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/features/spend-limits/" title="developers.cloudflare.com/ai-gateway/features/spend-limits" rel="noopener noreferrer">developers.cloudflare.com page: spend limits</a>)</span></li>
+<li>One Cloudflare bill can cover several providers through prepaid credits, with provider model prices passed on without markup. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/features/unified-billing/" title="developers.cloudflare.com/ai-gateway/features/unified-billing" rel="noopener noreferrer">developers.cloudflare.com page: unified billing</a>, <a href="https://developers.cloudflare.com/ai-gateway/reference/pricing/" title="developers.cloudflare.com/ai-gateway/reference/pricing" rel="noopener noreferrer">developers.cloudflare.com page: pricing</a>)</span></li>
+<li>Scanning for sensitive data is free on all plans; without a Zero Trust (Cloudflare&#x27;s access-control product) subscription you get two ready-made rule sets, one for financial details and one for social insurance or national ID numbers. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/reference/pricing/" title="developers.cloudflare.com/ai-gateway/reference/pricing" rel="noopener noreferrer">developers.cloudflare.com page: pricing</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Buying credits for the combined bill adds a 5% fee, and self-serve purchases need a credit or debit card. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/reference/pricing/" title="developers.cloudflare.com/ai-gateway/reference/pricing" rel="noopener noreferrer">developers.cloudflare.com page: pricing</a>)</span></li>
+<li>The maker says Policies now replace spend limits; existing limit rules keep working until you move them. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/features/spend-limits/" title="developers.cloudflare.com/ai-gateway/features/spend-limits" rel="noopener noreferrer">developers.cloudflare.com page: spend limits</a>)</span></li>
+<li>Spend limits lag slightly, so a burst of simultaneous requests can briefly overshoot, and each gateway allows up to 20 rules. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/features/spend-limits/" title="developers.cloudflare.com/ai-gateway/features/spend-limits" rel="noopener noreferrer">developers.cloudflare.com page: spend limits</a>)</span></li>
+<li>The content-checking feature called Guardrails is charged as model usage on Workers AI, so its cost grows with the length of the text checked. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/reference/pricing/" title="developers.cloudflare.com/ai-gateway/reference/pricing" rel="noopener noreferrer">developers.cloudflare.com page: pricing</a>)</span></li>
+<li>When sensitive-data scanning covers streamed responses, you receive nothing until the whole answer has arrived from the provider. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/features/dlp/" title="developers.cloudflare.com/ai-gateway/features/dlp" rel="noopener noreferrer">developers.cloudflare.com page: dlp</a>)</span></li>
+<li>That scanning reads raw text only; it does not decode encoded images or attached files, or follow links. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/features/dlp/" title="developers.cloudflare.com/ai-gateway/features/dlp" rel="noopener noreferrer">developers.cloudflare.com page: dlp</a>)</span></li>
+<li>Accounts whose first gateway dates from September 24, 2026 or later keep their logs in Workers Logs, another Cloudflare product, under its own pricing and retention rules. <span class="claim-src">(<a href="https://developers.cloudflare.com/ai-gateway/reference/pricing/" title="developers.cloudflare.com/ai-gateway/reference/pricing" rel="noopener noreferrer">developers.cloudflare.com page: pricing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,6 +56,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a> (main layer)</td></tr>
 <tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">gateway</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -43,9 +67,31 @@
 <li><strong>Compliance</strong>: SOC 2 Type II (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27701 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
 <li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26: <a href="https://www.cloudflare.com/trust-hub/" rel="noopener noreferrer">trust page, www.cloudflare.com</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://www.cloudflare.com/trust-hub/" rel="noopener noreferrer">trust page, www.cloudflare.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Cloudflare; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://developers.cloudflare.com/ai-gateway/" title="developers.cloudflare.com/ai-gateway" rel="noopener noreferrer">developers.cloudflare.com page: ai gateway</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.cloudflare.com/ai-gateway/features/" title="developers.cloudflare.com/ai-gateway/features" rel="noopener noreferrer">developers.cloudflare.com page: features</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.cloudflare.com/ai-gateway/features/dlp/" title="developers.cloudflare.com/ai-gateway/features/dlp" rel="noopener noreferrer">developers.cloudflare.com page: dlp</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.cloudflare.com/ai-gateway/features/spend-limits/" title="developers.cloudflare.com/ai-gateway/features/spend-limits" rel="noopener noreferrer">developers.cloudflare.com page: spend limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.cloudflare.com/ai-gateway/features/unified-billing/" title="developers.cloudflare.com/ai-gateway/features/unified-billing" rel="noopener noreferrer">developers.cloudflare.com page: unified billing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.cloudflare.com/ai-gateway/reference/pricing/" title="developers.cloudflare.com/ai-gateway/reference/pricing" rel="noopener noreferrer">developers.cloudflare.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: developers.cloudflare.com, by Cloudflare, Inc. (license stated on <span data-host="developers.cloudflare.com"><a href="https://github.com/cloudflare/cloudflare-docs" title="github.com/cloudflare/cloudflare-docs" rel="noopener noreferrer">this github.com page</a>, read 2026-12-30</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and Cloudflare, Inc. does not endorse them.</p>
 </div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>

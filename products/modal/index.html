@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>Modal</h1>
-<p class="standfirst">A general-purpose serverless platform for running arbitrary code on CPU or GPU at scale, used for model serving and batch inference, that also offers sandboxed execution.</p>
+<p class="standfirst">Runs AI work, from serving and training models to code sandboxes, on cloud computers that scale with demand.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A paid hosted platform for training models, building agents and running AI applications. Modal hosts everything and charges by the second of use. You write code, mostly in Python, that also states the container image and GPUs (chips used for AI) it needs; Modal packages it in a container and runs it in its cloud. To begin, you make an account, install the modal Python package, run one command to sign in and start jobs.</p>
+<p>Uses include serving language, image and audio models, fine-tuning, large batch jobs, turning a function into a web address and sandboxes (isolated environments) for code that AI writes. It draws capacity from all the major clouds and adds containers as traffic rises. Starter has no monthly fee beyond compute and includes $30 of compute credits a month; Team is $250 a month plus compute, with $100 of credits.</p>
+<p class="claim-src">From <a href="https://modal.com" title="modal.com" rel="noopener noreferrer">Modal home page</a>, <a href="https://modal.com/docs/guide" title="modal.com/docs/guide" rel="noopener noreferrer">Modal page: guide</a>, <a href="https://modal.com/pricing" title="modal.com/pricing" rel="noopener noreferrer">Modal page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Scales to thousands of GPUs and CPUs at peak and back to nothing afterward, without quota requests or long waits. <span class="claim-src">(<a href="https://modal.com" title="modal.com" rel="noopener noreferrer">Modal home page</a>)</span></li>
+<li>By Modal&#x27;s figures, sandboxes can be created at a rate above a million a minute, and large custom images start in under a second. <span class="claim-src">(<a href="https://modal.com" title="modal.com" rel="noopener noreferrer">Modal home page</a>)</span></li>
+<li>Sandboxes need no CPU or memory reserved in advance, you are billed for what you use, and cost controls are built in. If you choose to reserve capacity, it is billed even while idle. <span class="claim-src">(<a href="https://modal.com" title="modal.com" rel="noopener noreferrer">Modal home page</a>, <a href="https://modal.com/pricing" title="modal.com/pricing" rel="noopener noreferrer">Modal page: pricing</a>)</span></li>
+<li>Everything is written as code, the environment and choice of GPU included, with no separate YAML configuration files. <span class="claim-src">(<a href="https://modal.com/docs/guide" title="modal.com/docs/guide" rel="noopener noreferrer">Modal page: guide</a>)</span></li>
+<li>Logs and metrics for each function and sandbox, which can be exported to tools such as Datadog through OpenTelemetry, a monitoring standard. <span class="claim-src">(<a href="https://modal.com" title="modal.com" rel="noopener noreferrer">Modal home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Running on a GPU requires a valid payment method on your account. <span class="claim-src">(<a href="https://modal.com/docs/guide" title="modal.com/docs/guide" rel="noopener noreferrer">Modal page: guide</a>)</span></li>
+<li>Modal functions are written mainly in Python; JavaScript, TypeScript and Go can call them, run sandboxes and manage resources. <span class="claim-src">(<a href="https://modal.com/docs/guide" title="modal.com/docs/guide" rel="noopener noreferrer">Modal page: guide</a>)</span></li>
+<li>Each container or sandbox is billed for at least 0.125 of a CPU core and 128 MiB of memory. <span class="claim-src">(<a href="https://modal.com/pricing" title="modal.com/pricing" rel="noopener noreferrer">Modal page: pricing</a>)</span></li>
+<li>Sandbox rates are $0.1419 per core-hour and $0.024 per GiB of memory per hour, charged on active use; Modal equates them to $0.05 and $0.018 under fixed billing. Capacity you request is billed even when idle. <span class="claim-src">(<a href="https://modal.com/pricing" title="modal.com/pricing" rel="noopener noreferrer">Modal page: pricing</a>)</span></li>
+<li>Plans cap scale: Starter allows 3 seats, 250 containers and 10 GPUs at once, Team 10,000 containers and 50 GPUs, while Enterprise limits are custom. <span class="claim-src">(<a href="https://modal.com/pricing" title="modal.com/pricing" rel="noopener noreferrer">Modal page: pricing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">model server</span>, <span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://modal.com" title="modal.com, read 2026-12-31" rel="noopener noreferrer">model server</a>, <a class="form-word" href="https://modal.com/docs/guide" title="modal.com/docs/guide, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://modal.com/docs/guide" title="modal.com/docs/guide, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://modal.com" title="modal.com, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://modal.com/docs/guide" title="modal.com/docs/guide, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,30 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Modal Labs; the advisories published on GitHub for modal-labs/modal-client, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://modal.com" title="modal.com" rel="noopener noreferrer">Modal home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://modal.com" title="modal.com" rel="noopener noreferrer">Modal home page</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://modal.com/docs/guide" title="modal.com/docs/guide" rel="noopener noreferrer">Modal page: guide</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://modal.com/pricing" title="modal.com/pricing" rel="noopener noreferrer">Modal page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-226" data-claim="wr-226">You add a Python package on your own computer. <span class="claim-src">(<a href="https://modal.com/docs/guide" rel="noopener noreferrer">modal.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-227" data-claim="wr-227">Workloads run on Modal cloud infrastructure. <span class="claim-src">(<a href="https://modal.com" rel="noopener noreferrer">modal.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-228" data-claim="wr-228">Modal serves open models through its own APIs. <span class="claim-src">(<a href="https://modal.com/docs/guide" rel="noopener noreferrer">modal.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>Amazon EventBridge</h1>
-<p class="standfirst">AWS&#x27;s event bus service.</p>
+<p class="standfirst">Connects parts of an application by passing events between them, so developers can build systems that react to what happens.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An event is a message that something happened. Amazon EventBridge is an AWS service that carries events between components, so they need not be wired tightly to one another, and you manage no servers for it. Events can come from your own applications, AWS services and software from other companies, and go on to the applications that need them. Platform teams use it to route events across company accounts, and developers to choose which events a service receives and how delivery is retried.</p>
+<p>You start with an AWS account and, for new projects, the Custom Event Bus, a router that delivers events to subscribers you create. Buses suit many senders and many receivers; a separate feature called Pipes links one source to one target, with changes to the data along the way. A scheduler can also run tasks once or on a repeating timetable.</p>
+<p class="claim-src">From <a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb what is</a>, <a href="https://aws.amazon.com/eventbridge/" title="aws.amazon.com/eventbridge" rel="noopener noreferrer">aws.amazon.com page: eventbridge</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Workflows and links between cloud software can be set up without custom integration code. <span class="claim-src">(<a href="https://aws.amazon.com/eventbridge/" title="aws.amazon.com/eventbridge" rel="noopener noreferrer">aws.amazon.com page: eventbridge</a>)</span></li>
+<li>AWS says a bus handles tens of thousands of subscribers, keeps events up to 365 days and accepts formats such as JSON, Avro and Protobuf. <span class="claim-src">(<a href="https://aws.amazon.com/eventbridge/" title="aws.amazon.com/eventbridge" rel="noopener noreferrer">aws.amazon.com page: eventbridge</a>)</span></li>
+<li>Where sequence matters, it can keep events in order, and ordered and unordered events can share a bus. <span class="claim-src">(<a href="https://aws.amazon.com/eventbridge/" title="aws.amazon.com/eventbridge" rel="noopener noreferrer">aws.amazon.com page: eventbridge</a>)</span></li>
+<li>One bus can be shared across the accounts of an organization. <span class="claim-src">(<a href="https://aws.amazon.com/eventbridge/" title="aws.amazon.com/eventbridge" rel="noopener noreferrer">aws.amazon.com page: eventbridge</a>)</span></li>
+<li>Events can be saved in an archive and replayed later. <span class="claim-src">(<a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb archive</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Events replayed from an archive may come back in a different order from the one they were stored in; the replay works through them in one-minute intervals. <span class="claim-src">(<a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb archive</a>)</span></li>
+<li>An archive replays only to the bus the events came from, with at most ten replays running at once per account and Region. <span class="claim-src">(<a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb archive</a>)</span></li>
+<li>Archives are charged for, keep events indefinitely unless you set otherwise, and cannot be moved to another source bus once created. <span class="claim-src">(<a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb archive</a>)</span></li>
+<li>Scheduled rules are now a legacy feature; AWS offers EventBridge Scheduler for timed tasks. <span class="claim-src">(<a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb rules</a>)</span></li>
+<li>Not every feature is offered in every AWS Region. <span class="claim-src">(<a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb what is</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -44,16 +65,27 @@
 <div class="compliance">
 <ul>
 <li><strong>Compliance</strong>: SOC 2 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27001:2022 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HIPAA BAA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); GDPR; DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
-<li><strong>Data</strong>: Training use <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
+<li><strong>Data</strong>: Training use <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention and zero-retention option <span class="term" tabindex="0" data-term="status-conditional" aria-label="Only under a condition: Every sentence found holds only under a condition, such as a setting or a signed agreement.">only under a condition<span class="tip" aria-hidden="true">Every sentence found holds only under a condition, such as a setting or a signed agreement.</span></span>; data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-23: <a href="https://aws.amazon.com/compliance/hipaa-compliance/" rel="noopener noreferrer">trust page, aws.amazon.com</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://aws.amazon.com/compliance/data-privacy-faq/" rel="noopener noreferrer">trust page, aws.amazon.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Amazon Web Services; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb what is</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://aws.amazon.com/eventbridge/" title="aws.amazon.com/eventbridge" rel="noopener noreferrer">aws.amazon.com page: eventbridge</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://aws.amazon.com/eventbridge/" title="aws.amazon.com/eventbridge" rel="noopener noreferrer">aws.amazon.com page: eventbridge</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb archive</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb rules</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html" title="docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html" rel="noopener noreferrer">docs.aws.amazon.com page: eb what is</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>

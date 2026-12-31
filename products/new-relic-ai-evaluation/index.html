@@ -21,12 +21,31 @@
 <header class="hero">
 <div class="wrap">
 <h1>New Relic AI Evaluation</h1>
-<p class="standfirst">A capability of New Relic AI Observability that uses an asynchronous LLM-as-a-judge service to score live telemetry, such as for hallucinations and prompt injections, and attaches those scores to traces beside infrastructure and cost data.</p>
+<p class="standfirst">Scores the answers of a live AI application, so engineers can find which part of a request went wrong.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-11; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A hosted feature of New Relic&#x27;s observability platform, the company&#x27;s service for watching how software behaves in operation. It sits within the platform&#x27;s AI Observability tools. New Relic charges for the platform by usage and offers a free tier. The maker&#x27;s case: generative AI can fail in quiet ways, such as making things up or changing behavior after a model vendor updates, and ordinary application measurements miss this.</p>
+<p>Developers and operations engineers use it. A second AI model acts as judge: it reads live data from the running application and scores it, in the background. The scores are attached to traces, the records of each request&#x27;s path through the system. New Relic announced it in October 2026, saying a public preview would open that November.</p>
+<p class="claim-src">From <a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>, <a href="https://newrelic.com/pricing" title="newrelic.com/pricing" rel="noopener noreferrer">newrelic.com page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It automatically scores live traffic for made-up answers, data leaks and prompt injections (hidden instructions meant to hijack a model), in place of manual review. <span class="claim-src">(<a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>)</span></li>
+<li>Scores sit on the same trace as the rest of the request, so a team can tell in one view whether the prompt, the database used to look up text or the infrastructure failed. <span class="claim-src">(<a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>)</span></li>
+<li>For apps that look up documents before answering (RAG), measures such as faithfulness and relevance help separate the model&#x27;s reasoning from the document search. <span class="claim-src">(<a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>)</span></li>
+<li>It relates answer quality to what each model costs, to help a team decide when a cheaper model would do. <span class="claim-src">(<a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>)</span></li>
+<li>Before release, engineers can try prompts side by side on real models, keep versioned test datasets and run A/B experiments. <span class="claim-src">(<a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It was announced as a public preview, not as a finished release. <span class="claim-src">(<a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>)</span></li>
+<li>The automated checks on inputs and outputs run on a sample of them, not necessarily on each one. <span class="claim-src">(<a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>)</span></li>
+<li>It is part of the New Relic platform, so using it means using New Relic. <span class="claim-src">(<a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,22 +53,34 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer)</td></tr>
 <tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
-<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination.</li>
+<li><strong>Compliance</strong>: SOC 2 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 42001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use, default retention and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://trust.newrelic.com/" rel="noopener noreferrer">trust page, trust.newrelic.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about New Relic; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://newrelic.com/press-release/20261006-1" title="newrelic.com/press-release/20261006-1" rel="noopener noreferrer">newrelic.com page: 1</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://newrelic.com/pricing" title="newrelic.com/pricing" rel="noopener noreferrer">newrelic.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>

@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Sourcegraph</h1>
-<p class="standfirst">A code search and code intelligence platform: it searches code across repositories and code hosts, offers precise navigation from SCIP indexes uploaded to the instance, and serves search and navigation to AI agents through an MCP server.</p>
+<p class="standfirst">Searches all of a company&#x27;s code at once, for its engineers and their AI agents.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A platform for searching and understanding large codebases, covering every repository you have access to on every connected code host (the service where repositories are kept). You can use it as a service that Sourcegraph manages, or run it yourself with Kubernetes (software that runs containers across machines) or Docker Compose (a tool for running containers) on a single machine. The managed service is an instance of your own, free for the first 30 days.</p>
+<p>The maker&#x27;s case: in huge codebases, people and AI make changes without the full picture, and that turns into risk. You type words you expect to find, then narrow the query until it answers your question; what gets searched is the text of files, their locations and the history of changes. AI agents can query it over MCP, a common plug-in standard, and see only repositories the signed-in user may see.</p>
+<p class="claim-src">From <a href="https://sourcegraph.com/" title="sourcegraph.com" rel="noopener noreferrer">Sourcegraph home page</a>, <a href="https://sourcegraph.com/docs/code-search" title="sourcegraph.com/docs/code-search" rel="noopener noreferrer">Sourcegraph page: code search</a>, <a href="https://sourcegraph.com/docs/self-hosted/deploy.md" title="sourcegraph.com/docs/self-hosted/deploy.md" rel="noopener noreferrer">Sourcegraph page: deploy</a>, <a href="https://sourcegraph.com/docs/api/mcp.md" title="sourcegraph.com/docs/api/mcp.md" rel="noopener noreferrer">Sourcegraph page: mcp</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Results are exact and complete across repositories, and it handles very large single repositories and many-repository setups, the maker says. <span class="claim-src">(<a href="https://sourcegraph.com/" title="sourcegraph.com" rel="noopener noreferrer">Sourcegraph home page</a>)</span></li>
+<li>Answers plain-language questions with citations to the code. <span class="claim-src">(<a href="https://sourcegraph.com/" title="sourcegraph.com" rel="noopener noreferrer">Sourcegraph home page</a>)</span></li>
+<li>Helps trace leaked secrets, and finds when code appeared or vanished and who changed it. <span class="claim-src">(<a href="https://sourcegraph.com/docs/code-search" title="sourcegraph.com/docs/code-search" rel="noopener noreferrer">Sourcegraph page: code search</a>)</span></li>
+<li>Search jobs run in the background and gather every match, for audits or migration plans. <span class="claim-src">(<a href="https://sourcegraph.com/docs/code-search" title="sourcegraph.com/docs/code-search" rel="noopener noreferrer">Sourcegraph page: code search</a>)</span></li>
+<li>Turns a large set of changes into a guided reading order with related files grouped. <span class="claim-src">(<a href="https://sourcegraph.com/" title="sourcegraph.com" rel="noopener noreferrer">Sourcegraph home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Changing how it is deployed means redeploying it completely and migrating the database. <span class="claim-src">(<a href="https://sourcegraph.com/docs/self-hosted/deploy.md" title="sourcegraph.com/docs/self-hosted/deploy.md" rel="noopener noreferrer">Sourcegraph page: deploy</a>)</span></li>
+<li>The managed Cloud option only works if you connect your code hosts to the environment Sourcegraph runs. <span class="claim-src">(<a href="https://sourcegraph.com/docs/self-hosted/deploy.md" title="sourcegraph.com/docs/self-hosted/deploy.md" rel="noopener noreferrer">Sourcegraph page: deploy</a>)</span></li>
+<li>Interactive searches have a result limit and a time limit; if one finishes in time, CSV export goes up to 100,000 results. <span class="claim-src">(<a href="https://sourcegraph.com/docs/code-search" title="sourcegraph.com/docs/code-search" rel="noopener noreferrer">Sourcegraph page: code search</a>)</span></li>
+<li>Structural search, which matches the shape of code, is off until an administrator enables it, has known performance limits and is not actively developed. <span class="claim-src">(<a href="https://sourcegraph.com/docs/code-search/queries" title="sourcegraph.com/docs/code-search/queries" rel="noopener noreferrer">Sourcegraph page: queries</a>)</span></li>
+<li>Production use on ARM processors is not supported at this time. <span class="claim-src">(<a href="https://sourcegraph.com/docs/self-hosted/deploy.md" title="sourcegraph.com/docs/self-hosted/deploy.md" rel="noopener noreferrer">Sourcegraph page: deploy</a>)</span></li>
+<li>Running it yourself on Kubernetes can take specialist skills, while Docker Compose is less flexible and robust. <span class="claim-src">(<a href="https://sourcegraph.com/docs/self-hosted/deploy.md" title="sourcegraph.com/docs/self-hosted/deploy.md" rel="noopener noreferrer">Sourcegraph page: deploy</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -64,16 +86,28 @@
 <li><strong>Compliance</strong>: SOC 2 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27001:2022 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
 <li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention <span class="term" tabindex="0" data-term="status-plan-specific" aria-label="Only on some plans or options: Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.">only on some plans or options<span class="tip" aria-hidden="true">Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.</span></span> (Cloud); data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26: <a href="https://security.sourcegraph.com/" rel="noopener noreferrer">trust page, security.sourcegraph.com</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://security.sourcegraph.com/" rel="noopener noreferrer">trust page, security.sourcegraph.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Sourcegraph; the advisories published on GitHub for sourcegraph/sourcegraph-public-snapshot, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: sourcegraph.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://sourcegraph.com/" title="sourcegraph.com" rel="noopener noreferrer">Sourcegraph home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://sourcegraph.com/docs/api/mcp.md" title="sourcegraph.com/docs/api/mcp.md" rel="noopener noreferrer">Sourcegraph page: mcp</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://sourcegraph.com/docs/code-search" title="sourcegraph.com/docs/code-search" rel="noopener noreferrer">Sourcegraph page: code search</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://sourcegraph.com/docs/code-search/queries" title="sourcegraph.com/docs/code-search/queries" rel="noopener noreferrer">Sourcegraph page: queries</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://sourcegraph.com/docs/cody/enterprise/model-configuration.md" title="sourcegraph.com/docs/cody/enterprise/model-configuration.md" rel="noopener noreferrer">Sourcegraph page: model configuration</a> <span class="claim-src">(read 2026-11-18)</span></li>
 <li><a href="https://sourcegraph.com/docs/model-provider.md" title="sourcegraph.com/docs/model-provider.md" rel="noopener noreferrer">Sourcegraph page: model provider</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://sourcegraph.com/docs/self-hosted/deploy.md" title="sourcegraph.com/docs/self-hosted/deploy.md" rel="noopener noreferrer">Sourcegraph page: deploy</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://sourcegraph.com/" title="sourcegraph.com" rel="noopener noreferrer">Sourcegraph home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://sourcegraph.com/docs/self-hosted/deploy.md" title="sourcegraph.com/docs/self-hosted/deploy.md" rel="noopener noreferrer">Sourcegraph page: deploy</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>

@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>tyk</h1>
-<p class="standfirst">A Go-based server you run, or use as a hosted service, that sits in front of your APIs and AI models and provides authentication, rate limiting and analytics for REST, GraphQL, gRPC, TCP and MCP.</p>
+<p class="standfirst">Controls traffic to your APIs with sign-in checks, rate limits and analytics in one gateway.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An API gateway from Tyk Technologies: it handles rate limits, sign-in and analytics for APIs, the interfaces programs call. The gateway&#x27;s code is open source (MPL v2.0) apart from one commercially licensed folder. Three routes: the open-source gateway you run, a Self-Managed edition with a dashboard and developer portal, or the hosted Tyk Cloud. Tyk says that as organizations grow their APIs, security, reliability and speed get harder.</p>
+<p>To try the open-source gateway, you run it with Redis, a data store, using Docker Compose. Tyk Cloud has a free trial and nothing to install. It also governs traffic from AI agents using MCP (a shared way for agents to use tools), with access control for each tool. You can import Swagger or OpenAPI files, standard API descriptions, to set up APIs.</p>
+<p class="claim-src">From <a href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk" rel="noopener noreferrer">GitHub page: tyk</a>, <a href="https://tyk.io/docs/tyk-overview" title="tyk.io/docs/tyk-overview" rel="noopener noreferrer">tyk.io page: tyk overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The maker says it adds little delay and handles thousands of requests a second on one CPU, and scales to bigger or to more machines. <span class="claim-src">(<a href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk" rel="noopener noreferrer">GitHub page: tyk</a>)</span></li>
+<li>Its Redis rate limiter, which you switch on in place of the default one, makes every gateway apply the same limit through one shared counter. It is in the open-source version. <span class="claim-src">(<a href="https://tyk.io/docs/basic-config-and-security/control-limit-traffic/rate-limiting/" title="tyk.io/docs/basic-config-and-security/control-limit-traffic/rate-limiting" rel="noopener noreferrer">tyk.io page: rate limiting</a>)</span></li>
+<li>Rate limits and quotas (caps over a longer period, such as a month) are set for each consumer&#x27;s key, and rate limits can also be narrowed to one API or one endpoint. <span class="claim-src">(<a href="https://tyk.io/docs/basic-config-and-security/control-limit-traffic/rate-limiting/" title="tyk.io/docs/basic-config-and-security/control-limit-traffic/rate-limiting" rel="noopener noreferrer">tyk.io page: rate limiting</a>)</span></li>
+<li>Supports several sign-in methods, including client certificates, basic auth, bearer tokens and JWT (signed tokens). <span class="claim-src">(<a href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk" rel="noopener noreferrer">GitHub page: tyk</a>)</span></li>
+<li>Can rewrite requests and responses, for instance between SOAP and GraphQL (two styles of API), and takes plugins in Go, Python, JavaScript or any gRPC language. <span class="claim-src">(<a href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk" rel="noopener noreferrer">GitHub page: tyk</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Official support is for Linux, on amd64, i386 and arm64 processors. <span class="claim-src">(<a href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk" rel="noopener noreferrer">GitHub page: tyk</a>)</span></li>
+<li>The Self-Managed trial license lasts 14 days; after it you must buy a license. <span class="claim-src">(<a href="https://tyk.io/docs/getting-started/quick-start" title="tyk.io/docs/getting-started/quick-start" rel="noopener noreferrer">tyk.io page: quick start</a>)</span></li>
+<li>The Self-Managed quick start needs Docker Engine 24.0 or newer, Compose v2.20 or later, and at least 4 GB of memory with 2 CPU cores. <span class="claim-src">(<a href="https://tyk.io/docs/getting-started/quick-start" title="tyk.io/docs/getting-started/quick-start" rel="noopener noreferrer">tyk.io page: quick start</a>)</span></li>
+<li>If two APIs have listen paths (address prefixes) of the same effective length that could overlap, which one gets a request is unpredictable. <span class="claim-src">(<a href="https://tyk.io/docs/getting-started/key-concepts/url-matching" title="tyk.io/docs/getting-started/key-concepts/url-matching" rel="noopener noreferrer">tyk.io page: url matching</a>)</span></li>
+<li>Rate limit response headers carry quota figures unless you configure them to show rate limits. <span class="claim-src">(<a href="https://tyk.io/docs/basic-config-and-security/control-limit-traffic/rate-limiting/" title="tyk.io/docs/basic-config-and-security/control-limit-traffic/rate-limiting" rel="noopener noreferrer">tyk.io page: rate limiting</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">gateway</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk, read 2026-12-31" rel="noopener noreferrer">gateway</a>, <a class="form-word" href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a> and <a class="form-word" href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,31 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about TykTechnologies; the advisories published on GitHub for TykTechnologies/tyk, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: pingoru.io, tyk.io. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk" rel="noopener noreferrer">GitHub page: tyk</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/TykTechnologies/tyk" title="github.com/TykTechnologies/tyk" rel="noopener noreferrer">GitHub page: tyk</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://tyk.io/docs/basic-config-and-security/control-limit-traffic/rate-limiting/" title="tyk.io/docs/basic-config-and-security/control-limit-traffic/rate-limiting" rel="noopener noreferrer">tyk.io page: rate limiting</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://tyk.io/docs/getting-started/key-concepts/url-matching" title="tyk.io/docs/getting-started/key-concepts/url-matching" rel="noopener noreferrer">tyk.io page: url matching</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://tyk.io/docs/getting-started/quick-start" title="tyk.io/docs/getting-started/quick-start" rel="noopener noreferrer">tyk.io page: quick start</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://tyk.io/docs/tyk-overview" title="tyk.io/docs/tyk-overview" rel="noopener noreferrer">tyk.io page: tyk overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-329" data-claim="wr-329">Docker Compose starts the open-source gateway. <span class="claim-src">(<a href="https://github.com/TykTechnologies/tyk" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-330" data-claim="wr-330">The company also offers a fully managed cloud. <span class="claim-src">(<a href="https://github.com/TykTechnologies/tyk" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

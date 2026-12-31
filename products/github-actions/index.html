@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Actions · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="GitHub Actions">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/github-actions/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>GitHub Actions</h1>
+<p class="standfirst">Runs your build, test and deployment steps automatically when something happens in a GitHub code repository.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>GitHub Actions is GitHub&#x27;s hosted service for CI/CD, meaning automated testing and release of code. Plans include monthly compute, and GitHub&#x27;s standard machines are free for public repositories. Teams use it to test every proposed change (a pull request), release merged changes to production, or handle chores such as labeling new issues. You start by adding a workflow, a YAML text file, to a workflows folder inside .github in your repository, the place that holds your code.</p>
+<p>A workflow runs on a repository event, on a schedule, through a web call or by hand. It holds one or more jobs that run side by side or in order. Each job runs scripts or reusable actions on a virtual machine or in a container, on GitHub&#x27;s Linux, Windows or macOS machines or on ones you host.</p>
+<p class="claim-src">From <a href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="docs.github.com/en/actions/get-started/understand-github-actions" rel="noopener noreferrer">docs.github.com page: understand github actions</a>, <a href="https://docs.github.com/en/billing/concepts/product-billing/github-actions" title="docs.github.com/en/billing/concepts/product-billing/github-actions" rel="noopener noreferrer">docs.github.com page: github actions</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Reusable actions cut repeated setup, such as fetching code, installing build tools or signing in to a cloud, and the GitHub Marketplace offers more. <span class="claim-src">(<a href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="docs.github.com/en/actions/get-started/understand-github-actions" rel="noopener noreferrer">docs.github.com page: understand github actions</a>)</span></li>
+<li>A matrix runs one job across combinations such as operating systems and language versions. <span class="claim-src">(<a href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="docs.github.com/en/actions/get-started/understand-github-actions" rel="noopener noreferrer">docs.github.com page: understand github actions</a>)</span></li>
+<li>Jobs can depend on each other, so parallel builds finish before a packaging job starts. <span class="claim-src">(<a href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="docs.github.com/en/actions/get-started/understand-github-actions" rel="noopener noreferrer">docs.github.com page: understand github actions</a>)</span></li>
+<li>On GitHub&#x27;s machines, each workflow run gets a newly created virtual machine. <span class="claim-src">(<a href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="docs.github.com/en/actions/get-started/understand-github-actions" rel="noopener noreferrer">docs.github.com page: understand github actions</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Past your plan&#x27;s included compute, further use of standard machines on repositories that are not public is billed to the repository owner. <span class="claim-src">(<a href="https://docs.github.com/en/billing/concepts/product-billing/github-actions" title="docs.github.com/en/billing/concepts/product-billing/github-actions" rel="noopener noreferrer">docs.github.com page: github actions</a>)</span></li>
+<li>A workflow run is canceled after 35 days, counting time spent waiting and on approvals. <span class="claim-src">(<a href="https://docs.github.com/en/actions/reference/limits" title="docs.github.com/en/actions/reference/limits" rel="noopener noreferrer">docs.github.com page: limits</a>)</span></li>
+<li>A job matrix can create at most 256 jobs per run, on GitHub&#x27;s machines or your own. <span class="claim-src">(<a href="https://docs.github.com/en/actions/reference/limits" title="docs.github.com/en/actions/reference/limits" rel="noopener noreferrer">docs.github.com page: limits</a>)</span></li>
+<li>A workflow file larger than 500 KB will not trigger a run. <span class="claim-src">(<a href="https://docs.github.com/en/actions/reference/limits" title="docs.github.com/en/actions/reference/limits" rel="noopener noreferrer">docs.github.com page: limits</a>)</span></li>
+<li>Rate limits apply as use grows; hitting one usually cancels the job, and runs blocked by the event limit are not queued. Support can raise some limits. <span class="claim-src">(<a href="https://docs.github.com/en/actions/reference/limits" title="docs.github.com/en/actions/reference/limits" rel="noopener noreferrer">docs.github.com page: limits</a>)</span></li>
+<li>The cache has its own 10 GB allowance per repository, separate from artifact storage. <span class="claim-src">(<a href="https://docs.github.com/en/billing/concepts/product-billing/github-actions" title="docs.github.com/en/billing/concepts/product-billing/github-actions" rel="noopener noreferrer">docs.github.com page: github actions</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-publish-and-deliver">Distribution to teams</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="docs.github.com/en/actions/get-started/understand-github-actions, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="docs.github.com/en/actions/get-started/understand-github-actions, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: None marked from the pages read.</li>
+<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention and data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://github.com/trust-center" rel="noopener noreferrer">trust page, github.com</a>.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>BleepingComputer, report</strong>, December 11, 2026. A BleepingComputer report of December 11, 2026 says GitHub raised its count to about 4,300 internal repositories copied in the May incident. It quotes GitHub as saying that data its customers host there was not affected. <span class="claim-src">(<a href="https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident" rel="noopener noreferrer">bleepingcomputer.com</a>)</span></li>
+<li><strong>Canadian Centre for Cyber Security, alert</strong>, May 29, 2026. The alert of May 29, 2026 says GitHub found on May 18 that someone had got into internal systems through an employee&#x27;s device. It says about 3,800 of GitHub&#x27;s internal repositories were copied out. It advises GitHub Enterprise Server customers to follow the vendor&#x27;s recommendations and says Enterprise Cloud customers need to do nothing. <span class="claim-src">(<a href="https://cyber.gc.ca/en/alerts-advisories/al26-013-security-incident-impacting-github-internal-repositories" rel="noopener noreferrer">cyber.gc.ca</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about GitHub; the advisories published on GitHub for actions/runner and actions/toolkit, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="docs.github.com/en/actions/get-started/understand-github-actions" rel="noopener noreferrer">docs.github.com page: understand github actions</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://docs.github.com/en/actions/reference/limits" title="docs.github.com/en/actions/reference/limits" rel="noopener noreferrer">docs.github.com page: limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.github.com/en/billing/concepts/product-billing/github-actions" title="docs.github.com/en/billing/concepts/product-billing/github-actions" rel="noopener noreferrer">docs.github.com page: github actions</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-116" data-claim="wr-116">Workflows can use GitHub machines or runners you host yourself. <span class="claim-src">(<a href="https://docs.github.com/en/actions/get-started/understand-github-actions" rel="noopener noreferrer">docs.github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: docs.github.com, by GitHub, Inc. (license stated on <span data-host="docs.github.com"><a href="https://github.com/github/docs" title="github.com/github/docs" rel="noopener noreferrer">this github.com page</a>, read 2026-09-27</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

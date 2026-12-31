@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>modelcontextprotocol/registry</h1>
-<p class="standfirst">A registry service for MCP servers developed by volunteers under the GitHub organization that maintains the Model Context Protocol specification.</p>
+<p class="standfirst">Lists MCP servers, the add-ons that connect AI applications to tools and data, so those applications can find them.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A registry service for MCP (Model Context Protocol) servers, something like an app store. Its code is under the Apache 2.0 license, with some older contributions still under MIT. Client applications query the list. A working group with people from Stacklok, PulseMCP, TeamSpark and Ravenmail looks after the project. If you make a server, you publish it with a command-line tool, mcp-publisher, run from your own server&#x27;s project.</p>
+<p>Developers can run a local copy with Docker, adjust it through environment settings, or use prebuilt images published to GitHub&#x27;s container registry. A local copy fills itself from a filtered slice of the live service when it starts. There is also an experimental catalog, off by default, that describes servers reachable over a network in a machine-readable format.</p>
+<p class="claim-src">From <a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>One list where MCP applications can discover servers. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+<li>A local setup mirrors how production behaves, and its seed data passes validation. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+<li>Offline development is possible by seeding from a file, with validation turned off. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+<li>The experimental catalog rebuilds every 15 minutes, retries a failed build after a minute and lets clients cache replies. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It is a preview: before the general release, stored data may be reset or changes may break existing use. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+<li>In the development setup, the database is wiped each time the containers restart. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+<li>Opening a pull request or adding a server.json file to the repository does not list a server; publishing goes through the command-line tool. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+<li>For the experimental catalog, the listed servers are never contacted, and ownership of their web addresses is not checked. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+<li>That catalog stops updating if it passes 128 MiB uncompressed, and answers with an error once its last good build is an hour old. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-register-and-version">Catalogs and registries</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/about.mdx" title="github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io…, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,35 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>modelcontextprotocol, GHSA-gffq-g4jm-4rph</strong>, December 6, 2026. The advisory says a third party could publish or alter listings under another publisher&#x27;s name under certain conditions. modelcontextprotocol rates it High and lists 1.8.22 as patched. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-gffq-g4jm-4rph" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>modelcontextprotocol, GHSA-f7qh-3cx6-rvqp</strong>, December 30, 2026. The advisory says an unauthenticated client could exhaust server resources and slow other users when requesting version histories on a registry that permits public reads. modelcontextprotocol rates it Medium and lists 1.8.63 as patched. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-f7qh-3cx6-rvqp" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>modelcontextprotocol, GHSA-wf9q-5m7r-8266</strong>, December 30, 2026. The advisory says a publisher&#x27;s GitHub personal access token could reach an unintended registry or a redirect destination during the login process, letting that registry reuse the token to publish on other registries. modelcontextprotocol rates it Medium and lists 1.8.58 as patched. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-wf9q-5m7r-8266" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/modelcontextprotocol/registry/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about modelcontextprotocol; the advisories published on GitHub for modelcontextprotocol/registry, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: osv.dev. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/modelcontextprotocol/registry" title="github.com/modelcontextprotocol/registry" rel="noopener noreferrer">GitHub page: registry</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/about.mdx" title="github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/about.mdx" rel="noopener noreferrer">GitHub page: registry, modelcontextprotocol io about</a> <span class="claim-src">(read 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-229" data-claim="wr-229">Docker images of the registry exist, but the project&#x27;s about page says the code is not meant for self-hosting and gets no support for it. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/about.mdx" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-366" data-claim="wr-366">Publishers run a command-line tool from inside their own server&#x27;s project. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-367" data-claim="wr-367">The official registry hosts records that point to where each server&#x27;s package is kept. <span class="claim-src">(<a href="https://github.com/modelcontextprotocol/registry" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

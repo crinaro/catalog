@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>github-mcp-server</h1>
-<p class="standfirst">An official server that connects AI tools to GitHub, exposing tools to read repositories, manage issues and PRs, and automate workflows through natural language.</p>
+<p class="standfirst">Lets AI tools work with GitHub, reading code and handling issues and pull requests from plain-language requests.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>The GitHub MCP Server is GitHub&#x27;s connector built on MCP (Model Context Protocol), a common way for AI tools to reach outside services. Developers use it to give agents, assistants and chatbots access to repositories and the work around them. You can point your AI tool at the remote version by web address, or run a local one with Docker, a container tool, or by building it from source.</p>
+<p>On github.com, the one-click install buttons sign you in through a browser on first use; a personal access token, a password-like key, works too. The remote version needs a host app that supports it, such as Claude Desktop, Cursor, Windsurf or VS Code 1.101 or newer. Actions are grouped into toolsets, and the default group covers context, repositories, issues, pull requests and users.</p>
+<p class="claim-src">From <a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Goes beyond code: it can follow GitHub Actions workflow runs, analyze failed builds and examine security findings. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+<li>You decide what the AI gets: switching on only the toolsets you need helps the model choose and keeps its context smaller. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+<li>The browser sign-in&#x27;s token is held in memory only. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+<li>An insiders version gives early access to new and experimental tools. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>How you set it up, and how stable it is, varies with the AI app you connect. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+<li>GitHub Enterprise Server, the edition companies host themselves, cannot use the remote version; run the local one instead. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+<li>Running it yourself takes Docker installed and running, or a build with the Go programming tools. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+<li>Browser sign-in for Enterprise Server or ghe.com addresses requires bringing your own OAuth or GitHub app, the registration that handles login. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+<li>Some applications, Windsurf among them, make you write the token into a configuration file. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">server you run</span>, <span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,33 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-47427</strong>, July 20, 2026. The advisory says a client without credentials could crash the whole GitHub MCP server by sending a completion request with missing parameters. GitHub rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server/security/advisories/GHSA-w4q6-qw23-4rg7" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-48529</strong>, June 9, 2026. The advisory says when lockdown mode is active in HTTP deployments, later users could receive content-safety decisions based on the first user&#x27;s credentials. GitHub rates it Medium and lists 1.1.2 as patched. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server/security/advisories/GHSA-pjp5-fpmr-3349" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/github/github-mcp-server/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about GitHub; the advisories published on GitHub for github/github-mcp-server, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/github/github-mcp-server" title="github.com/github/github-mcp-server" rel="noopener noreferrer">GitHub page: github-mcp-server</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-120" data-claim="wr-120">GitHub operates a remote version, with a local alternative. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-121" data-claim="wr-121">A container setup requires Docker. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-122" data-claim="wr-122">Without Docker you can compile a binary and run it in stdio mode. <span class="claim-src">(<a href="https://github.com/github/github-mcp-server" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

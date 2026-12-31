@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>Augment Code Review</h1>
-<p class="standfirst">A hosted service that reviews GitHub pull requests with AI agents for correctness, architectural and cross-system problems.</p>
+<p class="standfirst">Reviews pull requests automatically, looking for bugs and design problems in large codebases as a first pass before people do.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-11; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Augment&#x27;s case is that AI now writes much more code while review capacity lags, so teams wait days and hurried checks become a risk. Its review agent checks each pull request (a proposed change to code) and targets large, long-lived codebases. The maker says enterprise teams and open source maintainers use it. To start, you sign up at augmentcode.com, connect your GitHub account and choose which repositories it may access.</p>
+<p>Each repository can be reviewed when a pull request leaves draft, only when someone comments auggie review, or not at all. It posts comments on the change, and a Fix with Augment button helps resolve them in your code editor. The Standard plan includes $20 of usage a month and Business $100, with AI model use charged at list price plus a 40% fee.</p>
+<p class="claim-src">From <a href="https://www.augmentcode.com/blog/introducing-augment-code-review" title="www.augmentcode.com/blog/introducing-augment-code-review" rel="noopener noreferrer">augmentcode.com page: introducing augment code review</a>, <a href="https://docs.augmentcode.com/codereview/overview" title="docs.augmentcode.com/codereview/overview" rel="noopener noreferrer">docs.augmentcode.com page: codereview overview</a>, <a href="https://www.augmentcode.com/pricing" title="www.augmentcode.com/pricing" rel="noopener noreferrer">augmentcode.com page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Gathers context from across files before judging: where functions are called, type definitions, tests and the history of changes. <span class="claim-src">(<a href="https://www.augmentcode.com/blog/introducing-augment-code-review" title="www.augmentcode.com/blog/introducing-augment-code-review" rel="noopener noreferrer">augmentcode.com page: introducing augment code review</a>)</span></li>
+<li>Keeps noise down by skipping comments unlikely to affect whether a change is merged, and puts bugs, vulnerabilities and missing tests ahead of style. <span class="claim-src">(<a href="https://www.augmentcode.com/blog/introducing-augment-code-review" title="www.augmentcode.com/blog/introducing-augment-code-review" rel="noopener noreferrer">augmentcode.com page: introducing augment code review</a>)</span></li>
+<li>Teams write their own rules once for it to apply everywhere, and it adapts to which comments developers act on or ignore. <span class="claim-src">(<a href="https://www.augmentcode.com/blog/introducing-augment-code-review" title="www.augmentcode.com/blog/introducing-augment-code-review" rel="noopener noreferrer">augmentcode.com page: introducing augment code review</a>)</span></li>
+<li>Offers a Thorough setting, the default, which Augment says catches 50% more bugs, and a Precise one with fewer comments on the most critical issues. <span class="claim-src">(<a href="https://docs.augmentcode.com/codereview/overview" title="docs.augmentcode.com/codereview/overview" rel="noopener noreferrer">docs.augmentcode.com page: codereview overview</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Reviews cost money: the launch post put the average at about $1.50 (2,400 credits) per pull request. Open source projects can ask for free access. <span class="claim-src">(<a href="https://www.augmentcode.com/blog/introducing-augment-code-review" title="www.augmentcode.com/blog/introducing-augment-code-review" rel="noopener noreferrer">augmentcode.com page: introducing augment code review</a>)</span></li>
+<li>Augment presents it as a first pass that helps human review and does not replace it. <span class="claim-src">(<a href="https://www.augmentcode.com/blog/introducing-augment-code-review" title="www.augmentcode.com/blog/introducing-augment-code-review" rel="noopener noreferrer">augmentcode.com page: introducing augment code review</a>)</span></li>
+<li>Installing its GitHub app takes organization admin rights. <span class="claim-src">(<a href="https://docs.augmentcode.com/codereview/overview" title="docs.augmentcode.com/codereview/overview" rel="noopener noreferrer">docs.augmentcode.com page: codereview overview</a>)</span></li>
+<li>On the Enterprise plan, an administrator has to switch the feature on for the organization first. <span class="claim-src">(<a href="https://docs.augmentcode.com/codereview/overview" title="docs.augmentcode.com/codereview/overview" rel="noopener noreferrer">docs.augmentcode.com page: codereview overview</a>)</span></li>
+<li>Trials and beta use get community support only, with no service level agreement. <span class="claim-src">(<a href="https://www.augmentcode.com/pricing" title="www.augmentcode.com/pricing" rel="noopener noreferrer">augmentcode.com page: pricing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-code-review">Code review</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.augmentcode.com/codereview/overview.md" title="docs.augmentcode.com/codereview/overview.md, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,9 +69,21 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Augment Code; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: augmentcode.com, trust.augmentcode.com, upguard.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.augmentcode.com/blog/introducing-augment-code-review" title="www.augmentcode.com/blog/introducing-augment-code-review" rel="noopener noreferrer">augmentcode.com page: introducing augment code review</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.augmentcode.com/codereview/overview" title="docs.augmentcode.com/codereview/overview" rel="noopener noreferrer">docs.augmentcode.com page: codereview overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.augmentcode.com/codereview/overview.md" title="docs.augmentcode.com/codereview/overview.md" rel="noopener noreferrer">docs.augmentcode.com page: codereview overview (2)</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.augmentcode.com/blog/introducing-augment-code-review" title="www.augmentcode.com/blog/introducing-augment-code-review" rel="noopener noreferrer">augmentcode.com page: introducing augment code review</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.augmentcode.com/pricing" title="www.augmentcode.com/pricing" rel="noopener noreferrer">augmentcode.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>

@@ -21,19 +21,40 @@
 <header class="hero">
 <div class="wrap">
 <h1>adk-python</h1>
-<p class="standfirst">A code-first Python toolkit from Google for constructing, checking and shipping agents, whose docs list an evaluation workflow of test files, a CLI and a web UI for reviewing runs.</p>
+<p class="standfirst">Gives Python developers a framework for writing AI agents, joining several into a workflow, and putting them into service.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description and the maintainer&#x27;s own site, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An agent is a program that uses an AI model to carry out tasks. Agent Development Kit (ADK) applies ordinary software engineering habits to building them, from one simple job to a large system. You write an agent&#x27;s instructions, tools and coordination in Python code, so they can be tested and kept in version control. The project sits under Google&#x27;s name on GitHub. To start, install it with pip, Python&#x27;s package installer, and run a command that creates a project. The command has you choose a model and a way to sign in, then writes the starter files.</p>
+<p>You try an agent from the command line or in a web page that runs on your own computer, which is also meant for testing and debugging. When ready, you can package it in a container for Cloud Run, Google&#x27;s container hosting service, or use Google&#x27;s managed agent runtime. It is tuned for Gemini, Google&#x27;s model, but accepts others, and is open source under Apache 2.0.</p>
+<p class="claim-src">From <a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Control over the order of work: a graph of steps can branch, loop, retry, keep state and stop for a person. <span class="claim-src">(<a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>)</span></li>
+<li>Teams of agents: specialized agents can be arranged in layers, hand tasks to one another and reach agents elsewhere over A2A, a protocol for agent-to-agent calls. <span class="claim-src">(<a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>)</span></li>
+<li>A check before action: a tool can be set to wait for explicit approval, and to collect extra input, before it runs. <span class="claim-src">(<a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>)</span></li>
+<li>Built-in testing that judges both the final answer and the steps an agent took to get there, against test cases you supply. <span class="claim-src">(<a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>You need Python 3.11 or newer. <span class="claim-src">(<a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>)</span></li>
+<li>Running evaluations takes extra packages, and the sample that ships with it calls a live model, so you need access to Gemini through a key or through Vertex AI, Google&#x27;s cloud AI service. <span class="claim-src">(<a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>)</span></li>
+<li>To protect against faulty dependencies, the maker advises installing with its version-pinning files, which are offered for Python 3.11 through 3.15. <span class="claim-src">(<a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>)</span></li>
+<li>Installing straight from the main code branch may bring experimental changes or bugs that the released version lacks, so the maker suggests it mainly for testing. <span class="claim-src">(<a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/google/adk-python" title="github.com/google/adk-python, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/google/adk-python" title="github.com/google/adk-python, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/google/adk-python" title="github.com/google/adk-python, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/google/adk-python" title="github.com/google/adk-python, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a> and <a class="form-word" href="https://github.com/google/adk-python" title="github.com/google/adk-python, read 2026-12-31" rel="noopener noreferrer">a cloud provider&#x27;s model service</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +68,38 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-18236</strong>, July 29, 2026. The advisory says an attacker who can inject events into a session history could execute tools without authorization through the tool confirmation process. GitHub rates it Critical and lists 2.5.0 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-8qg5-x5vm-75jx" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-4810</strong>, April 13, 2026. The advisory says an unauthenticated remote attacker could run unauthorized code on the host running an ADK instance deployed on Python, Cloud Run, or GKE. GitHub rates it Critical and lists 2.0.0a2 and 1.28.1 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-rg7c-g689-fr3x" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/google/adk-python/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Google; the advisories published on GitHub for google/adk-python, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/google/adk-python" title="github.com/google/adk-python" rel="noopener noreferrer">GitHub page: adk-python</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-133" data-claim="wr-133">You install it as a Python package. <span class="claim-src">(<a href="https://github.com/google/adk-python" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-134" data-claim="wr-134">The README shows running an agent in Docker. <span class="claim-src">(<a href="https://github.com/google/adk-python" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-135" data-claim="wr-135">The sample can call the Gemini API with a Google key. <span class="claim-src">(<a href="https://github.com/google/adk-python" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-136" data-claim="wr-136">Vertex AI is the other documented way to reach the model. <span class="claim-src">(<a href="https://github.com/google/adk-python" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

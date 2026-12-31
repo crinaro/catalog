@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Argo CD</h1>
-<p class="standfirst">A Kubernetes controller installed into a cluster that compares the live state of applications with the target state declared in a Git repository, reports where they differ, and offers syncing the live state to the target either automatically or manually.</p>
+<p class="standfirst">Keeps applications on Kubernetes matching what developers and platform teams have recorded in Git.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Its makers hold that application setup should live in versioned files, and that rollouts should be automatic, traceable and simple to follow. Argo CD handles continuous delivery (getting changes into running systems) for Kubernetes, the widely used system for running containers. It follows GitOps: a Git repository, a store of versioned files, holds the state you want. It runs inside a cluster (a group of machines that Kubernetes manages), keeps comparing what is live with what Git says, reports differences and can fix them automatically or on request.</p>
+<p>A platform team typically runs one installation for many development teams, who use it through a web screen or the argocd command-line tool. To start, you follow its getting-started guide. A community is actively developing the project.</p>
+<p class="claim-src">From <a href="https://argo-cd.readthedocs.io/en/stable/" title="argo-cd.readthedocs.io/en/stable" rel="noopener noreferrer">argo-cd page: stable</a>, <a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/installation/" title="argo-cd.readthedocs.io/en/stable/operator-manual/installation" rel="noopener noreferrer">argo-cd page: installation</a>, <a href="https://argo-cd.readthedocs.io/en/stable/user-guide/" title="argo-cd.readthedocs.io/en/stable/user-guide" rel="noopener noreferrer">argo-cd page: user guide</a>, <a href="https://github.com/argoproj/argo-cd" title="github.com/argoproj/argo-cd" rel="noopener noreferrer">GitHub page: argo-cd</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Spots configuration drift (live systems moving away from what Git says) on its own and shows it visually. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/" title="argo-cd.readthedocs.io/en/stable" rel="noopener noreferrer">argo-cd page: stable</a>)</span></li>
+<li>Can roll back, or move, to any application setup that was committed to Git. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/" title="argo-cd.readthedocs.io/en/stable" rel="noopener noreferrer">argo-cd page: stable</a>)</span></li>
+<li>Supports staged releases such as blue/green or canary (switching over, or shifting traffic gradually) through steps run before, during and after a sync. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/" title="argo-cd.readthedocs.io/en/stable" rel="noopener noreferrer">argo-cd page: stable</a>)</span></li>
+<li>One installation can manage several clusters, including outside ones when given their login details. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/" title="argo-cd.readthedocs.io/en/stable" rel="noopener noreferrer">argo-cd page: stable</a>, <a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/installation/" title="argo-cd.readthedocs.io/en/stable/operator-manual/installation" rel="noopener noreferrer">argo-cd page: installation</a>)</span></li>
+<li>Offers single sign-on, role-based permissions and an audit trail of events and API calls. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/" title="argo-cd.readthedocs.io/en/stable" rel="noopener noreferrer">argo-cd page: stable</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The docs advise against the install without high availability in production, since it is mainly for demos and testing; they point to the version that runs several copies. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/installation/" title="argo-cd.readthedocs.io/en/stable/operator-manual/installation" rel="noopener noreferrer">argo-cd page: installation</a>)</span></li>
+<li>Traffic to Redis, an in-memory data store it uses, is unencrypted by default; TLS encryption has to be set up. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/security/" title="argo-cd.readthedocs.io/en/stable/operator-manual/security" rel="noopener noreferrer">argo-cd page: security</a>)</span></li>
+<li>The install that needs only namespace-level rights leaves out custom resource definitions (the new object types Argo CD adds to Kubernetes), which you add yourself. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/installation/" title="argo-cd.readthedocs.io/en/stable/operator-manual/installation" rel="noopener noreferrer">argo-cd page: installation</a>)</span></li>
+<li>The stripped-down Core install has no API server or web screen. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/installation/" title="argo-cd.readthedocs.io/en/stable/operator-manual/installation" rel="noopener noreferrer">argo-cd page: installation</a>)</span></li>
+<li>Watching for leftover resources that no application owns can slow Argo CD badly in crowded namespaces (partitions of a cluster), so the docs limit it to narrowly scoped projects. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/faq/" title="argo-cd.readthedocs.io/en/stable/faq" rel="noopener noreferrer">argo-cd page: faq</a>)</span></li>
+<li>With some ingress controllers (parts that let outside traffic in), such as Contour or Traefik, an app can stay stuck showing as still progressing. <span class="claim-src">(<a href="https://argo-cd.readthedocs.io/en/stable/faq/" title="argo-cd.readthedocs.io/en/stable/faq" rel="noopener noreferrer">argo-cd page: faq</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -50,10 +72,30 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>argoproj, CVE-2024-37152</strong>, June 6, 2024. The advisory says without logging in, anyone could read sensitive settings from one Argo CD API endpoint, though the details say all except the password pattern are masked. argoproj rates it Medium and lists 2.11.3, 2.10.12, 2.9.17 as patched. CISA&#x27;s catalog lists it as exploited, added December 16, 2026. <span class="claim-src">(<a href="https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>argoproj, GHSA-32j2-vqvw-hj3m</strong>, December 15, 2026. The advisory says an attacker could execute code on the repo-server when a tracked repository contains committed symlinks into .git. argoproj rates it Critical and lists 3.4.19, 3.5.13, 3.6.7 as patched. <span class="claim-src">(<a href="https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>argoproj, GHSA-43vj-mr2c-f2gw</strong>, December 15, 2026. The advisory says an authenticated user could execute commands on the repo-server where Helm 3 is used and Kustomize support for Helm is turned on. argoproj rates it Critical and lists 3.4.19, 3.5.13, 3.6.7 as patched. <span class="claim-src">(<a href="https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>argoproj, CVE-2026-113709</strong>, October 7, 2026. The advisory says when Kustomize Helm rendering is enabled, a kustomization could run a program in the repo-server that reads repository credentials. argoproj rates it Critical and lists 3.3.15, 3.4.10, 3.5.4, 3.6.0-rc2 as patched. <span class="claim-src">(<a href="https://github.com/argoproj/argo-cd/security/advisories/GHSA-fw5c-w8rc-j7fx" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/argoproj/argo-cd/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about argoproj; the advisories published on GitHub for argoproj/argo-cd, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: labs.cloudsecurityalliance.org. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/installation/" title="argo-cd.readthedocs.io/en/stable/operator-manual/installation" rel="noopener noreferrer">Argo CD page: installation</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://github.com/argoproj/argo-cd" title="github.com/argoproj/argo-cd" rel="noopener noreferrer">GitHub page: argo-cd</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://argo-cd.readthedocs.io/en/stable/" title="argo-cd.readthedocs.io/en/stable" rel="noopener noreferrer">Argo CD page: stable</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://argo-cd.readthedocs.io/en/stable/faq/" title="argo-cd.readthedocs.io/en/stable/faq" rel="noopener noreferrer">Argo CD page: faq</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/installation/" title="argo-cd.readthedocs.io/en/stable/operator-manual/installation" rel="noopener noreferrer">Argo CD page: installation</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
+<li><a href="https://argo-cd.readthedocs.io/en/stable/operator-manual/security/" title="argo-cd.readthedocs.io/en/stable/operator-manual/security" rel="noopener noreferrer">Argo CD page: security</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://argo-cd.readthedocs.io/en/stable/user-guide/" title="argo-cd.readthedocs.io/en/stable/user-guide" rel="noopener noreferrer">Argo CD page: user guide</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/argoproj/argo-cd" title="github.com/argoproj/argo-cd" rel="noopener noreferrer">GitHub page: argo-cd</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>

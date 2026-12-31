@@ -21,19 +21,43 @@
 <header class="hero">
 <div class="wrap">
 <h1>plano</h1>
-<p class="standfirst">A proxy server and data plane for agentic apps, distributed as a CLI tool you install and a server you run, that centralizes agent routing, orchestration, guardrails and observability to decouple application code from infrastructure plumbing.</p>
+<p class="standfirst">A go-between for AI agents and models that handles routing, content checks and monitoring, so agent code can stick to its task.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="status-note"><strong>Status:</strong> its maker, Katanemo Labs, was acquired by DigitalOcean <span class="claim-src">(<a href="https://www.digitalocean.com/blog/digitalocean-acquires-katanemo-labs-inc" rel="noopener noreferrer">www.digitalocean.com page</a>, read 2026-12-30)</span></p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Plano is a proxy server for AI agent apps, run as a separate helper process (a sidecar) through which agent and model traffic passes. The maker says demo agents are easy to build, but running them for real means writing hidden plumbing for routing, safety checks and monitoring. It comes from contributors to Envoy Proxy, a widely used network proxy, and is aimed at developers, product teams and engineering teams.</p>
+<p>You describe agents and model providers in a YAML settings file, supply API keys as environment variables, and start it with the planoai command. Your agents are ordinary web servers that accept the same chat requests OpenAI&#x27;s interface does, and Plano sends each request to the right one. It runs directly on Linux and on Apple Silicon Macs, with no need for Docker or a Rust toolchain.</p>
+<p class="claim-src">From <a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a>, <a href="https://planoai.dev" title="planoai.dev" rel="noopener noreferrer">plano home page (2)</a>, <a href="https://docs.planoai.dev" title="docs.planoai.dev" rel="noopener noreferrer">plano home page</a>, <a href="https://docs.planoai.dev/get_started/quickstart" title="docs.planoai.dev/get_started/quickstart" rel="noopener noreferrer">plano page: quickstart</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>New agents can be added without touching application code; a routing model decides which one gets each request. <span class="claim-src">(<a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a>)</span></li>
+<li>Easy model swapping: call models by name, by a nickname you define, or let stated preferences pick. <span class="claim-src">(<a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a>)</span></li>
+<li>Traces and metrics across all agents, in the OpenTelemetry standard, plus behavior signals, with no added code. <span class="claim-src">(<a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a>)</span></li>
+<li>Jailbreak blocking, content moderation and memory can be set up once as filter steps and applied consistently. <span class="claim-src">(<a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a>)</span></li>
+<li>Works with whatever programming language or AI framework you already use. <span class="claim-src">(<a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The supported platforms listed are Linux (x86_64 and aarch64) and macOS on Apple Silicon. <span class="claim-src">(<a href="https://docs.planoai.dev/get_started/quickstart" title="docs.planoai.dev/get_started/quickstart" rel="noopener noreferrer">plano page: quickstart</a>)</span></li>
+<li>If a request asks for a model you have not configured, Plano picks one of your configured models at random. <span class="claim-src">(<a href="https://docs.planoai.dev/get_started/quickstart" title="docs.planoai.dev/get_started/quickstart" rel="noopener noreferrer">plano page: quickstart</a>)</span></li>
+<li>Prompt Targets, an older feature, have been deprecated since version 0.4.22; new projects should use Agents. <span class="claim-src">(<a href="https://docs.planoai.dev/get_started/quickstart" title="docs.planoai.dev/get_started/quickstart" rel="noopener noreferrer">plano page: quickstart</a>)</span></li>
+<li>The live monitoring console holds its data in memory only, so nothing is saved to disk. <span class="claim-src">(<a href="https://docs.planoai.dev/get_started/quickstart" title="docs.planoai.dev/get_started/quickstart" rel="noopener noreferrer">plano page: quickstart</a>)</span></li>
+<li>For a first try, the maker hosts Plano and its own models free in one US region; for production it says to run those models yourself or ask for API keys. <span class="claim-src">(<a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a> (main layer), <a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">gateway</span>, <span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span></td></tr>
+<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">gateway</span>, <a class="form-word" href="https://docs.planoai.dev/resources/deployment.html" title="docs.planoai.dev/resources/deployment.html, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://docs.planoai.dev/resources/deployment.html" title="docs.planoai.dev/resources/deployment.html, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.planoai.dev/resources/deployment.html" title="docs.planoai.dev/resources/deployment.html, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://docs.planoai.dev/resources/deployment.html" title="docs.planoai.dev/resources/deployment.html, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://github.com/katanemo/plano" title="github.com/katanemo/plano, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/katanemo/plano" title="github.com/katanemo/plano, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/katanemo/plano" title="github.com/katanemo/plano, read 2026-12-31" rel="noopener noreferrer">the model company&#x27;s cloud</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +71,34 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about katanemo; the advisories published on GitHub for katanemo/plano, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.planoai.dev" title="docs.planoai.dev" rel="noopener noreferrer">plano home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.planoai.dev/get_started/quickstart" title="docs.planoai.dev/get_started/quickstart" rel="noopener noreferrer">plano page: quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.planoai.dev/resources/deployment.html" title="docs.planoai.dev/resources/deployment.html" rel="noopener noreferrer">plano page: deployment</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/katanemo/plano" title="github.com/katanemo/plano" rel="noopener noreferrer">GitHub page: plano</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://planoai.dev" title="planoai.dev" rel="noopener noreferrer">plano home page (2)</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-169" data-claim="wr-169">By default it runs directly on the host. <span class="claim-src">(<a href="https://docs.planoai.dev/resources/deployment.html" rel="noopener noreferrer">docs.planoai.dev page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-170" data-claim="wr-170">A Docker container is the other documented option. <span class="claim-src">(<a href="https://docs.planoai.dev/resources/deployment.html" rel="noopener noreferrer">docs.planoai.dev page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-171" data-claim="wr-171">The maker hosts Plano for first trials. <span class="claim-src">(<a href="https://github.com/katanemo/plano" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-172" data-claim="wr-172">Its own routing models can be run locally. <span class="claim-src">(<a href="https://github.com/katanemo/plano" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-173" data-claim="wr-173">Plano&#x27;s maker hosts its routing models at no cost for first-time use. <span class="claim-src">(<a href="https://github.com/katanemo/plano" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

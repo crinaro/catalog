@@ -21,19 +21,44 @@
 <header class="hero">
 <div class="wrap">
 <h1>microsandbox</h1>
-<p class="standfirst">An open-source runtime that starts each sandbox as a hardware-isolated microVM from a CLI or from SDKs in several languages, without a long-running daemon.</p>
+<p class="standfirst">Runs AI agents and other code you do not trust in small virtual machines of their own, on your computer or in a cloud.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-11; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An open-source runtime, under the Apache 2.0 license, built around microVMs: lightweight virtual machines, each with its own Linux kernel, files and network limits. It is meant for code you do not trust, such as what AI agents write, plugins, web scrapers, build jobs and programs that users send in. Developers work with it from the msb command line or from libraries for Rust, Go, Python, Ruby and TypeScript. Coding agents can reach it through MCP, the common way agents use outside tools. To start, you install it by script or a package manager such as Homebrew or npm, then open a sandbox with one command. It runs standard container images, the packaged software held by registries like Docker Hub.</p>
+<p>A sandbox starts as a child process of your own program, with no background service or server setup. No cloud account is needed to run it on your own computer. It can also run in your own cloud network, or on the maker&#x27;s managed cloud, which has a Free plan. Switching to that cloud leaves your sandbox code unchanged.</p>
+<p class="claim-src">From <a href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox" rel="noopener noreferrer">GitHub page: microsandbox</a>, <a href="https://docs.microsandbox.dev" title="docs.microsandbox.dev" rel="noopener noreferrer">microsandbox home page</a>, <a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a>, <a href="https://docs.microsandbox.dev/cloud/overview" title="docs.microsandbox.dev/cloud/overview" rel="noopener noreferrer">microsandbox page: cloud overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Each sandbox has its own kernel, where a container would share the host&#x27;s. The maker says code inside cannot read the host&#x27;s memory or open connections from the host by itself. <span class="claim-src">(<a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a>)</span></li>
+<li>Quick startup: average boot is under 100 milliseconds by the maker&#x27;s figure, timing the guest system on an M1 machine. A first run can take longer while the image downloads. <span class="claim-src">(<a href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox" rel="noopener noreferrer">GitHub page: microsandbox</a>)</span></li>
+<li>Credentials you attach stay outside the virtual machine. Code inside sees only a placeholder, and the real value is released just to the host you allowed. <span class="claim-src">(<a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a>)</span></li>
+<li>By default, code inside is blocked from your internal network, the host computer and a cloud&#x27;s metadata service. <span class="claim-src">(<a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a>)</span></li>
+<li>Running sandboxes can be forked, and their state saved and restored; live forks and full captures are local only. <span class="claim-src">(<a href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox" rel="noopener noreferrer">GitHub page: microsandbox</a>, <a href="https://docs.microsandbox.dev/cli/overview" title="docs.microsandbox.dev/cli/overview" rel="noopener noreferrer">microsandbox page: cli overview</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The maker labels it beta software. <span class="claim-src">(<a href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox" rel="noopener noreferrer">GitHub page: microsandbox</a>)</span></li>
+<li>Local use needs an Apple Silicon Mac, Linux with KVM (its built-in virtualization) and glibc 2.28 or newer, or a Windows computer (version 10 or newer) that has the Windows Hypervisor Platform switched on. Windows support is in preview. <span class="claim-src">(<a href="https://docs.microsandbox.dev/cli/overview" title="docs.microsandbox.dev/cli/overview" rel="noopener noreferrer">microsandbox page: cli overview</a>)</span></li>
+<li>A flaw in the hypervisor or the hardware is outside what it defends against, it does not shield a sandbox from a hostile host, and secret values are held in the host&#x27;s memory. <span class="claim-src">(<a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a>)</span></li>
+<li>A site you allow and hand a secret to receives the real value. Downloaded images are matched to their digest (a content fingerprint), but signatures are not checked. <span class="claim-src">(<a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a>)</span></li>
+<li>By default, programs inside a sandbox run as root, the all-powerful account within it; you can turn that off. <span class="claim-src">(<a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a>)</span></li>
+<li>A cloud sandbox is deleted once it stops; keeping one takes both a name for it and a plan with persistent sandboxes. <span class="claim-src">(<a href="https://docs.microsandbox.dev/cloud/overview" title="docs.microsandbox.dev/cloud/overview" rel="noopener noreferrer">microsandbox page: cloud overview</a>)</span></li>
+<li>By default, code inside can still reach the public internet; the maker says high-stakes work often calls for denying traffic unless you allow it. <span class="claim-src">(<a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">server you run</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.microsandbox.dev/how-to/docker/docker.md" title="docs.microsandbox.dev/how-to/docker/docker.md, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://docs.microsandbox.dev/how-to/docker/docker.md" title="docs.microsandbox.dev/how-to/docker/docker.md, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +72,39 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>superradcompany, GHSA-rh2c-vm8j-5gg6</strong>, October 19, 2026. The advisory says the volume filesystem API could let a caller write outside the intended volume on Linux when the supplied path includes a missing component followed by traversal segments. superradcompany rates it Critical and lists 0.7.6 as patched. <span class="claim-src">(<a href="https://github.com/superradcompany/microsandbox/security/advisories/GHSA-rh2c-vm8j-5gg6" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>superradcompany, GHSA-v693-3rfr-6q3q</strong>, October 19, 2026. The advisory says in environments with IPv4-mapped IPv6 routing, a sandboxed workload could reach a restricted internal-network or metadata endpoint that rebind checks should have blocked. superradcompany rates it Critical and lists 0.6.3 as patched. <span class="claim-src">(<a href="https://github.com/superradcompany/microsandbox/security/advisories/GHSA-v693-3rfr-6q3q" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>superradcompany, GHSA-34hr-p9jc-cpqx</strong>, November 14, 2026. The advisory says a guest writing the root-disk journal could expose host files during snapshot creation or delete files during compaction on local runtimes. superradcompany rates it High and lists 0.7.12 as patched. <span class="claim-src">(<a href="https://github.com/superradcompany/microsandbox/security/advisories/GHSA-34hr-p9jc-cpqx" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/superradcompany/microsandbox/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about superradcompany; the advisories published on GitHub for superradcompany/microsandbox, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox" rel="noopener noreferrer">GitHub page: microsandbox</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.microsandbox.dev" title="docs.microsandbox.dev" rel="noopener noreferrer">microsandbox home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.microsandbox.dev/cli/overview" title="docs.microsandbox.dev/cli/overview" rel="noopener noreferrer">microsandbox page: cli overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.microsandbox.dev/cloud/overview" title="docs.microsandbox.dev/cloud/overview" rel="noopener noreferrer">microsandbox page: cloud overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.microsandbox.dev/how-to/docker/docker.md" title="docs.microsandbox.dev/how-to/docker/docker.md" rel="noopener noreferrer">microsandbox page: docker</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.microsandbox.dev/security/overview" title="docs.microsandbox.dev/security/overview" rel="noopener noreferrer">microsandbox page: security overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/superradcompany/microsandbox" title="github.com/superradcompany/microsandbox" rel="noopener noreferrer">GitHub page: microsandbox</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-211" data-claim="wr-211">It can run locally on Mac, Linux or Windows. <span class="claim-src">(<a href="https://github.com/superradcompany/microsandbox" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-212" data-claim="wr-212">The maker also has a hosted cloud. <span class="claim-src">(<a href="https://github.com/superradcompany/microsandbox" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-371" data-claim="wr-371">Its command-line tool can start a small virtual machine from inside a Docker container. <span class="claim-src">(<a href="https://docs.microsandbox.dev/how-to/docker/docker.md" rel="noopener noreferrer">docs.microsandbox.dev page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

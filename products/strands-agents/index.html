@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strands Agents · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Strands Agents">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/strands-agents/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Strands Agents</h1>
+<p class="standfirst">An open source toolkit for developers who want to build AI agents that run inside their own applications.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>From Amazon Web Services comes Strands Agents, an open source software development kit (code a developer builds with) licensed under Apache 2.0. It works in Python, TypeScript and Rust, although the Rust version is still a developer preview. It is meant for people who would otherwise write their own agent loop, the repeated cycle of asking a model what to do and then doing it.</p>
+<p>Agents run inside your own program with no hosted control service to set up, and can be deployed to serverless platforms, containers, Kubernetes or a managed agent service. You can start with Strands harness, a ready-built agent with tools and memory configured, or wire the parts together yourself and switch between the two approaches later. One function call creates the ready-built agent, and Amazon Bedrock, AWS&#x27;s model service, supplies the model unless you choose another.</p>
+<p class="claim-src">From <a href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk" rel="noopener noreferrer">GitHub page: harness-sdk</a>, <a href="https://strandsagents.com/latest/documentation/docs/" title="strandsagents.com/latest/documentation/docs" rel="noopener noreferrer">strandsagents.com page: docs</a>, <a href="https://strandsagents.com/" title="strandsagents.com" rel="noopener noreferrer">strandsagents.com home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Change model provider, among Bedrock, Anthropic, OpenAI, Gemini and others, by swapping one object; the agent loop stays the same. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk" rel="noopener noreferrer">GitHub page: harness-sdk</a>, <a href="https://strandsagents.com/latest/documentation/docs/" title="strandsagents.com/latest/documentation/docs" rel="noopener noreferrer">strandsagents.com page: docs</a>)</span></li>
+<li>Visibility and control: each decision is traced by default, and hooks let your code log, check or redirect any step. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk" rel="noopener noreferrer">GitHub page: harness-sdk</a>)</span></li>
+<li>The maker says guardrails stop mistakes before they run, and steering handlers let an agent correct itself. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk" rel="noopener noreferrer">GitHub page: harness-sdk</a>)</span></li>
+<li>Tool connections over MCP, streaming, several agents working together and structured output come built in. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk" rel="noopener noreferrer">GitHub page: harness-sdk</a>)</span></li>
+<li>A companion tool, Strands Evals, reruns test cases and scores an agent&#x27;s output and behavior before release. <span class="claim-src">(<a href="https://strandsagents.com/" title="strandsagents.com" rel="noopener noreferrer">strandsagents.com home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Rust support is still a preview for developers, and requires version 1.96 of Rust or newer. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk" rel="noopener noreferrer">GitHub page: harness-sdk</a>)</span></li>
+<li>Strands Evals, the testing tool, is not available for TypeScript or Rust. <span class="claim-src">(<a href="https://strandsagents.com/docs/user-guide/evals-sdk/topic_planning/" title="strandsagents.com/docs/user-guide/evals-sdk/topic_planning" rel="noopener noreferrer">strandsagents.com page: topic planning</a>)</span></li>
+<li>Amazon Bedrock is the default, so you need an AWS account unless you pick another model provider. <span class="claim-src">(<a href="https://strandsagents.com/latest/documentation/docs/" title="strandsagents.com/latest/documentation/docs" rel="noopener noreferrer">strandsagents.com page: docs</a>)</span></li>
+<li>It is only a library: it brings no database, job scheduler or hosted management service. <span class="claim-src">(<a href="https://strandsagents.com/latest/documentation/docs/" title="strandsagents.com/latest/documentation/docs" rel="noopener noreferrer">strandsagents.com page: docs</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a> and <a class="form-word" href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk, read 2026-12-31" rel="noopener noreferrer">a cloud provider&#x27;s model service</a></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>Amazon Web Services, CVE-2026-115419</strong>, October 22, 2026. The advisory says an authenticated caller could read or influence another caller&#x27;s conversation history through the A2A server when multiple users share it in a multi-tenant deployment. Amazon Web Services rates it High and lists 1.43.0 and 1.5.0 as patched. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk/security/advisories/GHSA-4v6f-7vjh-6x4m" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Amazon Web Services, GHSA-3w55-933p-8pv5</strong>, October 5, 2026. The advisory says a local attacker could overwrite arbitrary files through the file session manager when storing sessions in a shared directory with default settings. Amazon Web Services rates it High and lists 1.48.0 as patched. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk/security/advisories/GHSA-3w55-933p-8pv5" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Amazon Web Services, GHSA-763v-5pjm-fx36</strong>, October 5, 2026. The advisory says the default FileSessionManager storage could let other local users read persisted session data on shared multi-user systems. Amazon Web Services rates it Medium and lists 1.48.0 as patched. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk/security/advisories/GHSA-763v-5pjm-fx36" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/strands-agents/harness-sdk/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Amazon Web Services; the advisories published on GitHub for strands-agents/harness-sdk, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/strands-agents/harness-sdk" title="github.com/strands-agents/harness-sdk" rel="noopener noreferrer">GitHub page: harness-sdk</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://strandsagents.com/" title="strandsagents.com" rel="noopener noreferrer">Strands Agents home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://strandsagents.com/docs/user-guide/evals-sdk/topic_planning/" title="strandsagents.com/docs/user-guide/evals-sdk/topic_planning" rel="noopener noreferrer">Strands Agents page: topic planning</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://strandsagents.com/latest/documentation/docs/" title="strandsagents.com/latest/documentation/docs" rel="noopener noreferrer">Strands Agents page: docs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-298" data-claim="wr-298">Agents execute inside your own program, with no hosted controller. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-299" data-claim="wr-299">Amazon Bedrock is a supported model source. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-300" data-claim="wr-300">Anthropic, OpenAI and Gemini are supported too. <span class="claim-src">(<a href="https://github.com/strands-agents/harness-sdk" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

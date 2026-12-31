@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>deepeval</h1>
-<p class="standfirst">An evaluation framework for large language models from Confident AI, per its GitHub description.</p>
+<p class="standfirst">Lets developers write automated tests for apps and agents built on AI language models.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>DeepEval is an open-source testing library for developers, under the Apache 2.0 license. It tests software built on large language models (LLMs), much as Pytest, a common Python testing tool, tests code. It covers AI agents, voice agents, chatbots that hold long conversations, and RAG systems, which answer from your own documents. The founders of a company called Confident AI built it. Tests score output on things such as task completion, relevance and made-up answers. An AI model or other language tools judge, and each score from 0 to 1 passes or fails against your threshold.</p>
+<p>To start, you install it with pip, Python&#x27;s package installer, write a test file with an input, the app&#x27;s answer and the expected answer, supply an OpenAI API key or your own model to do the judging, and run it from the command line. It can run in CI/CD, the automated checks on code changes. A free account on the deepeval platform adds shareable cloud reports. A coding agent can also set it up, using the DeepEval skill (a set of instructions).</p>
+<p class="claim-src">From <a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Testing at two levels: it can score a whole system or its separate parts, and measures you write yourself plug into the rest. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+<li>Test material on demand: it can generate artificial datasets of one-turn or many-turn exchanges and place simulated live calls to a voice agent. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+<li>Checks made for voice: whether the agent replied when spoken to, how natural its turn-taking and speech sound, whether it heard the caller correctly, and audio glitches. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+<li>Wide connections: it plugs into agent-building kits such as LangChain, CrewAI and OpenAI Agents, and into voice toolkits such as LiveKit and Pipecat. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+<li>Standard benchmarks, meaning public test sets such as MMLU, can be run against any language model in fewer than 10 lines of code. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The Python version needs Python 3.10 or newer. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+<li>By its maker&#x27;s account, it checks what you already know to test before release. Finding problems nobody wrote a test for is the job of the separate Confident AI platform. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+<li>Shareable cloud reports need an account: you log in from the command line and paste in an API key. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+<li>The project roadmap still has two unticked items: custom metrics of a type it calls DAG, and guardrails. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+<li>On being loaded, it reads settings from .env.local and .env files in the current folder, so check what those hold. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,27 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about confident-ai; the advisories published on GitHub for confident-ai/deepeval, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: elfrost.github.io. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/confident-ai/deepeval" title="github.com/confident-ai/deepeval" rel="noopener noreferrer">GitHub page: deepeval</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-84" data-claim="wr-84">Installing the Python package puts the evaluation framework on your computer. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-85" data-claim="wr-85">Some metrics can use models executed on your own computer. <span class="claim-src">(<a href="https://github.com/confident-ai/deepeval" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

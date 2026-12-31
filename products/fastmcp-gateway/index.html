@@ -21,12 +21,30 @@
 <header class="hero">
 <div class="wrap">
 <h1>FastMCP Gateway</h1>
-<p class="standfirst">A hosted platform from the FastMCP team at Prefect, formerly Horizon.</p>
+<p class="standfirst">A hosted service that runs MCP servers for teams and controls which people and agents may use which tools.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Teams are giving AI agents real work, and trust limits how much, Prefect says. FastMCP Gateway, formerly called Horizon, is its hosted service for running and managing MCP servers, which give AI agents their tools. It comes from the team behind the open-source FastMCP framework. It is free for personal projects, and governance features are meant for large rollouts with thousands of users. It sits as one controlled address between AI clients and tools. Each call is checked for who is making it and whether it is allowed, then logged.</p>
+<p>To start, you need a GitHub account and a repository holding a Python file that defines a FastMCP server. It detects and installs listed dependencies. A code push deploys the server, and the platform handles managed hosting, scaling, monitoring and rollbacks. A catalog records the servers that teams build, bring in or combine, with owners and versions, and each team can get an address made from them.</p>
+<p class="claim-src">From <a href="https://www.prefect.io/horizon" title="www.prefect.io/horizon" rel="noopener noreferrer">prefect.io page: horizon</a>, <a href="https://gofastmcp.com/docs/deployment/fastmcp-gateway" title="gofastmcp.com/docs/deployment/fastmcp-gateway" rel="noopener noreferrer">gofastmcp.com page: fastmcp gateway</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Fine permissions: on Enterprise plans, people and agents are allowed tool by tool through the company login system you already use, with separate rights to find, use and manage. <span class="claim-src">(<a href="https://www.prefect.io/horizon" title="www.prefect.io/horizon" rel="noopener noreferrer">prefect.io page: horizon</a>)</span></li>
+<li>A full trail on Enterprise plans: one record for each call, showing the caller, the tool, the time and whether access was allowed. <span class="claim-src">(<a href="https://www.prefect.io/horizon" title="www.prefect.io/horizon" rel="noopener noreferrer">prefect.io page: horizon</a>)</span></li>
+<li>Fast deployment: pushing to GitHub gives a governed web address in about a minute, with OAuth 2.1 sign-in, automatic scaling and preview versions. <span class="claim-src">(<a href="https://www.prefect.io/horizon" title="www.prefect.io/horizon" rel="noopener noreferrer">prefect.io page: horizon</a>)</span></li>
+<li>On Enterprise plans, sign-in runs through common company identity systems such as Okta, Microsoft Entra ID, Google Workspace and Auth0. <span class="claim-src">(<a href="https://www.prefect.io/horizon" title="www.prefect.io/horizon" rel="noopener noreferrer">prefect.io page: horizon</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The getting-started guide asks for a repository with a Python file holding a FastMCP server, while the product page names FastMCP or any MCP framework for building. <span class="claim-src">(<a href="https://www.prefect.io/horizon" title="www.prefect.io/horizon" rel="noopener noreferrer">prefect.io page: horizon</a>, <a href="https://gofastmcp.com/docs/deployment/fastmcp-gateway" title="gofastmcp.com/docs/deployment/fastmcp-gateway" rel="noopener noreferrer">gofastmcp.com page: fastmcp gateway</a>)</span></li>
+<li>The free tier is for personal projects; company single sign-on, tool-by-tool permissions and audit logs come with Enterprise plans. <span class="claim-src">(<a href="https://gofastmcp.com/docs/deployment/fastmcp-gateway" title="gofastmcp.com/docs/deployment/fastmcp-gateway" rel="noopener noreferrer">gofastmcp.com page: fastmcp gateway</a>)</span></li>
+<li>In its command-line tool, logging out does not revoke a credential set by environment variable; you remove the variable yourself. <span class="claim-src">(<a href="https://gofastmcp.com/docs/deployment/fastmcp-gateway" title="gofastmcp.com/docs/deployment/fastmcp-gateway" rel="noopener noreferrer">gofastmcp.com page: fastmcp gateway</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -50,10 +68,19 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Prefect; the advisories published on GitHub for PrefectHQ/fastmcp and PrefectHQ/prefect, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://gofastmcp.com/docs/deployment/fastmcp-gateway" title="gofastmcp.com/docs/deployment/fastmcp-gateway" rel="noopener noreferrer">gofastmcp.com page: fastmcp gateway</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://www.prefect.io/horizon" title="www.prefect.io/horizon" rel="noopener noreferrer">prefect.io page: horizon</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://gofastmcp.com/docs/deployment/fastmcp-gateway" title="gofastmcp.com/docs/deployment/fastmcp-gateway" rel="noopener noreferrer">gofastmcp.com page: fastmcp gateway</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
+<li><a href="https://www.prefect.io/horizon" title="www.prefect.io/horizon" rel="noopener noreferrer">prefect.io page: horizon</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>

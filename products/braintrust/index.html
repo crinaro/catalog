@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>Braintrust</h1>
-<p class="standfirst">A hosted platform for running production agents under observation, which captures traces from live traffic, scores recorded runs against a dataset and flags a regression before it reaches a user.</p>
+<p class="standfirst">Watches what an AI agent does, finds where it goes wrong, and tests whether a fix worked.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A small edit to a prompt, a model or the code can change how good an AI feature&#x27;s answers are. Braintrust looks through logs and traces (step-by-step records of what an app did) for problems and chances to improve. It describes itself as an observability agent, meaning one that watches running software. To start, you create an account and add a few lines of code so your app begins sending traces.</p>
+<p>The routine is to find a problem, turn real failures and successes into a test set (an eval), try a change against it, ship the fix and keep scoring new traces. Code libraries (SDKs) cover TypeScript, Python, Ruby, Go, C# and more. An MCP server, using a common way for agents to reach outside tools, connects your coding agent. Signing up takes no credit card, and free usage covers evals and traces for a whole team. For high volumes or sensitive data, the custom-priced Enterprise plan offers deployment on your own premises or hosted.</p>
+<p class="claim-src">From <a href="https://docs.braintrust.dev/" title="docs.braintrust.dev" rel="noopener noreferrer">Braintrust home page</a>, <a href="https://www.braintrust.dev" title="www.braintrust.dev" rel="noopener noreferrer">Braintrust home page (2)</a>, <a href="https://www.braintrust.dev/pricing" title="www.braintrust.dev/pricing" rel="noopener noreferrer">Braintrust page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It shows each agent step and tool call, searches millions of log lines, and tracks cost, speed and quality as they happen. <span class="claim-src">(<a href="https://www.braintrust.dev" title="www.braintrust.dev" rel="noopener noreferrer">Braintrust home page (2)</a>)</span></li>
+<li>Prompts and models can be compared side by side on real data, with answers scored by AI models, your own code or people. <span class="claim-src">(<a href="https://www.braintrust.dev" title="www.braintrust.dev" rel="noopener noreferrer">Braintrust home page (2)</a>)</span></li>
+<li>A feature called Patterns spots problems that keep recurring, so you can decide which to fix first. <span class="claim-src">(<a href="https://www.braintrust.dev" title="www.braintrust.dev" rel="noopener noreferrer">Braintrust home page (2)</a>)</span></li>
+<li>Its built-in assistant, Loop, can explain failures, write tests, try improvements and draft code changes for you to check. <span class="claim-src">(<a href="https://www.braintrust.dev" title="www.braintrust.dev" rel="noopener noreferrer">Braintrust home page (2)</a>)</span></li>
+<li>It fits the tools you already use, with no rewrite and no tie to one framework. <span class="claim-src">(<a href="https://www.braintrust.dev" title="www.braintrust.dev" rel="noopener noreferrer">Braintrust home page (2)</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Loop and Patterns spend monthly credits according to how much work each task takes, even when you bring your own model provider key. <span class="claim-src">(<a href="https://www.braintrust.dev/pricing" title="www.braintrust.dev/pricing" rel="noopener noreferrer">Braintrust page: pricing</a>)</span></li>
+<li>The free Starter plan includes 10 credits and 1 GB of data a month; Pro, at $249 a month, includes 100 credits and 5 GB. Use beyond that costs extra. <span class="claim-src">(<a href="https://www.braintrust.dev/pricing" title="www.braintrust.dev/pricing" rel="noopener noreferrer">Braintrust page: pricing</a>)</span></li>
+<li>Data is kept 14 days on the free Starter plan and 30 days on Pro. Pro customers can pay $0.50 per GB a month to keep it longer, up to 180 days; Enterprise terms are custom. <span class="claim-src">(<a href="https://www.braintrust.dev/pricing" title="www.braintrust.dev/pricing" rel="noopener noreferrer">Braintrust page: pricing</a>)</span></li>
+<li>The library for Rust, a programming language, is in alpha, an early test stage, and covers only tracing and evals. <span class="claim-src">(<a href="https://docs.braintrust.dev/sdks" title="docs.braintrust.dev/sdks" rel="noopener noreferrer">Braintrust page: sdks</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.braintrust.dev/admin/self-hosting.md" title="docs.braintrust.dev/admin/self-hosting.md, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://docs.braintrust.dev/admin/self-hosting.md" title="docs.braintrust.dev/admin/self-hosting.md, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.braintrust.dev/admin/self-hosting.md" title="docs.braintrust.dev/admin/self-hosting.md, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a> and <a class="form-word" href="https://docs.braintrust.dev/admin/self-hosting.md" title="docs.braintrust.dev/admin/self-hosting.md, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -43,14 +65,44 @@
 <li><strong>Compliance</strong>: None marked from the pages read.</li>
 <li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-28.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>SecurityWeek, report</strong>, May 8, 2026. SecurityWeek reported on May 8, 2026 that someone got into one of Braintrust&#x27;s AWS accounts, which likely gave access to AI provider keys customers had stored. It quotes Braintrust&#x27;s notice recommending that all customers rotate those keys. It says at least one customer was affected, three others reported unusual AI usage, and Braintrust had so far found no wider exposure. <span class="claim-src">(<a href="https://www.securityweek.com/ai-firm-braintrust-prompts-api-key-rotation-after-data-breach/" rel="noopener noreferrer">securityweek.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>These advisories are about the Braintrust library, software the maker publishes for people to install. They may not apply to the hosted service.</p>
+<ul>
+<li><strong>Braintrust, CVE-2026-85273</strong>, July 17, 2026. The advisory says a bug in Claude Agent SDK instrumentation could record passed API keys in Braintrust span metadata that users with project access could view. Braintrust rates it High and lists &gt;=3.23.1 as patched. <span class="claim-src">(<a href="https://github.com/braintrustdata/braintrust-sdk-javascript/security/advisories/GHSA-h8xp-g5cq-35xw" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/braintrustdata/braintrust-sdk/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Braintrust; the advisories published on GitHub for braintrustdata/braintrust-sdk, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.braintrust.dev" title="www.braintrust.dev" rel="noopener noreferrer">Braintrust home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.braintrust.dev/" title="docs.braintrust.dev" rel="noopener noreferrer">Braintrust home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.braintrust.dev/admin/self-hosting.md" title="docs.braintrust.dev/admin/self-hosting.md" rel="noopener noreferrer">Braintrust page: self hosting</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.braintrust.dev/sdks" title="docs.braintrust.dev/sdks" rel="noopener noreferrer">Braintrust page: sdks</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.braintrust.dev" title="www.braintrust.dev" rel="noopener noreferrer">Braintrust home page (2)</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.braintrust.dev/pricing" title="www.braintrust.dev/pricing" rel="noopener noreferrer">Braintrust page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-58" data-claim="wr-58">Organizations already self-hosting deploy the data plane with Terraform or Helm; new ones that want data in their own cloud are pointed to bring your own cloud. <span class="claim-src">(<a href="https://docs.braintrust.dev/admin/self-hosting.md" rel="noopener noreferrer">docs.braintrust.dev page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-59" data-claim="wr-59">Braintrust runs the interface and login even when data stays with you. <span class="claim-src">(<a href="https://docs.braintrust.dev/admin/self-hosting.md" rel="noopener noreferrer">docs.braintrust.dev page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>NVIDIA Dynamo</h1>
-<p class="standfirst">Open-source software that coordinates inference engines such as vLLM, SGLang and TensorRT-LLM to serve models across several GPUs or nodes.</p>
+<p class="standfirst">Makes a group of graphics processors (GPUs) work as one system for serving large AI models.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-11; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Open-source software from NVIDIA that you install and run yourself. It is for serving large language models, the AI behind chatbots, across several machines. It is a coordinating layer above inference engines, the programs that actually run a model, such as vLLM, SGLang or TensorRT-LLM. The aim, in NVIDIA&#x27;s words, is the most output for a given response-time target.</p>
+<p>It is meant for teams deploying a model at scale, and for those who already run model servers and need one particular ability. You can run it on Kubernetes (software that manages containers across machines), schedule it with Slurm (a job scheduler for clusters) or start on one local machine. You can begin with a single part, such as the router, and add others as the deployment grows.</p>
+<p class="claim-src">From <a href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo" rel="noopener noreferrer">GitHub page: dynamo</a>, <a href="https://docs.nvidia.com/dynamo/latest" title="docs.nvidia.com/dynamo/latest" rel="noopener noreferrer">docs.nvidia.com page: dynamo latest</a>, <a href="https://docs.nvidia.com/dynamo/getting-started/contribution-guide" title="docs.nvidia.com/dynamo/getting-started/contribution-guide" rel="noopener noreferrer">docs.nvidia.com page: contribution guide</a>, <a href="https://docs.nvidia.com/dynamo/kubernetes" title="docs.nvidia.com/dynamo/kubernetes" rel="noopener noreferrer">docs.nvidia.com page: kubernetes</a>, <a href="https://docs.nvidia.com/dynamo/knowledge-base/overview" title="docs.nvidia.com/dynamo/knowledge-base/overview" rel="noopener noreferrer">docs.nvidia.com page: knowledge base overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Its router sends each request to a worker that balances low load against a KV cache (saved work from earlier text) that can be reused. <span class="claim-src">(<a href="https://docs.nvidia.com/dynamo/knowledge-base/overview" title="docs.nvidia.com/dynamo/knowledge-base/overview" rel="noopener noreferrer">docs.nvidia.com page: knowledge base overview</a>)</span></li>
+<li>That cache can be kept in GPU memory, ordinary memory or storage, and fetched from other workers. <span class="claim-src">(<a href="https://docs.nvidia.com/dynamo/knowledge-base/overview" title="docs.nvidia.com/dynamo/knowledge-base/overview" rel="noopener noreferrer">docs.nvidia.com page: knowledge base overview</a>)</span></li>
+<li>To meet your targets for how fast the first word arrives and how steadily the rest follow, a planner scales the number of workers. <span class="claim-src">(<a href="https://docs.nvidia.com/dynamo/knowledge-base/overview" title="docs.nvidia.com/dynamo/knowledge-base/overview" rel="noopener noreferrer">docs.nvidia.com page: knowledge base overview</a>)</span></li>
+<li>On Kubernetes, you can hand it a model, a workload and speed targets, and it generates the deployment, engine included. <span class="claim-src">(<a href="https://docs.nvidia.com/dynamo/knowledge-base/overview" title="docs.nvidia.com/dynamo/knowledge-base/overview" rel="noopener noreferrer">docs.nvidia.com page: knowledge base overview</a>)</span></li>
+<li>Some pieces, including the router and the simulators, can be used on their own. <span class="claim-src">(<a href="https://docs.nvidia.com/dynamo/knowledge-base/overview" title="docs.nvidia.com/dynamo/knowledge-base/overview" rel="noopener noreferrer">docs.nvidia.com page: knowledge base overview</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It does not replace an inference engine, so you still need one. <span class="claim-src">(<a href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo" rel="noopener noreferrer">GitHub page: dynamo</a>)</span></li>
+<li>The listed hardware is GPUs from NVIDIA or AMD, or Intel&#x27;s XPUs (accelerator chips). <span class="claim-src">(<a href="https://docs.nvidia.com/dynamo/latest" title="docs.nvidia.com/dynamo/latest" rel="noopener noreferrer">docs.nvidia.com page: dynamo latest</a>)</span></li>
+<li>Tracking the cache from real engine events means turning KV events on; the alternative mode predicts cache state instead. <span class="claim-src">(<a href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo" rel="noopener noreferrer">GitHub page: dynamo</a>)</span></li>
+<li>On Slurm or other multi-machine setups, choosing a mode that relies on the etcd or NATS services means running that service too. <span class="claim-src">(<a href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo" rel="noopener noreferrer">GitHub page: dynamo</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">model server</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo, read 2026-12-31" rel="noopener noreferrer">model server</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,41 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-67467</strong>, December 22, 2026. The advisory says an unauthenticated network attacker targeting dynamo could trigger untrusted data deserialization, leading to arbitrary code execution, service disruption, or data exposure. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-rfcv-hj6j-whcx" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-24254</strong>, August 4, 2026. The advisory says an attacker targeting the multimodal serving topology could trigger an out-of-bounds write that might let them execute code or tamper with data. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-4gq3-gh66-qq8g" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-47474</strong>, December 22, 2026. The advisory says an attacker could trigger a write past the intended memory boundary, which could lead to code execution, elevated access, altered data or exposed information. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-pqf9-hxc7-pv65" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about ai-dynamo; the advisories published on GitHub for ai-dynamo/dynamo, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo" rel="noopener noreferrer">GitHub page: dynamo</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.nvidia.com/dynamo/getting-started/contribution-guide" title="docs.nvidia.com/dynamo/getting-started/contribution-guide" rel="noopener noreferrer">docs.nvidia.com page: contribution guide</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.nvidia.com/dynamo/knowledge-base/overview" title="docs.nvidia.com/dynamo/knowledge-base/overview" rel="noopener noreferrer">docs.nvidia.com page: knowledge base overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.nvidia.com/dynamo/kubernetes" title="docs.nvidia.com/dynamo/kubernetes" rel="noopener noreferrer">docs.nvidia.com page: kubernetes</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.nvidia.com/dynamo/latest" title="docs.nvidia.com/dynamo/latest" rel="noopener noreferrer">docs.nvidia.com page: dynamo latest</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/ai-dynamo/dynamo" title="github.com/ai-dynamo/dynamo" rel="noopener noreferrer">GitHub page: dynamo</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-236" data-claim="wr-236">Runtime containers are started with Docker. <span class="claim-src">(<a href="https://github.com/ai-dynamo/dynamo" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-237" data-claim="wr-237">It can also be installed as a Python package. <span class="claim-src">(<a href="https://github.com/ai-dynamo/dynamo" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-238" data-claim="wr-238">Models are served from containers you run. <span class="claim-src">(<a href="https://github.com/ai-dynamo/dynamo" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

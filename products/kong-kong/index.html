@@ -21,19 +21,40 @@
 <header class="hero">
 <div class="wrap">
 <h1>Kong/kong</h1>
-<p class="standfirst">A general-purpose, open-source API gateway, Apache-2.0 licensed, that includes AI Gateway capabilities such as semantic caching, multi-LLM routing, prompt guardrails and MCP-related routing as plugins on its runtime.</p>
+<p class="standfirst">A gateway that stands in front of your APIs and AI model calls, routing traffic and checking who gets through.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description and the maintainer&#x27;s own site, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Kong Gateway is open source server software from Kong Inc, under the Apache 2.0 license. It sits as a central layer between callers and the services behind it. It handles ordinary APIs (the way one program calls another) and microservices, plus calls to large language models and MCP, a protocol agents use to reach tools. You set routing, load balancing and health checks through an admin API or configuration files, and plugins add rate limits, logging and changes to requests and responses.</p>
+<p>The maker suggests starting with Docker Compose, which runs it in containers: clone its Docker repository and open the compose folder. Adding authentication to an API takes under 5 minutes, it says. It runs in the cloud, on physical servers or in containers, including natively on Kubernetes, a system for managing containers. A Konnect Cloud subscription from Kong adds features, commercial support and a hosted control plane (the part that manages gateways).</p>
+<p class="claim-src">From <a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Routing and health checking can be driven by code through a REST admin API, or declared in files. <span class="claim-src">(<a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>)</span></li>
+<li>Ready-made sign-in checks include JWT tokens, username and password, OAuth and access control lists. <span class="claim-src">(<a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>)</span></li>
+<li>One interface for language models reaches several providers, such as Anthropic, OpenAI, AWS Bedrock, Gemini and Mistral. <span class="claim-src">(<a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>)</span></li>
+<li>Offers controls and monitoring for MCP traffic, can generate MCP servers from any REST API, and lists over 60 AI features, among them semantic caching and routing (based on meaning). <span class="claim-src">(<a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>)</span></li>
+<li>Plugins from Kong and its community extend it, and you can write your own in Lua, Go or JavaScript. <span class="claim-src">(<a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Developer portals, a service catalog, live analytics, commercial support and the managed control plane belong to the Konnect Cloud subscription. <span class="claim-src">(<a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>)</span></li>
+<li>Running without a database (called DB-less mode) uses a separate Docker installation procedure from the suggested Compose setup. <span class="claim-src">(<a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>)</span></li>
+<li>The open source code is supplied as is, with no warranties under its license unless law or written agreement requires them. <span class="claim-src">(<a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">gateway</span></td></tr>
+<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">gateway</span>, <a class="form-word" href="https://github.com/Kong/kong" title="github.com/Kong/kong, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/Kong/kong" title="github.com/Kong/kong, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/Kong/kong" title="github.com/Kong/kong, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a> and <a class="form-word" href="https://github.com/Kong/kong" title="github.com/Kong/kong, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/Kong/kong" title="github.com/Kong/kong, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a> and <a class="form-word" href="https://github.com/Kong/kong" title="github.com/Kong/kong, read 2026-12-31" rel="noopener noreferrer">a cloud provider&#x27;s model service</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +68,39 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Kong, notice</strong>, January 14, 2025. The notice of January 14, 2025 says someone without authorization published to Docker Hub an altered image of a related product, Kong Ingress Controller 3.4.0, that carried cryptocurrency mining code. It says Kong removed access to the image, replaced the secrets involved and published a clean one. <span class="claim-src">(<a href="https://konghq.com/blog/product-releases/december-2024-unauthorized-kong-ingress-controller-3-4-0-build" rel="noopener noreferrer">konghq.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-1907</strong>, October 12, 2026. The advisory says anyone with a valid certificate and access to the clustering port could gain unauthorized database access when Hybrid Mode is active. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-gjvg-7rjg-jm9f" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Kong; the advisories published on GitHub for Kong/kong, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/Kong/kong" title="github.com/Kong/kong" rel="noopener noreferrer">GitHub page: kong</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-179" data-claim="wr-179">Docker Compose starts the gateway on your infrastructure. <span class="claim-src">(<a href="https://github.com/Kong/kong" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-180" data-claim="wr-180">A hosted Konnect service is an alternative. <span class="claim-src">(<a href="https://github.com/Kong/kong" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-181" data-claim="wr-181">It routes requests to model makers and cloud model services. <span class="claim-src">(<a href="https://github.com/Kong/kong" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

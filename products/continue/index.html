@@ -21,13 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>Continue</h1>
-<p class="standfirst">An open-source coding assistant for IDEs and a CLI whose model providers you configure, with a provider overview that lists Ollama for local models beside hosted providers.</p>
+<p class="standfirst">An open-source coding assistant for VS Code, JetBrains and the terminal that is no longer actively maintained.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-20; reasoned from those pages, not observed running.</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
 <p class="status-note"><strong>Status:</strong> no longer actively maintained; repository read-only <span class="claim-src">(<a href="https://github.com/continuedev/continue" rel="noopener noreferrer">github.com page</a>, read 2026-10-22)</span></p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Continue, from Continue Dev, is a coding agent released under the Apache 2.0 license. It comes as a command-line tool, a VS Code extension and a JetBrains plugin. The repository is now read-only; a last release, 2.0.0, covered all three.</p>
+<p>Developers use it to ask about code, or to have it read files, make changes and run commands on multi-step jobs. In VS Code you install the extension from the Visual Studio Marketplace, and its logo appears in the sidebar. You then add AI models in a settings file, usually with an API key for cloud providers, and can use different models for chat, editing and autocomplete.</p>
+<p class="claim-src">From <a href="https://github.com/continuedev/continue" title="github.com/continuedev/continue" rel="noopener noreferrer">GitHub page: continue</a>, <a href="https://docs.continue.dev/ide-extensions/quick-start" title="docs.continue.dev/ide-extensions/quick-start" rel="noopener noreferrer">Continue page: quick start</a>, <a href="https://docs.continue.dev/ide-extensions/install" title="docs.continue.dev/ide-extensions/install" rel="noopener noreferrer">Continue page: install</a>, <a href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">Continue page: model providers overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It works with many model providers, including OpenAI, Anthropic, Microsoft Azure and Mistral. <span class="claim-src">(<a href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">Continue page: model providers overview</a>)</span></li>
+<li>Plan mode is read-only, so you can explore a codebase and work out an approach without files being changed. <span class="claim-src">(<a href="https://docs.continue.dev/guides/plan-mode-guide" title="docs.continue.dev/guides/plan-mode-guide" rel="noopener noreferrer">Continue page: plan mode guide</a>)</span></li>
+<li>Chat, autocomplete and other jobs can each get their own model, and you can switch if one disappoints. <span class="claim-src">(<a href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">Continue page: model providers overview</a>)</span></li>
+<li>You can host your own model, and a guide covers running it with no internet connection. <span class="claim-src">(<a href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">Continue page: model providers overview</a>, <a href="https://docs.continue.dev/faqs" title="docs.continue.dev/faqs" rel="noopener noreferrer">Continue page: faqs</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Active maintenance has ended, and the repository is read-only. <span class="claim-src">(<a href="https://github.com/continuedev/continue" title="github.com/continuedev/continue" rel="noopener noreferrer">GitHub page: continue</a>)</span></li>
+<li>Most cloud model providers require you to set up an API key. <span class="claim-src">(<a href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">Continue page: model providers overview</a>)</span></li>
+<li>The editor extensions cannot read keys set in your terminal environment; you have to put them in a .env file. <span class="claim-src">(<a href="https://docs.continue.dev/faqs" title="docs.continue.dev/faqs" rel="noopener noreferrer">Continue page: faqs</a>)</span></li>
+<li>On x64 Linux computers whose processors lack certain features (FMA and AVX2), commands that depend on indexing your code are disabled. <span class="claim-src">(<a href="https://docs.continue.dev/faqs" title="docs.continue.dev/faqs" rel="noopener noreferrer">Continue page: faqs</a>)</span></li>
+<li>Image uploads need a model that handles pictures, and some proxy services may not pass along a model&#x27;s ability to call tools. <span class="claim-src">(<a href="https://docs.continue.dev/faqs" title="docs.continue.dev/faqs" rel="noopener noreferrer">Continue page: faqs</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -35,8 +55,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Harness / agent client</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/continuedev/continue" title="github.com/continuedev/continue, read 2026-10-22" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/continuedev/continue" title="github.com/continuedev/continue, read 2026-10-22" rel="noopener noreferrer">editor extension</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/continuedev/continue" title="github.com/continuedev/continue, read 2026-10-24" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/continuedev/continue" title="github.com/continuedev/continue, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/continuedev/continue" title="github.com/continuedev/continue, read 2026-12-31" rel="noopener noreferrer">editor extension</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/continuedev/continue" title="github.com/continuedev/continue, read 2026-10-24; github.com/continuedev/continue, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview, read 2026-10-20" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview, read 2026-10-20" rel="noopener noreferrer">the model company&#x27;s cloud</a> (Gemini) and <a class="form-word" href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview, read 2026-10-20" rel="noopener noreferrer">a cloud provider&#x27;s model service</a> (<a class="svc" href="../aws-bedrock/#data-and-compliance" title="Where Amazon Bedrock&#x27;s compliance items are shown: the data and compliance section of its catalog page">Amazon Bedrock</a>)</td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview, read 2026-10-20" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://docs.continue.dev/reference" title="docs.continue.dev/reference, read 2026-10-22; settings: provider, apiBase, model" rel="noopener noreferrer">How to set it up</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-providers" aria-label="Models from different providers in one session: One session can use models from different providers, for example one agent on one maker&#x27;s model and another on a second maker&#x27;s. Switching the single model for the whole session does not count on its own. A tool that is itself a gateway or library routing to the providers its page names counts.">Several providers in one session<span class="tip" aria-hidden="true">One session can use models from different providers, for example one agent on one maker&#x27;s model and another on a second maker&#x27;s. Switching the single model for the whole session does not count on its own. A tool that is itself a gateway or library routing to the providers its page names counts.</span></span></td><td><a class="cell-word" href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview, read 2026-10-21" rel="noopener noreferrer">Partly</a><a class="setup-link" href="https://docs.continue.dev/reference" title="docs.continue.dev/reference, read 2026-10-22; settings: models, provider, model, roles" rel="noopener noreferrer">How to set it up</a></td></tr>
@@ -78,17 +98,29 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about continuedev; the advisories published on GitHub for continuedev/continue, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">Continue page: model providers overview</a> <span class="claim-src">(read 2026-10-20, 2026-10-21)</span></li>
-<li><a href="https://github.com/continuedev/continue" title="github.com/continuedev/continue" rel="noopener noreferrer">GitHub page: continue</a> <span class="claim-src">(read 2026-10-22, 2026-10-24)</span></li>
-<li><a href="https://github.com/continuedev/continue" title="github.com/continuedev/continue" rel="noopener noreferrer">GitHub page: continue</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.continue.dev/customize/model-providers/overview" title="docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">Continue page: model providers overview</a> <span class="claim-src">(read 2026-10-20, 2026-10-21, 2026-12-30)</span></li>
+<li><a href="https://docs.continue.dev/faqs" title="docs.continue.dev/faqs" rel="noopener noreferrer">Continue page: faqs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.continue.dev/guides/plan-mode-guide" title="docs.continue.dev/guides/plan-mode-guide" rel="noopener noreferrer">Continue page: plan mode guide</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.continue.dev/ide-extensions/install" title="docs.continue.dev/ide-extensions/install" rel="noopener noreferrer">Continue page: install</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.continue.dev/ide-extensions/quick-start" title="docs.continue.dev/ide-extensions/quick-start" rel="noopener noreferrer">Continue page: quick start</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/continuedev/continue" title="github.com/continuedev/continue" rel="noopener noreferrer">GitHub page: continue</a> <span class="claim-src">(read 2026-10-24, 2026-12-30, 2026-12-31)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-20 to 2026-10-24); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-20 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Local models</p>
 <ul>
-<li class="claim" id="c-91031" data-claim="91031">Continue&#x27;s provider overview lists Ollama as a way to run open-source models locally. <span class="claim-src">(<a href="https://docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">docs.continue.dev page</a>, read 2026-10-20)</span></li>
+<li class="claim" id="c-91031" data-claim="91031">Continue&#x27;s provider overview names Ollama as one way to use open-source models on your own computer. <span class="claim-src">(<a href="https://docs.continue.dev/customize/model-providers/overview" rel="noopener noreferrer">docs.continue.dev page</a>, read 2026-10-20)</span></li>
 </ul>
 <p class="eyebrow">Cloud models</p>
 <ul>
@@ -101,6 +133,7 @@
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-22" data-claim="pl-22">Continue&#x27;s README says Continue is a coding agent offered as a CLI, a VS Code extension and a JetBrains plugin. <span class="claim-src">(<a href="https://github.com/continuedev/continue" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-wr-86" data-claim="wr-86">It is used as a terminal tool or editor plugin on your computer. <span class="claim-src">(<a href="https://github.com/continuedev/continue" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

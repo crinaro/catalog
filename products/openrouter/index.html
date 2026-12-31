@@ -21,19 +21,43 @@
 <header class="hero">
 <div class="wrap">
 <h1>OpenRouter</h1>
-<p class="standfirst">A hosted gateway in front of many vendors&#x27; models, reached through one endpoint and one bill.</p>
+<p class="standfirst">Gives developers one API key and one bill for hundreds of AI models from many companies.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-06; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="status-note"><strong>Status:</strong> announced on August 19, 2026 that it is joining Stripe <span class="claim-src">(<a href="https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/" rel="noopener noreferrer">openrouter.ai page</a>, read 2026-12-30)</span></p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>OpenRouter is a hosted AI gateway, a service between your software and many model providers, with nothing for you to install. Standard and Business customers pay from prepaid credits. It suits developers who want several models without a separate key and bill for each, and who want requests moved elsewhere when a provider fails or throttles them. The models handle text, images and video, and turn speech into text or text into speech.</p>
+<p>To begin, sign up and create a key yourself, with no sales call. Some models, tagged :free, cost nothing. Your program sends requests in the same format OpenAI uses and names a model, so changing models means changing that name. Each request&#x27;s cost comes out of your balance, and your past usage appears in an Activity tab.</p>
+<p class="claim-src">From <a href="https://openrouter.ai/" title="openrouter.ai" rel="noopener noreferrer">OpenRouter home page</a>, <a href="https://openrouter.ai/pricing.md" title="openrouter.ai/pricing.md" rel="noopener noreferrer">OpenRouter page: pricing</a>, <a href="https://openrouter.ai/docs/faq.md" title="openrouter.ai/docs/faq.md" rel="noopener noreferrer">OpenRouter page: faq</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Moving to another model, or comparing two on one prompt, needs no code changes. <span class="claim-src">(<a href="https://openrouter.ai/" title="openrouter.ai" rel="noopener noreferrer">OpenRouter home page</a>)</span></li>
+<li>Fallbacks get past provider outages and rate limits, and you are not charged model tokens for an attempt that errors. <span class="claim-src">(<a href="https://openrouter.ai/" title="openrouter.ai" rel="noopener noreferrer">OpenRouter home page</a>, <a href="https://openrouter.ai/pricing.md" title="openrouter.ai/pricing.md" rel="noopener noreferrer">OpenRouter page: pricing</a>)</span></li>
+<li>No markup on models, whatever your plan: OpenRouter takes its fee when you buy credits. <span class="claim-src">(<a href="https://openrouter.ai/pricing.md" title="openrouter.ai/pricing.md" rel="noopener noreferrer">OpenRouter page: pricing</a>)</span></li>
+<li>Organizations get admin and member roles, per-key budgets and limits on which models a workspace may call; Enterprise adds single sign-on and an audit log. <span class="claim-src">(<a href="https://openrouter.ai/" title="openrouter.ai" rel="noopener noreferrer">OpenRouter home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Buying credits costs extra: on the Standard plan 5.5% by card (at least $0.80) or 5% by crypto, and on Business 8%. <span class="claim-src">(<a href="https://openrouter.ai/docs/faq.md" title="openrouter.ai/docs/faq.md" rel="noopener noreferrer">OpenRouter page: faq</a>, <a href="https://openrouter.ai/pricing.md" title="openrouter.ai/pricing.md" rel="noopener noreferrer">OpenRouter page: pricing</a>)</span></li>
+<li>Free models allow 20 requests a minute and 50 a day, rising to 1,000 a day once you have bought at least $10 of credit. Failed tries count. <span class="claim-src">(<a href="https://openrouter.ai/pricing.md" title="openrouter.ai/pricing.md" rel="noopener noreferrer">OpenRouter page: pricing</a>)</span></li>
+<li>A negative balance can block requests with a payment error, free models included, until you top up. <span class="claim-src">(<a href="https://openrouter.ai/docs/api-reference/limits.md" title="openrouter.ai/docs/api-reference/limits.md" rel="noopener noreferrer">OpenRouter page: limits</a>, <a href="https://openrouter.ai/pricing.md" title="openrouter.ai/pricing.md" rel="noopener noreferrer">OpenRouter page: pricing</a>)</span></li>
+<li>Choosing EU or US processing takes a Business or Enterprise plan, and a request fails if that model has no endpoint set up in the region. <span class="claim-src">(<a href="https://openrouter.ai/docs/guides/features/in-region-routing" title="openrouter.ai/docs/guides/features/in-region-routing" rel="noopener noreferrer">OpenRouter page: in region routing</a>)</span></li>
+<li>Using your own provider key (BYOK) carries no OpenRouter fee up to $25,000 of list-price use a month on Standard and Business, then 5%. <span class="claim-src">(<a href="https://openrouter.ai/pricing.md" title="openrouter.ai/pricing.md" rel="noopener noreferrer">OpenRouter page: pricing</a>)</span></li>
+<li>Some video models reserve more of your credit than a short clip finally costs, and hold it until the job finishes. <span class="claim-src">(<a href="https://openrouter.ai/docs/api-reference/limits.md" title="openrouter.ai/docs/api-reference/limits.md" rel="noopener noreferrer">OpenRouter page: limits</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">gateway</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://openrouter.ai/" title="openrouter.ai, read 2026-12-31" rel="noopener noreferrer">gateway</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://openrouter.ai/" title="openrouter.ai, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -43,14 +67,37 @@
 <li><strong>Compliance</strong>: SOC 2 Type II.</li>
 <li><strong>Data</strong>: Training use <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; default retention and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; zero-retention option <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26: <a href="https://trust.openrouter.ai/" rel="noopener noreferrer">trust page, trust.openrouter.ai</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://trust.openrouter.ai/" rel="noopener noreferrer">trust page, trust.openrouter.ai</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>OpenRouter, notice</strong>, November 22, 2026. The notice of November 22, 2026 says security researchers reported that some model providers had data compromised or showed signs of not keeping to their data policies. It says the findings showed no breach of OpenRouter, that three providers were removed and 125 endpoints lost their zero data retention status, some as a precaution, and that possibly affected customers were told. <span class="claim-src">(<a href="https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/" rel="noopener noreferrer">openrouter.ai</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about OpenRouter; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://openrouter.ai/" title="openrouter.ai" rel="noopener noreferrer">OpenRouter home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://openrouter.ai/" title="openrouter.ai" rel="noopener noreferrer">OpenRouter home page</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://openrouter.ai/docs/api-reference/limits.md" title="openrouter.ai/docs/api-reference/limits.md" rel="noopener noreferrer">OpenRouter page: limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://openrouter.ai/docs/faq.md" title="openrouter.ai/docs/faq.md" rel="noopener noreferrer">OpenRouter page: faq</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://openrouter.ai/docs/guides/features/in-region-routing" title="openrouter.ai/docs/guides/features/in-region-routing" rel="noopener noreferrer">OpenRouter page: in region routing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://openrouter.ai/pricing.md" title="openrouter.ai/pricing.md" rel="noopener noreferrer">OpenRouter page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-257" data-claim="wr-257">OpenRouter operates the routing service itself, leaving customers no servers to set up. <span class="claim-src">(<a href="https://openrouter.ai/" rel="noopener noreferrer">openrouter.ai page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

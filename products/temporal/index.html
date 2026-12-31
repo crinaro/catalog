@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>temporal</h1>
-<p class="standfirst">A server you run plus per-language client SDKs, where workflow code runs in your own process and the server holds its durable state and replays it.</p>
+<p class="standfirst">Lets developers write application code that carries on after crashes and network outages.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An open-source platform, with an MIT-licensed server, that runs application code so it can finish even when something fails. Developers build scalable applications on it. You can host it yourself at no charge from Temporal, or use Temporal Cloud, its hosted service, billed by what you use. Network outages or server crashes can wreck an ordinary program. Temporal&#x27;s aim is to let you write business logic without your own recovery code.</p>
+<p>It records each step of a workflow (your code, running as a process) in a history, and replays that history to rebuild where things stood. A server with a database forms the Temporal Service. Workers, processes you host, run your code using Temporal&#x27;s software development kits (SDKs). To try it, install the command-line tool with Homebrew, start a local server and run samples. SDKs cover TypeScript, Java, Python, Go and more. Temporal Technologies, founded by the creators of Uber&#x27;s Cadence, develops it.</p>
+<p class="claim-src">From <a href="https://docs.temporal.io/temporal" title="docs.temporal.io/temporal" rel="noopener noreferrer">temporal page: temporal</a>, <a href="https://github.com/temporalio/temporal" title="github.com/temporalio/temporal" rel="noopener noreferrer">GitHub page: temporal</a>, <a href="https://docs.temporal.io/self-hosted-guide" title="docs.temporal.io/self-hosted-guide" rel="noopener noreferrer">temporal page: self hosted guide</a>, <a href="https://temporal.io/pricing" title="temporal.io/pricing" rel="noopener noreferrer">temporal page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Short-lived problems (a crash or a lost connection, say) are retried until the step succeeds. <span class="claim-src">(<a href="https://docs.temporal.io/temporal" title="docs.temporal.io/temporal" rel="noopener noreferrer">temporal page: temporal</a>)</span></li>
+<li>After a lasting failure, such as a bug or bad data, progress is kept so the work can resume once you fix it. <span class="claim-src">(<a href="https://docs.temporal.io/temporal" title="docs.temporal.io/temporal" rel="noopener noreferrer">temporal page: temporal</a>)</span></li>
+<li>The maker says your workflow code runs to completion exactly once, whether that takes seconds or years, despite arbitrary failures. <span class="claim-src">(<a href="https://docs.temporal.io/temporal" title="docs.temporal.io/temporal" rel="noopener noreferrer">temporal page: temporal</a>)</span></li>
+<li>Self-hosting includes the service, SDKs, command-line tool and web interface at no charge from Temporal. <span class="claim-src">(<a href="https://temporal.io/pricing" title="temporal.io/pricing" rel="noopener noreferrer">temporal page: pricing</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Temporal Cloud asks for a credit card at signup. New accounts get trial credits, valid for 90 days; you pay for actions (units of work), storage and support. <span class="claim-src">(<a href="https://temporal.io/pricing" title="temporal.io/pricing" rel="noopener noreferrer">temporal page: pricing</a>)</span></li>
+<li>Temporal Cloud keeps finished workflow histories for at most 90 days; to keep them longer, you export them. <span class="claim-src">(<a href="https://docs.temporal.io/cloud/pricing" title="docs.temporal.io/cloud/pricing" rel="noopener noreferrer">temporal page: cloud pricing</a>)</span></li>
+<li>Temporal Cloud limits each namespace (a separate space for your workflows) to 500 actions per second by default, which rises automatically with use under on-demand capacity. Requests over the limit are slowed. <span class="claim-src">(<a href="https://docs.temporal.io/cloud/limits" title="docs.temporal.io/cloud/limits" rel="noopener noreferrer">temporal page: limits</a>)</span></li>
+<li>Search Attributes, labels used to filter workflows, are not encrypted, so keep personal or sensitive data out of them. <span class="claim-src">(<a href="https://docs.temporal.io/search-attribute" title="docs.temporal.io/search-attribute" rel="noopener noreferrer">temporal page: search attribute</a>)</span></li>
+<li>Self-hosting means you host the service and your Workers yourself, with help from community Slack and a forum. <span class="claim-src">(<a href="https://docs.temporal.io/temporal" title="docs.temporal.io/temporal" rel="noopener noreferrer">temporal page: temporal</a>, <a href="https://temporal.io/pricing" title="temporal.io/pricing" rel="noopener noreferrer">temporal page: pricing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">server you run</span>, <span class="form-word" title="from our list of products; no page was read for this form">library</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.temporal.io/self-hosted-guide" title="docs.temporal.io/self-hosted-guide, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/temporalio/temporal" title="github.com/temporalio/temporal, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://docs.temporal.io/cloud/overview" title="docs.temporal.io/cloud/overview, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/temporalio/temporal" title="github.com/temporalio/temporal, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://docs.temporal.io/self-hosted-guide" title="docs.temporal.io/self-hosted-guide, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://docs.temporal.io/cloud/overview" title="docs.temporal.io/cloud/overview, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,45 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-137003</strong>, December 18, 2026. The advisory says an attacker with network access to the internal frontend HTTP port could gain system administrator access when internode client certificate verification is active but public frontend client authentication is not required. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-p7pw-g77c-23m9" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-120091</strong>, November 2, 2026. The advisory says an authenticated caller with a read role in one namespace could run commands on the Worker Service host where the k8s compute provider is permitted. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-r7j7-m32j-h8w5" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-16652</strong>, September 21, 2026. The advisory says a user with namespace write access could trigger excessive CPU consumption across server components, degrading availability for others. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-pv35-7w89-v65c" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/temporalio/temporal/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about temporalio; the advisories published on GitHub for temporalio/temporal, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: nvd.nist.gov. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/temporalio/temporal" title="github.com/temporalio/temporal" rel="noopener noreferrer">GitHub page: temporal</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.temporal.io/cloud/limits" title="docs.temporal.io/cloud/limits" rel="noopener noreferrer">temporal page: limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.temporal.io/cloud/overview" title="docs.temporal.io/cloud/overview" rel="noopener noreferrer">temporal page: cloud overview</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.temporal.io/cloud/pricing" title="docs.temporal.io/cloud/pricing" rel="noopener noreferrer">temporal page: cloud pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.temporal.io/search-attribute" title="docs.temporal.io/search-attribute" rel="noopener noreferrer">temporal page: search attribute</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.temporal.io/self-hosted-guide" title="docs.temporal.io/self-hosted-guide" rel="noopener noreferrer">temporal page: self hosted guide</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://docs.temporal.io/temporal" title="docs.temporal.io/temporal" rel="noopener noreferrer">temporal page: temporal</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/temporalio/temporal" title="github.com/temporalio/temporal" rel="noopener noreferrer">GitHub page: temporal</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://temporal.io/pricing" title="temporal.io/pricing" rel="noopener noreferrer">temporal page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-303" data-claim="wr-303">A package manager installs the server tooling on your computer. <span class="claim-src">(<a href="https://github.com/temporalio/temporal" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-304" data-claim="wr-304">You can host it yourself using containers, a cluster or manual setup. <span class="claim-src">(<a href="https://docs.temporal.io/self-hosted-guide" rel="noopener noreferrer">docs.temporal.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-305" data-claim="wr-305">The company offers a managed hosted edition. <span class="claim-src">(<a href="https://docs.temporal.io/cloud/overview" rel="noopener noreferrer">docs.temporal.io page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

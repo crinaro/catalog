@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>ruflo</h1>
-<p class="standfirst">A TypeScript CLI and IDE plugin system you install through npm or npx to extend Claude Code and Codex.</p>
+<p class="standfirst">Adds helper agents, memory and controls around the Claude Code and Codex coding tools.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An open-source add-on (MIT license) for Claude Code and Codex, two AI coding agents. The maker calls it a harness: the layer that supplies tools, memory and controls around an AI model. It comes from RuvNet and was previously named Claude Flow. The problem it names: in Claude Code by itself, agents work in isolation, are coordinated by hand and remember only within one session.</p>
+<p>You run npx ruflo@latest init in a project folder, which adds agents, hooks (scripts fired at set moments), memory and an MCP server, a plug-in that AI tools can call. Then you give Claude Code a task. Codex and other tools that speak MCP can connect too, and its console also runs in a plain terminal. Inside Claude Code, the console shows what agents are doing, with token use and cost.</p>
+<p class="claim-src">From <a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Offers more than 100 specialized agents for jobs such as coding, testing, documentation and architecture. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+<li>The console lets you track agents, search logs, replay a run and compare results. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+<li>Limits what Claude may do in the console: by default it reads and asks. Spending, network and destructive actions need your confirmation even in automatic mode. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+<li>In the maker&#x27;s measurements, memory search ran about 1.9 times faster than checking every item at 20,000 items and 3.2 to 4.7 times at 5,000; on small sets it ties or loses. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+<li>Agents on different machines or organizations can verify each other and share work, with personal details removed before anything leaves your computer, the maker says. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Installing it as Claude Code plug-ins needs Claude Code 2.1.287 or later, and the terminal form of that install needs 2.1.292 or later. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+<li>The one-line curl installer needs a Unix-style shell, such as Git-Bash or WSL on Windows; in PowerShell or cmd, use the npx command. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+<li>Its mods, extensions to Claude Code, can do whatever your own account is allowed to, and the maker says to read their code before installing. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+<li>What a later run learns from earlier ones depends on the memory setup, the learning parts and how good the feedback is. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer), <a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a>, <a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span>, <span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a>, <a class="form-word" href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo, read 2026-12-31; github.com/ruvnet/ruflo, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo, read 2026-12-31" rel="noopener noreferrer">the model company&#x27;s cloud</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,39 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>ruvnet, GHSA-5pxg-x8g8-fw4j</strong>, November 5, 2026. The advisory says an MCP caller could get Chromium to run a command on the host when caller-supplied args reach browser_open launch flags. ruvnet rates it Critical and lists 3.71.4 as patched. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo/security/advisories/GHSA-5pxg-x8g8-fw4j" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>ruvnet, CVE-2026-59726</strong>, July 1, 2026. The advisory says an unauthenticated network attacker could gain shell access and read provider API keys on any default docker-compose deployment with the MCP bridge exposed. ruvnet rates it Critical and lists 3.16.3 as patched. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo/security/advisories/GHSA-c4hm-4h84-2cf3" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-158889</strong>, December 23, 2026. The advisory says an attacker on the network path or running a malicious IPFS gateway could serve a forged plugin registry, so users install the attacker&#x27;s packages with default permissions. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-hf7x-gg8c-254r" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/ruvnet/ruflo/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about ruvnet; the advisories published on GitHub for ruvnet/ruflo, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/ruvnet/ruflo" title="github.com/ruvnet/ruflo" rel="noopener noreferrer">GitHub page: ruflo</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-285" data-claim="wr-285">It installs as plugins inside Claude Code. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-286" data-claim="wr-286">A global npm install gives a command-line program. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-287" data-claim="wr-287">One plugin can run language models on your computer. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-288" data-claim="wr-288">Several model makers are supported with routing. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

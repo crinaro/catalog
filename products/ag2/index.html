@@ -21,12 +21,32 @@
 <header class="hero">
 <div class="wrap">
 <h1>AG2</h1>
-<p class="standfirst">A multi-agent conversation framework whose GitHub description calls it formerly AutoGen, now developed under its own AG2 organization.</p>
+<p class="standfirst">Lets Python developers build AI agents and have several of them work together on a task.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An agent is a program that asks a large language model what to do and then does it. AG2 is an open-source framework for building agents and making them cooperate. A group of volunteers from several organizations maintains it, under the Apache 2.0 license. You install the package with Python&#x27;s installer, add the extra for your model provider and set that provider&#x27;s API key, the password a program uses to call it.</p>
+<p>In code, you give an agent a prompt and any Python functions it may call, then send it a message and read the reply. A follow-up on that reply carries on the same conversation. For bigger jobs, a central hub lets agents talk over channels and keeps an audit trail. Models can come from online services such as OpenAI, Anthropic or Google, or run on your own computer through tools like Ollama and LM Studio.</p>
+<p class="claim-src">From <a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a>, <a href="https://docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration/" title="docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration" rel="noopener noreferrer">docs.ag2.ai page: llm configuration</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It handles the back-and-forth of tool use for you: the model picks a function, AG2 runs it and hands the result to the model. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a>)</span></li>
+<li>A person can be brought in mid-run, to confirm a step or supply missing information, through a command line, web page or queue that you choose. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a>)</span></li>
+<li>Memory is available when you add it: an agent can save notes to disk and have them placed in its instructions on every turn. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a>)</span></li>
+<li>The hub sets rules for each agent, such as access and rate limits, and agents can run in one process or as separate programs connected over a network. <span class="claim-src">(<a href="https://docs.ag2.ai/docs/user-guide/network/overview/" title="docs.ag2.ai/docs/user-guide/network/overview" rel="noopener noreferrer">docs.ag2.ai page: network overview</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Version 1.0 cannot simply replace the earlier AG2 Classic: the agent design, coordination and import names all changed. Classic has moved to a separate repository and is still maintained. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a>)</span></li>
+<li>It requires Python 3.11 or later, and the default install is minimal, so each model provider needs its own add-on. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a>)</span></li>
+<li>Code run by the model provider&#x27;s own tool cannot use packages you preinstall or keep files between calls, and needs a provider that offers it. <span class="claim-src">(<a href="https://docs.ag2.ai/latest/docs/beta/tools/code_execution/" title="docs.ag2.ai/latest/docs/beta/tools/code_execution" rel="noopener noreferrer">docs.ag2.ai page: code execution</a>)</span></li>
+<li>The tool that runs code in a sandbox you choose, an isolated workspace, has no default one set up; its Docker option has no network access by default. <span class="claim-src">(<a href="https://docs.ag2.ai/latest/docs/beta/tools/code_execution/" title="docs.ag2.ai/latest/docs/beta/tools/code_execution" rel="noopener noreferrer">docs.ag2.ai page: code execution</a>)</span></li>
+<li>The hosted Daytona sandbox is billed by use; the local Docker one is free. <span class="claim-src">(<a href="https://docs.ag2.ai/latest/docs/beta/tools/code_execution/" title="docs.ag2.ai/latest/docs/beta/tools/code_execution" rel="noopener noreferrer">docs.ag2.ai page: code execution</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,8 +54,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Library / framework</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2, read 2026-10-22" rel="noopener noreferrer">library</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration/" title="docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration, read 2026-10-20" rel="noopener noreferrer">Your machine</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration/" title="docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration, read 2026-10-20" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://docs.ag2.ai/latest/docs/user-guide/models/ollama/" title="docs.ag2.ai/latest/docs/user-guide/models/ollama, read 2026-10-22; settings: api_type, client_host, num_ctx" rel="noopener noreferrer">How to set it up</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-providers" aria-label="Models from different providers in one session: One session can use models from different providers, for example one agent on one maker&#x27;s model and another on a second maker&#x27;s. Switching the single model for the whole session does not count on its own. A tool that is itself a gateway or library routing to the providers its page names counts.">Several providers in one session<span class="tip" aria-hidden="true">One session can use models from different providers, for example one agent on one maker&#x27;s model and another on a second maker&#x27;s. Switching the single model for the whole session does not count on its own. A tool that is itself a gateway or library routing to the providers its page names counts.</span></span></td><td><a class="cell-word" href="https://docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration/" title="docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration, read 2026-10-21; docs.ag2.ai/latest/docs/user-guide/advanced-concepts/llm-configuration-deep-dive, read 2026-10-21" rel="noopener noreferrer">Partly</a><a class="setup-link" href="https://docs.ag2.ai/latest/docs/user-guide/advanced-concepts/llm-configuration-deep-dive/" title="docs.ag2.ai/latest/docs/user-guide/advanced-concepts/llm-configuration-deep-dive, read 2026-10-22; settings: api_type, model, filter_dict, tags" rel="noopener noreferrer">How to set it up</a></td></tr>
@@ -77,16 +97,31 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>ag2ai, GHSA-42mf-vpmr-gw5r</strong>, October 3, 2026. The advisory says the local shell environment could let an attacker run arbitrary host commands through shell metacharacters even when command restrictions are configured. ag2ai rates it Critical and lists 1.1.2 as patched. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2/security/advisories/GHSA-42mf-vpmr-gw5r" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>ag2ai, GHSA-jffg-pp8h-952r</strong>, December 27, 2026. The advisory says an MCP tool approval granted with the &quot;always&quot; option could carry over to a different credential prefix or toolkit endpoint than the one the user originally approved. ag2ai rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2/security/advisories/GHSA-jffg-pp8h-952r" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>ag2ai, GHSA-qx72-7w9p-9qrf</strong>, December 13, 2026. The advisory says a remote peer could overwrite server agent variables or alter shared scope bindings through A2A or NLIP context synchronization, allowing variable override and local scope disclosure. ag2ai rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2/security/advisories/GHSA-qx72-7w9p-9qrf" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/ag2ai/ag2/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about ag2ai; the advisories published on GitHub for ag2ai/ag2, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: socket.dev. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://docs.ag2.ai/latest/docs/beta/tools/code_execution/" title="docs.ag2.ai/latest/docs/beta/tools/code_execution" rel="noopener noreferrer">docs.ag2.ai page: code execution</a> <span class="claim-src">(read 2026-10-23)</span></li>
+<li><a href="https://docs.ag2.ai/docs/user-guide/network/overview/" title="docs.ag2.ai/docs/user-guide/network/overview" rel="noopener noreferrer">docs.ag2.ai page: network overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.ag2.ai/latest/docs/beta/tools/code_execution/" title="docs.ag2.ai/latest/docs/beta/tools/code_execution" rel="noopener noreferrer">docs.ag2.ai page: code execution</a> <span class="claim-src">(read 2026-10-23, 2026-12-30)</span></li>
 <li><a href="https://docs.ag2.ai/latest/docs/user-guide/advanced-concepts/llm-configuration-deep-dive/" title="docs.ag2.ai/latest/docs/user-guide/advanced-concepts/llm-configuration-deep-dive" rel="noopener noreferrer">docs.ag2.ai page: llm configuration deep dive</a> <span class="claim-src">(read 2026-10-21)</span></li>
-<li><a href="https://docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration/" title="docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration" rel="noopener noreferrer">docs.ag2.ai page: llm configuration</a> <span class="claim-src">(read 2026-10-20, 2026-10-21)</span></li>
-<li><a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a> <span class="claim-src">(read 2026-10-22)</span></li>
-<li><a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration/" title="docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration" rel="noopener noreferrer">docs.ag2.ai page: llm configuration</a> <span class="claim-src">(read 2026-10-20, 2026-10-21, 2026-12-30)</span></li>
+<li><a href="https://github.com/ag2ai/ag2" title="github.com/ag2ai/ag2" rel="noopener noreferrer">GitHub page: ag2</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-20 to 2026-10-23); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-20 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">One sentence naming both a local and a cloud path</p>
 <ul>
 <li class="claim" id="c-91027" data-claim="91027">AG2&#x27;s LLM configuration page lists Ollama, LiteLLM and LM Studio as local model providers beside several cloud providers, and says AG2 can be used with either cloud models or models kept on the user&#x27;s own machine. <span class="claim-src">(<a href="https://docs.ag2.ai/latest/docs/user-guide/basic-concepts/llm-configuration/" rel="noopener noreferrer">docs.ag2.ai page</a>, read 2026-10-20)</span></li>
@@ -103,6 +138,10 @@
 <ul>
 <li class="claim" id="c-cov-ag2-g3-009" data-claim="cov-ag2-g3-009">AG2&#x27;s code execution page has a table entry saying the user pays their own sandbox bill for Daytona, and local Docker is free. <span class="claim-src">(<a href="https://docs.ag2.ai/latest/docs/beta/tools/code_execution/" rel="noopener noreferrer">docs.ag2.ai page</a>, read 2026-10-23)</span></li>
 <li class="claim" id="c-cov-ag2-g3-010" data-claim="cov-ag2-g3-010">AG2&#x27;s code execution page describes its Daytona environment, a hosted sandbox service, as pay per use. <span class="claim-src">(<a href="https://docs.ag2.ai/latest/docs/beta/tools/code_execution/" rel="noopener noreferrer">docs.ag2.ai page</a>, read 2026-10-23)</span></li>
+</ul>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-8" data-claim="wr-8">The framework is a Python package installed with pip. <span class="claim-src">(<a href="https://github.com/ag2ai/ag2" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

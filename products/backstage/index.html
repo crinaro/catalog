@@ -21,12 +21,32 @@
 <header class="hero">
 <div class="wrap">
 <h1>Backstage</h1>
-<p class="standfirst">A TypeScript framework for building a developer portal around a software catalog, which an organization builds into its own app and deploys itself.</p>
+<p class="standfirst">A framework for building an internal developer portal that brings an engineering team&#x27;s tools, services and documents together.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>It targets the disorder of many microservices and pieces of infrastructure, and aims to let product teams ship quickly while staying independent. Backstage is open source under the Apache 2.0 license and is an incubating project at the Cloud Native Computing Foundation. Managers use it to keep standards consistent, developers to create components in a uniform way and find documents, and platform engineers to add tools through plugins.</p>
+<p>Out of the box come a Software Catalog of everything your teams run, Software Templates for starting new projects and TechDocs for technical documentation. To begin, its guide has you create a copy on your own machine with a temporary database and sample content. Real deployments usually package the parts as containers. Docker is one way to do that, but not required, and many kinds of infrastructure work.</p>
+<p class="claim-src">From <a href="https://backstage.io/docs/overview/what-is-backstage" title="backstage.io/docs/overview/what-is-backstage" rel="noopener noreferrer">backstage page: what is backstage</a>, <a href="https://github.com/backstage/backstage" title="github.com/backstage/backstage" rel="noopener noreferrer">GitHub page: backstage</a>, <a href="https://backstage.io/docs/getting-started" title="backstage.io/docs/getting-started" rel="noopener noreferrer">backstage page: getting started</a>, <a href="https://backstage.io/docs/overview/architecture-overview" title="backstage.io/docs/overview/architecture-overview" rel="noopener noreferrer">backstage page: architecture overview</a>, <a href="https://backstage.io/docs/deployment/" title="backstage.io/docs/deployment" rel="noopener noreferrer">backstage page: deployment</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The catalog records services, libraries, websites, machine learning models and data pipelines, and can include the machines behind them. <span class="claim-src">(<a href="https://backstage.io/docs/overview/architecture-overview" title="backstage.io/docs/overview/architecture-overview" rel="noopener noreferrer">backstage page: architecture overview</a>)</span></li>
+<li>A template can load starter code, fill in variables and publish the result to a place such as GitHub. <span class="claim-src">(<a href="https://backstage.io/docs/overview/architecture-overview" title="backstage.io/docs/overview/architecture-overview" rel="noopener noreferrer">backstage page: architecture overview</a>)</span></li>
+<li>Documentation is written in Markdown and kept beside the code it describes. <span class="claim-src">(<a href="https://backstage.io/docs/overview/architecture-overview" title="backstage.io/docs/overview/architecture-overview" rel="noopener noreferrer">backstage page: architecture overview</a>)</span></li>
+<li>A growing set of open source plugins lets platform engineers extend it and connect new tools. <span class="claim-src">(<a href="https://backstage.io/docs/overview/what-is-backstage" title="backstage.io/docs/overview/what-is-backstage" rel="noopener noreferrer">backstage page: what is backstage</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The starter installation is not fit for production and knows nothing about your organization until you connect your data sources. <span class="claim-src">(<a href="https://backstage.io/docs/getting-started" title="backstage.io/docs/getting-started" rel="noopener noreferrer">backstage page: getting started</a>)</span></li>
+<li>The starter setup needs a Unix-style system (Linux or macOS, for instance), a supported Node.js version, 6 GB of memory and 20 GB of disk, more as plugins are added. <span class="claim-src">(<a href="https://backstage.io/docs/getting-started" title="backstage.io/docs/getting-started" rel="noopener noreferrer">backstage page: getting started</a>)</span></li>
+<li>Installing the dependencies takes an account with elevated rights. <span class="claim-src">(<a href="https://backstage.io/docs/getting-started" title="backstage.io/docs/getting-started" rel="noopener noreferrer">backstage page: getting started</a>)</span></li>
+<li>PostgreSQL is the preferred database for production; MySQL-type ones reportedly work but are not fully tested. <span class="claim-src">(<a href="https://backstage.io/docs/overview/architecture-overview" title="backstage.io/docs/overview/architecture-overview" rel="noopener noreferrer">backstage page: architecture overview</a>)</span></li>
+<li>Plugins cannot call one another directly in code and have to communicate across the network. <span class="claim-src">(<a href="https://backstage.io/docs/overview/architecture-overview" title="backstage.io/docs/overview/architecture-overview" rel="noopener noreferrer">backstage page: architecture overview</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,8 +54,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">server you run</span></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://backstage.io/docs/deployment/" title="backstage.io/docs/deployment, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://backstage.io/docs/deployment/" title="backstage.io/docs/deployment, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
@@ -50,16 +70,35 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>backstage, CVE-2026-106501</strong>, August 28, 2026. The advisory says an authenticated Scaffolder user who can read another person&#x27;s task could receive internal execution data that, when it includes external service credentials, allows unauthorized changes to that service. backstage rates it Critical and lists 3.3.1, 3.4.1 and 4.1.0 as patched. <span class="claim-src">(<a href="https://github.com/backstage/backstage/security/advisories/GHSA-g2v8-7jhw-pp8p" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>backstage, GHSA-fp7g-2pw8-726f</strong>, November 27, 2026. The advisory says a signed-in user who can run templates could read any GitHub content the configured integration&#x27;s credential reaches by supplying a crafted file URL. backstage rates it High and lists 2.3.0 as patched. <span class="claim-src">(<a href="https://github.com/backstage/backstage/security/advisories/GHSA-fp7g-2pw8-726f" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>backstage, GHSA-j23r-qch9-99c9</strong>, November 27, 2026. The advisory says content from a lower-trust Azure Blob Storage integration could be ingested under a higher-trust account&#x27;s URL when configured account names share an ending on the same host. backstage rates it High and lists 0.17.9, 0.18.2 and 0.19.1 as patched. <span class="claim-src">(<a href="https://github.com/backstage/backstage/security/advisories/GHSA-j23r-qch9-99c9" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/backstage/backstage/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about backstage; the advisories published on GitHub for backstage/backstage, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: stepsecurity.io. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://backstage.io/docs/deployment/" title="backstage.io/docs/deployment" rel="noopener noreferrer">Backstage page: deployment</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://github.com/backstage/backstage" title="github.com/backstage/backstage" rel="noopener noreferrer">GitHub page: backstage</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://backstage.io/docs/deployment/" title="backstage.io/docs/deployment" rel="noopener noreferrer">Backstage page: deployment</a> <span class="claim-src">(read 2026-11-18, 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://backstage.io/docs/getting-started" title="backstage.io/docs/getting-started" rel="noopener noreferrer">Backstage page: getting started</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://backstage.io/docs/overview/architecture-overview" title="backstage.io/docs/overview/architecture-overview" rel="noopener noreferrer">Backstage page: architecture overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://backstage.io/docs/overview/what-is-backstage" title="backstage.io/docs/overview/what-is-backstage" rel="noopener noreferrer">Backstage page: what is backstage</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/backstage/backstage" title="github.com/backstage/backstage" rel="noopener noreferrer">GitHub page: backstage</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-11-18 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-63" data-claim="pl-63">Backstage&#x27;s deployment page says an organization should deploy Backstage in the way it already deploys its other software. <span class="claim-src">(<a href="https://backstage.io/docs/deployment/" rel="noopener noreferrer">backstage.io page</a>, read 2026-11-18)</span></li>
+<li class="claim" id="c-wr-46" data-claim="wr-46">Images can be built with its tooling, though Docker is optional. <span class="claim-src">(<a href="https://backstage.io/docs/deployment/" rel="noopener noreferrer">backstage.io page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

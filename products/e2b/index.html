@@ -21,12 +21,35 @@
 <header class="hero">
 <div class="wrap">
 <h1>E2B</h1>
-<p class="standfirst">A hosted cloud of disposable Firecracker microVMs, one per sandbox, reached through an SDK call, giving an agent an isolated machine to run code, browse and use tools in.</p>
+<p class="standfirst">Gives each AI agent session its own small virtual machine to run code, browse and use tools in.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-10-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Containers and virtual machines were built for software written in advance, by E2B&#x27;s account, while agents write code as they go. E2B gives each agent a machine that starts in milliseconds. It is a hosted service, billed by the second, with a free tier. Each machine is a microVM (a lightweight virtual machine), and the home page lists the underlying runtime as Apache 2.0. You bring the AI model, prompts and agent logic; E2B runs the machine. It works with Claude Code, Codex, the OpenAI Agents SDK or your own agent setup.</p>
+<p>Teams use it for coding, data analysis, agents that operate a computer&#x27;s screen, evaluations and reinforcement learning, which trains a model by trial and feedback. To start, you install its command-line tool and create a template, the recipe for a sandbox. Code in Python or JavaScript can run inside and return charts, tables and images. It runs in E2B&#x27;s cloud, with US, European and Asia-Pacific regions that depend on plan. Enterprise plans can place it inside an account you hold at AWS, Google Cloud or Azure.</p>
+<p class="claim-src">From <a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a>, <a href="https://e2b.dev/about" title="e2b.dev/about" rel="noopener noreferrer">e2b.dev page: about</a>, <a href="https://docs.e2b.dev/template/quickstart" title="docs.e2b.dev/template/quickstart" rel="noopener noreferrer">docs.e2b.dev page: quickstart</a>, <a href="https://e2b.dev/security" title="e2b.dev/security" rel="noopener noreferrer">e2b.dev page: security</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Each machine has its own operating system core and shares no files or memory with other customers, and it boots from a saved snapshot at close to a container&#x27;s speed. <span class="claim-src">(<a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a>, <a href="https://e2b.dev/security" title="e2b.dev/security" rel="noopener noreferrer">e2b.dev page: security</a>)</span></li>
+<li>Control from outside: an API lets you run code, set rules for traffic in and out, keep files, hold secrets, watch what happens, and pause or copy a machine. <span class="claim-src">(<a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a>)</span></li>
+<li>Built for volume: the maker says the runtime handles untrusted agent code across tens of thousands of sessions at once, a scale its price list puts under Enterprise. <span class="claim-src">(<a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a>)</span></li>
+<li>Full desktops: an agent can drive desktop programs with a screen, mouse and keyboard, streamed live. <span class="claim-src">(<a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a>)</span></li>
+<li>The same SDK, command-line tool and API work wherever it runs, and moving between them is a settings change; your own cloud needs Enterprise. <span class="claim-src">(<a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a>, <a href="https://e2b.dev/security" title="e2b.dev/security" rel="noopener noreferrer">e2b.dev page: security</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>No plan, Enterprise included, gives a fixed outgoing IP address. If a firewall must admit only your sandboxes, the maker suggests going through a proxy, a relay server. <span class="claim-src">(<a href="https://docs.e2b.dev/faq/egress-ip-ranges" title="docs.e2b.dev/faq/egress-ip-ranges" rel="noopener noreferrer">docs.e2b.dev page: egress ip ranges</a>)</span></li>
+<li>A template build stops after 1 hour. The free Hobby plan allows a build 8 processor cores and 8 GiB of memory; Pro can have up to 32 of each on request. <span class="claim-src">(<a href="https://docs.e2b.dev/template/quickstart" title="docs.e2b.dev/template/quickstart" rel="noopener noreferrer">docs.e2b.dev page: quickstart</a>, <a href="https://e2b.dev/pricing" title="e2b.dev/pricing" rel="noopener noreferrer">e2b.dev page: pricing</a>)</span></li>
+<li>By default, a built template leaves 10 GiB of disk free on the Hobby plan, and 20 GiB for Pro and Enterprise. <span class="claim-src">(<a href="https://docs.e2b.dev/template/quickstart" title="docs.e2b.dev/template/quickstart" rel="noopener noreferrer">docs.e2b.dev page: quickstart</a>)</span></li>
+<li>Running in your own cloud needs Enterprise, which starts at a $2,000 monthly commitment. <span class="claim-src">(<a href="https://e2b.dev/security" title="e2b.dev/security" rel="noopener noreferrer">e2b.dev page: security</a>, <a href="https://e2b.dev/pricing" title="e2b.dev/pricing" rel="noopener noreferrer">e2b.dev page: pricing</a>)</span></li>
+<li>Company single sign-on needs Enterprise or an add-on, and personal workspaces cannot use it. <span class="claim-src">(<a href="https://docs.e2b.dev/sso/overview" title="docs.e2b.dev/sso/overview" rel="noopener noreferrer">docs.e2b.dev page: sso overview</a>)</span></li>
+<li>Even in your own cloud account, E2B manages the deployment; it is not self-hosting, and the account itself stays your responsibility. <span class="claim-src">(<a href="https://e2b.dev/security" title="e2b.dev/security" rel="noopener noreferrer">e2b.dev page: security</a>)</span></li>
+<li>A session on the free Hobby plan lasts 1 hour at most. <span class="claim-src">(<a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,8 +57,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span>, <span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://e2b.dev/security" title="e2b.dev/security, read 2026-10-24" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://e2b.dev" title="e2b.dev, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://e2b.dev" title="e2b.dev, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://e2b.dev/docs/byoc.md" title="e2b.dev/docs/byoc.md, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://e2b.dev/docs/byoc.md" title="e2b.dev/docs/byoc.md, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a> and <a class="form-word" href="https://e2b.dev/security" title="e2b.dev/security, read 2026-10-24; e2b.dev, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
@@ -46,20 +69,37 @@
 <li><strong>Compliance</strong>: SOC 2 Type II; HIPAA BAA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>; Enterprise); DPA.</li>
 <li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; data residency <span class="term" tabindex="0" data-term="status-plan-specific" aria-label="Only on some plans or options: Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.">only on some plans or options<span class="tip" aria-hidden="true">Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.</span></span> (Managed).</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26: <a href="https://e2b.dev/security" rel="noopener noreferrer">trust page, e2b.dev</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://e2b.dev/security" rel="noopener noreferrer">trust page, e2b.dev</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about E2B; the advisories published on GitHub for e2b-dev/E2B and e2b-dev/infra, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: status.e2b.dev. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://e2b.dev/security" title="e2b.dev/security" rel="noopener noreferrer">e2b.dev page: security</a> <span class="claim-src">(read 2026-10-24)</span></li>
-<li><a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.e2b.dev/faq/egress-ip-ranges" title="docs.e2b.dev/faq/egress-ip-ranges" rel="noopener noreferrer">docs.e2b.dev page: egress ip ranges</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.e2b.dev/sso/overview" title="docs.e2b.dev/sso/overview" rel="noopener noreferrer">docs.e2b.dev page: sso overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.e2b.dev/template/quickstart" title="docs.e2b.dev/template/quickstart" rel="noopener noreferrer">docs.e2b.dev page: quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://e2b.dev" title="e2b.dev" rel="noopener noreferrer">e2b.dev home page</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://e2b.dev/about" title="e2b.dev/about" rel="noopener noreferrer">e2b.dev page: about</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://e2b.dev/docs/byoc.md" title="e2b.dev/docs/byoc.md" rel="noopener noreferrer">e2b.dev page: byoc</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://e2b.dev/pricing" title="e2b.dev/pricing" rel="noopener noreferrer">e2b.dev page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://e2b.dev/security" title="e2b.dev/security" rel="noopener noreferrer">e2b.dev page: security</a> <span class="claim-src">(read 2026-10-24, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-10-24; confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-24 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-28" data-claim="pl-28">E2B&#x27;s security page says the sandboxes E2B manages itself run on Google Cloud. <span class="claim-src">(<a href="https://e2b.dev/security" rel="noopener noreferrer">e2b.dev page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-wr-103" data-claim="wr-103">E2B operates the isolated machines that agents work on. <span class="claim-src">(<a href="https://e2b.dev" rel="noopener noreferrer">e2b.dev page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-104" data-claim="wr-104">An open self-hosted variant runs on your host or a Kubernetes node. <span class="claim-src">(<a href="https://e2b.dev/docs/byoc.md" rel="noopener noreferrer">e2b.dev page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>Camunda 8</h1>
-<p class="standfirst">Camunda&#x27;s workflow and decision engine.</p>
+<p class="standfirst">Coordinates AI agents, people and software through each step of a business process.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>By Camunda&#x27;s account, work gets stuck where agents, people and systems hand off to one another. Camunda 8 is one layer that coordinates people, software systems, business rules and AI agents across a whole process, without making you replace what you already run. Processes are modeled in BPMN, an open standard for drawing them. Decisions go in DMN, a notation with rule tables that analysts and developers can both read.</p>
+<p>The maker suggests starting with one important process, connecting everything behind it, building a controlled route into live use, then expanding. Agents connect through MCP and A2A, two common protocols for reaching tools and other agents. It runs two ways: as a hosted service Camunda operates, or self-managed on your own cloud or Kubernetes (software for running containers).</p>
+<p class="claim-src">From <a href="https://camunda.com/" title="camunda.com" rel="noopener noreferrer">camunda.com home page</a>, <a href="https://docs.camunda.io/docs/components/modeler/dmn/" title="docs.camunda.io/docs/components/modeler/dmn" rel="noopener noreferrer">docs.camunda.io page: dmn</a>, <a href="https://docs.camunda.io/docs/self-managed/about-self-managed/" title="docs.camunda.io/docs/self-managed/about-self-managed" rel="noopener noreferrer">docs.camunda.io page: about self managed</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Each step can get the approach that suits it: fixed automation, AI reasoning or a person&#x27;s judgment. <span class="claim-src">(<a href="https://camunda.com/" title="camunda.com" rel="noopener noreferrer">camunda.com home page</a>)</span></li>
+<li>Policies, approvals, escalation routes and audit trails are built into the process, so agents act within limits you set. <span class="claim-src">(<a href="https://camunda.com/" title="camunda.com" rel="noopener noreferrer">camunda.com home page</a>)</span></li>
+<li>Its open architecture keeps the logic of your processes portable as technology changes. <span class="claim-src">(<a href="https://camunda.com/" title="camunda.com" rel="noopener noreferrer">camunda.com home page</a>)</span></li>
+<li>You can deploy a changed process while running cases carry on with the version they started on. <span class="claim-src">(<a href="https://docs.camunda.io/docs/components/best-practices/operations/versioning-process-definitions/" title="docs.camunda.io/docs/components/best-practices/operations/versioning-process-definitions" rel="noopener noreferrer">docs.camunda.io page: versioning process definitions</a>)</span></li>
+<li>In the hosted version, Camunda looks after infrastructure, uptime, security and upgrades. <span class="claim-src">(<a href="https://docs.camunda.io/docs/self-managed/about-self-managed/" title="docs.camunda.io/docs/self-managed/about-self-managed" rel="noopener noreferrer">docs.camunda.io page: about self managed</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Self-managed means you deploy, scale, harden, maintain and update the whole stack yourself. <span class="claim-src">(<a href="https://docs.camunda.io/docs/self-managed/about-self-managed/" title="docs.camunda.io/docs/self-managed/about-self-managed" rel="noopener noreferrer">docs.camunda.io page: about self managed</a>)</span></li>
+<li>Running several versions of a process side by side adds complexity, more so when the smaller processes they call have versions too. <span class="claim-src">(<a href="https://docs.camunda.io/docs/components/best-practices/operations/versioning-process-definitions/" title="docs.camunda.io/docs/components/best-practices/operations/versioning-process-definitions" rel="noopener noreferrer">docs.camunda.io page: versioning process definitions</a>)</span></li>
+<li>By default, cases already running pick up changed service code if the reference to it stays the same; if that breaks them, you must migrate them. <span class="claim-src">(<a href="https://docs.camunda.io/docs/components/best-practices/operations/versioning-process-definitions/" title="docs.camunda.io/docs/components/best-practices/operations/versioning-process-definitions" rel="noopener noreferrer">docs.camunda.io page: versioning process definitions</a>)</span></li>
+<li>A business knowledge model (reusable decision logic) can only be reused inside one decision, and Operate, the monitoring tool, cannot show its result. <span class="claim-src">(<a href="https://docs.camunda.io/docs/components/modeler/dmn/" title="docs.camunda.io/docs/components/modeler/dmn" rel="noopener noreferrer">docs.camunda.io page: dmn</a>)</span></li>
+<li>Current releases of Tasklist, the app for people&#x27;s tasks, ignore candidate users and groups when deciding who sees or gets a task. <span class="claim-src">(<a href="https://docs.camunda.io/docs/components/modeler/bpmn/user-tasks/" title="docs.camunda.io/docs/components/modeler/bpmn/user-tasks" rel="noopener noreferrer">docs.camunda.io page: user tasks</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -43,17 +64,34 @@
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
-<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Compliance</strong>: None marked from the pages read.</li>
+<li><strong>Data</strong>: Training use, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
 <li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-02-16.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-77229</strong>, December 22, 2026. The advisory says Attackers who can reach unauthenticated cluster ports could execute code as the broker service account by sending crafted messages to the Zeebe cluster transport. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-3349-vj7c-fq78" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-77230</strong>, November 25, 2026. The advisory says a threat actor who can write to the web session store could trigger code execution through the persistent web session feature. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-3r7p-3996-7mrq" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-77231</strong>, December 22, 2026. The advisory says logged-in users with tenant checks on could receive and hold another tenant&#x27;s jobs in job streaming when the caller&#x27;s tenant membership is not verified. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-77hm-6mgc-vv88" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Camunda; the advisories published on GitHub for camunda/camunda, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: docs.camunda.io. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://docs.camunda.io/docs/self-managed/about-self-managed/" title="docs.camunda.io/docs/self-managed/about-self-managed" rel="noopener noreferrer">docs.camunda.io page: about self managed</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://camunda.com/" title="camunda.com" rel="noopener noreferrer">camunda.com home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://camunda.com/" title="camunda.com" rel="noopener noreferrer">camunda.com home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.camunda.io/docs/components/best-practices/operations/versioning-process-definitions/" title="docs.camunda.io/docs/components/best-practices/operations/versioning-process-definitions" rel="noopener noreferrer">docs.camunda.io page: versioning process definitions</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.camunda.io/docs/components/modeler/bpmn/user-tasks/" title="docs.camunda.io/docs/components/modeler/bpmn/user-tasks" rel="noopener noreferrer">docs.camunda.io page: user tasks</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.camunda.io/docs/components/modeler/dmn/" title="docs.camunda.io/docs/components/modeler/dmn" rel="noopener noreferrer">docs.camunda.io page: dmn</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.camunda.io/docs/self-managed/about-self-managed/" title="docs.camunda.io/docs/self-managed/about-self-managed" rel="noopener noreferrer">docs.camunda.io page: about self managed</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>
@@ -63,6 +101,10 @@
 <li class="claim" id="c-pl-66" data-claim="pl-66">Camunda&#x27;s page on Self-Managed names a Camunda 8 SaaS edition and presents Self-Managed as the self-hosted option beside it. <span class="claim-src">(<a href="https://docs.camunda.io/docs/self-managed/about-self-managed/" rel="noopener noreferrer">docs.camunda.io page</a>, read 2026-11-18)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,12 +21,32 @@
 <header class="hero">
 <div class="wrap">
 <h1>MLX-LM server</h1>
-<p class="standfirst">A Python package built over MLX that covers text generation and fine-tuning of language models on Apple silicon.</p>
+<p class="standfirst">Serves a large language model from an Apple silicon computer so that other programs can send it requests.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A server you start from the command line, part of MLX LM. That is a Python package to produce text from large language models and fine-tune them on Apple silicon with MLX, a machine learning framework. It offers an HTTP API, a way for programs to ask for text over the web protocol, modeled on OpenAI&#x27;s chat interface. You install the package with pip or conda, then launch the server naming a model, which it downloads from Hugging Face (a public model hub) if it is not already stored.</p>
+<p>In the maker&#x27;s example it listens on port 8080 of your own machine and takes a list of chat messages. Replies carry the generated text and counts of tokens (the word pieces models read and write), and another address lists the models available locally. The same package can also fine-tune models, shrink them by quantizing (storing numbers less precisely) and upload them to Hugging Face.</p>
+<p class="claim-src">From <a href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm" rel="noopener noreferrer">GitHub page: mlx-lm</a>, <a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">GitHub page: mlx-lm, SERVER</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>You can name any MLX-compatible model, and the package supports thousands from Hugging Face. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm" rel="noopener noreferrer">GitHub page: mlx-lm</a>)</span></li>
+<li>An interface meant to resemble OpenAI&#x27;s chat API. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">GitHub page: mlx-lm, SERVER</a>)</span></li>
+<li>An option quantizes the KV cache, the model&#x27;s working memory of the text so far, to save memory on long generations. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">GitHub page: mlx-lm, SERVER</a>)</span></li>
+<li>You can lower the prefill step size so that reading a long prompt takes less memory at its peak, though it goes somewhat slower. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm" rel="noopener noreferrer">GitHub page: mlx-lm</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The maker advises against production use, since the server has only basic security checks. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">GitHub page: mlx-lm, SERVER</a>)</span></li>
+<li>With KV cache quantization turned on, requests are handled one at a time instead of in batches. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">GitHub page: mlx-lm, SERVER</a>)</span></li>
+<li>A second version, mlx_lm.server_v2, which also speaks Anthropic&#x27;s format, is labeled experimental. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">GitHub page: mlx-lm, SERVER</a>)</span></li>
+<li>Models that are large for the machine&#x27;s memory can be slow, and the large-model speedup it describes needs macOS 15 or newer. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm" rel="noopener noreferrer">GitHub page: mlx-lm</a>)</span></li>
+<li>Some models require you to trust code that comes from outside, by a flag or at a terminal prompt. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm" rel="noopener noreferrer">GitHub page: mlx-lm</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,9 +54,9 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Model server</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer), <a class="src" href="../../views/by-layer/#l-author">Skills and specs</a></td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm, read 2026-10-22" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm, read 2026-10-22" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm, read 2026-10-22" rel="noopener noreferrer">model server</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md, read 2026-10-21" rel="noopener noreferrer">Your machine</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md, read 2026-10-21" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm, read 2026-12-31" rel="noopener noreferrer">model server</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md, read 2026-10-21; github.com/ml-explore/mlx-lm, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md, read 2026-10-21; github.com/ml-explore/mlx-lm, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md, read 2026-10-21" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md, read 2026-10-22; settings: mlx_lm.server, --model" rel="noopener noreferrer">How to set it up</a></td></tr>
 </table>
 </div>
@@ -68,14 +88,22 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Apple (MLX); the advisories published on GitHub for ml-explore/mlx-lm, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: dbugs.ptsecurity.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm" rel="noopener noreferrer">GitHub page: mlx-lm</a> <span class="claim-src">(read 2026-10-19, 2026-10-22)</span></li>
-<li><a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">GitHub page: mlx-lm, SERVER</a> <span class="claim-src">(read 2026-10-21)</span></li>
-<li><a href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm" rel="noopener noreferrer">GitHub page: mlx-lm</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/ml-explore/mlx-lm" title="github.com/ml-explore/mlx-lm" rel="noopener noreferrer">GitHub page: mlx-lm</a> <span class="claim-src">(read 2026-10-19, 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" title="github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">GitHub page: mlx-lm, SERVER</a> <span class="claim-src">(read 2026-10-21, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-10-21); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">A model on your machine</p>
 <ul>
 <li class="claim" id="c-h4-22" data-claim="h4-22">mlx-lm can serve an HTTP API that generates text using any supported model. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md" rel="noopener noreferrer">github.com page</a>, read 2026-10-21)</span></li>
@@ -88,6 +116,11 @@
 <p class="eyebrow">What a local model must meet</p>
 <ul>
 <li class="claim" id="c-lmr-22" data-claim="lmr-22">mlx-lm&#x27;s README says a model that is large for the machine&#x27;s RAM can run slowly, and that if the model still fits in RAM, raising the system wired memory limit can often speed it up. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer">github.com page</a>, read 2026-10-19)</span></li>
+</ul>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-222" data-claim="wr-222">You install it as a Python package. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-223" data-claim="wr-223">It generates and tunes language models on Apple silicon machines. <span class="claim-src">(<a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

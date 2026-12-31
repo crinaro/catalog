@@ -21,12 +21,30 @@
 <header class="hero">
 <div class="wrap">
 <h1>LlamaIndex</h1>
-<p class="standfirst">A framework whose GitHub description presents it as a document processing platform for AI and does not mention agents.</p>
+<p class="standfirst">A toolkit for developers who want AI language models to work with their own documents and data.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>LlamaIndex Framework is an open source toolkit for building agentic applications, programs where a model carries out tasks. It comes from LlamaIndex, the company behind the LlamaParse document platform. Models are trained largely on public data, so the toolkit helps add your own. It takes in data from sources such as APIs, PDFs, documents and SQL databases, arranges it in indexes and graphs, and answers prompts with the relevant context.</p>
+<p>A Python developer installs either a starter package or the core plus whichever add-on packages the application needs. It offers tools for both beginners and advanced users. Workflows, its way of chaining an agent&#x27;s steps, can be developed on your machine with the llamactl command-line tool and then run on LlamaCloud, the company&#x27;s hosted service, or on your own servers.</p>
+<p class="claim-src">From <a href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index" rel="noopener noreferrer">GitHub page: llama_index</a>, <a href="https://developers.llamaindex.ai/python/llamaagents/overview/?utm_medium=li_github&amp;utm_source=github&amp;utm_campaign=2026--" title="developers.llamaindex.ai/python/llamaagents/overview" rel="noopener noreferrer">LlamaIndex page: llamaagents overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Beginners can load and query their data with five lines of code through the high-level interface. <span class="claim-src">(<a href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index" rel="noopener noreferrer">GitHub page: llama_index</a>)</span></li>
+<li>Lower-level interfaces let experienced developers change or extend parts such as data connectors, indexes, retrievers and result reranking. <span class="claim-src">(<a href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index" rel="noopener noreferrer">GitHub page: llama_index</a>)</span></li>
+<li>More than 300 integration packages plug in your chosen model, embedding (text turned into numbers for search) and vector database providers. <span class="claim-src">(<a href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index" rel="noopener noreferrer">GitHub page: llama_index</a>)</span></li>
+<li>Workflows are driven by events and allow branches, parallel steps, review by a person, durability and monitoring. <span class="claim-src">(<a href="https://developers.llamaindex.ai/python/llamaagents/overview/?utm_medium=li_github&amp;utm_source=github&amp;utm_campaign=2026--" title="developers.llamaindex.ai/python/llamaagents/overview" rel="noopener noreferrer">LlamaIndex page: llamaagents overview</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The company says its main focus has moved to LlamaParse, LiteParse and benchmarking, although the open source framework is still available. <span class="claim-src">(<a href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index" rel="noopener noreferrer">GitHub page: llama_index</a>)</span></li>
+<li>Token counting (measuring text in model-sized pieces) defaults to the method for one OpenAI model, so switching models may require changing it. <span class="claim-src">(<a href="https://developers.llamaindex.ai/python/framework/module_guides/models/llms/" title="developers.llamaindex.ai/python/framework/module_guides/models/llms" rel="noopener noreferrer">LlamaIndex page: llms</a>)</span></li>
+<li>Workflows are built around Python&#x27;s async style, and the maker advises a single async starting point in your own scripts. <span class="claim-src">(<a href="https://developers.llamaindex.ai/python/llamaagents/workflows/" title="developers.llamaindex.ai/python/llamaagents/workflows" rel="noopener noreferrer">LlamaIndex page: workflows</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,9 +52,9 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Library / framework</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://developers.llamaindex.ai/python/examples/llm/ollama/" title="developers.llamaindex.ai/python/examples/llm/ollama, read 2026-10-20" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://developers.llamaindex.ai/python/examples/llm/ollama/" title="developers.llamaindex.ai/python/examples/llm/ollama, read 2026-10-20; github.com/run-llama/llama_index, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://developers.llamaindex.ai/python/examples/llm/ollama/" title="developers.llamaindex.ai/python/examples/llm/ollama, read 2026-10-20" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://developers.llamaindex.ai/python/examples/llm/ollama/" title="developers.llamaindex.ai/python/examples/llm/ollama, read 2026-10-22; settings: Ollama, request_timeout, context_window" rel="noopener noreferrer">How to set it up</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-endpoints" aria-label="Several endpoints, built in (no proxy): The tool itself can hold more than one provider or address, so nothing has to sit in front of it to reach different providers.">Several endpoints built in<span class="tip" aria-hidden="true">The tool itself can hold more than one provider or address, so nothing has to sit in front of it to reach different providers.</span></span></td><td><a class="cell-word" href="https://developers.llamaindex.ai/python/framework/module_guides/models/llms/" title="developers.llamaindex.ai/python/framework/module_guides/models/llms, read 2026-10-20" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://developers.llamaindex.ai/python/framework/module_guides/models/llms/" title="developers.llamaindex.ai/python/framework/module_guides/models/llms, read 2026-10-22; settings: Settings.llm" rel="noopener noreferrer">How to set it up</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-local-cloud" aria-label="Local and cloud in one session: A local model (on your machine or in a container environment you run) and a cloud model (in its model company&#x27;s cloud or a cloud provider&#x27;s model service) can both be used in the same session or setup.">Local and cloud together<span class="tip" aria-hidden="true">A local model (on your machine or in a container environment you run) and a cloud model (in its model company&#x27;s cloud or a cloud provider&#x27;s model service) can both be used in the same session or setup.</span></span></td><td><a class="cell-word" href="https://developers.llamaindex.ai/python/framework/module_guides/models/llms/" title="developers.llamaindex.ai/python/framework/module_guides/models/llms, read 2026-10-20; developers.llamaindex.ai/python/examples/llm/ollama, read 2026-10-20" rel="noopener noreferrer">Partly</a><a class="setup-link" href="https://developers.llamaindex.ai/python/examples/llm/ollama/" title="developers.llamaindex.ai/python/examples/llm/ollama, read 2026-10-22; settings: Ollama, context_window" rel="noopener noreferrer">How to set it up</a></td></tr>
@@ -74,15 +92,32 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2025-1793</strong>, June 5, 2025. The advisory says an attacker could read or write data through SQL when a web application uses certain vector store integrations, potentially exposing other users&#x27; data. GitHub rates it Critical and lists 0.12.28 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-v3c8-3pr6-gr7p" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2025-7707</strong>, October 13, 2025. The advisory says local users in multi-user environments could overwrite or delete shared NLTK data files, potentially causing denial of service or privilege escalation. GitHub rates it High and lists 0.13.0 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-rg9h-vx28-xxp5" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2025-1752</strong>, May 10, 2025. The advisory says an attacker could crash the Python process by exhausting its recursion limit through the KnowledgeBaseWebReader class, where the depth limit is not properly applied. GitHub rates it High and lists 0.12.21 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-7c85-87cp-mr6g" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/run-llama/llama_index/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about run-llama; the advisories published on GitHub for run-llama/llama_index, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: osv.dev, upguard.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><a href="https://developers.llamaindex.ai/python/examples/llm/ollama/" title="developers.llamaindex.ai/python/examples/llm/ollama" rel="noopener noreferrer">LlamaIndex page: examples llm ollama</a> <span class="claim-src">(read 2026-10-20)</span></li>
 <li><a href="https://developers.llamaindex.ai/python/framework/integrations/llm/ollama/" title="developers.llamaindex.ai/python/framework/integrations/llm/ollama" rel="noopener noreferrer">LlamaIndex page: integrations llm ollama</a> <span class="claim-src">(read 2026-10-19)</span></li>
-<li><a href="https://developers.llamaindex.ai/python/framework/module_guides/models/llms/" title="developers.llamaindex.ai/python/framework/module_guides/models/llms" rel="noopener noreferrer">LlamaIndex page: llms</a> <span class="claim-src">(read 2026-10-20)</span></li>
-<li><a href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index" rel="noopener noreferrer">GitHub page: llama_index</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://developers.llamaindex.ai/python/framework/module_guides/models/llms/" title="developers.llamaindex.ai/python/framework/module_guides/models/llms" rel="noopener noreferrer">LlamaIndex page: llms</a> <span class="claim-src">(read 2026-10-20, 2026-12-30)</span></li>
+<li><a href="https://developers.llamaindex.ai/python/llamaagents/overview/?utm_medium=li_github&amp;utm_source=github&amp;utm_campaign=2026--" title="developers.llamaindex.ai/python/llamaagents/overview" rel="noopener noreferrer">LlamaIndex page: llamaagents overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.llamaindex.ai/python/llamaagents/workflows/" title="developers.llamaindex.ai/python/llamaagents/workflows" rel="noopener noreferrer">LlamaIndex page: workflows</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/run-llama/llama_index" title="github.com/run-llama/llama_index" rel="noopener noreferrer">GitHub page: llama_index</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-10-20); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Local models</p>
 <ul>
 <li class="claim" id="c-91025" data-claim="91025">LlamaIndex&#x27;s Ollama example page says local models are served on localhost:11434 while the Ollama app is running, and shows an Ollama class that is given a model name and version. <span class="claim-src">(<a href="https://developers.llamaindex.ai/python/examples/llm/ollama/" rel="noopener noreferrer">developers.llamaindex.ai page</a>, read 2026-10-20)</span></li>
@@ -95,7 +130,16 @@
 <ul>
 <li class="claim" id="c-lmr-20" data-claim="lmr-20">By default, the model&#x27;s maximum context window is used. <span class="claim-src">(<a href="https://developers.llamaindex.ai/python/framework/integrations/llm/ollama/" rel="noopener noreferrer">developers.llamaindex.ai page</a>, read 2026-10-19)</span></li>
 </ul>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-282" data-claim="wr-282">It installs as a Python package. <span class="claim-src">(<a href="https://github.com/run-llama/llama_index" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-283" data-claim="wr-283">The README shows using a model served by Ollama. <span class="claim-src">(<a href="https://github.com/run-llama/llama_index" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

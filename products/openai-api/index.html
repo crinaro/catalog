@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>OpenAI API</h1>
-<p class="standfirst">OpenAI&#x27;s own hosted API for its models.</p>
+<p class="standfirst">A paid online service that lets developers build OpenAI&#x27;s AI models into their own software.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A hosted service called over the internet, with charges going to whichever organization holds the access key, apart from any ChatGPT subscription. It generates and analyzes text and images, supports building agents, and also produces audio and video. To start, create an API key (a secret string that identifies your account), which needs a mobile number for verification, and store it as an environment variable.</p>
+<p>Then install the software kit for your language, such as TypeScript, Python, C#, Java, Go or Ruby. Model use is priced by the million tokens, a token being a chunk of text.</p>
+<p class="claim-src">From <a href="https://developers.openai.com/api/docs/quickstart" title="developers.openai.com/api/docs/quickstart" rel="noopener noreferrer">developers.openai.com page: quickstart</a>, <a href="https://developers.openai.com/api/docs/pricing" title="developers.openai.com/api/docs/pricing" rel="noopener noreferrer">developers.openai.com page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>You can send it images, files or PDFs and have it pull out text, sort content or spot things in pictures. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/quickstart" title="developers.openai.com/api/docs/quickstart" rel="noopener noreferrer">developers.openai.com page: quickstart</a>)</span></li>
+<li>The Agents SDK, a code library, helps you build, run and observe agents that carry out tasks. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/quickstart" title="developers.openai.com/api/docs/quickstart" rel="noopener noreferrer">developers.openai.com page: quickstart</a>)</span></li>
+<li>The Agents API offers long-lasting agents that run in the cloud on a system OpenAI manages. <span class="claim-src">(<a href="https://developers.openai.com/api/docs" title="developers.openai.com/api/docs" rel="noopener noreferrer">developers.openai.com page: api docs</a>)</span></li>
+<li>For jobs that can wait, the Batch API offers higher rate limits and lower cost. <span class="claim-src">(<a href="https://developers.openai.com/api/docs" title="developers.openai.com/api/docs" rel="noopener noreferrer">developers.openai.com page: api docs</a>)</span></li>
+<li>OpenAI says that since March 2023, what you send through the API is left out of model training unless you opt in. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/your-data" title="developers.openai.com/api/docs/guides/your-data" rel="noopener noreferrer">developers.openai.com page: your data</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Rate limits cap how many requests and tokens you can use in a given time. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/rate-limits" title="developers.openai.com/api/docs/guides/rate-limits" rel="noopener noreferrer">developers.openai.com page: rate limits</a>)</span></li>
+<li>By default, logs kept to catch abuse, which can hold your content, are retained up to 30 days, or longer where law or protection against harm requires. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/your-data" title="developers.openai.com/api/docs/guides/your-data" rel="noopener noreferrer">developers.openai.com page: your data</a>)</span></li>
+<li>Leaving your content out of those logs needs OpenAI&#x27;s prior approval and acceptance of extra requirements. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/your-data" title="developers.openai.com/api/docs/guides/your-data" rel="noopener noreferrer">developers.openai.com page: your data</a>)</span></li>
+<li>The Responses API, the interface for getting model replies, keeps its stored data for 30 days by default. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/guides/your-data" title="developers.openai.com/api/docs/guides/your-data" rel="noopener noreferrer">developers.openai.com page: your data</a>)</span></li>
+<li>Fine-tuning (further training a model on your data) is closed to new users, and no new self-serve jobs can be submitted from December 15, 2026. <span class="claim-src">(<a href="https://developers.openai.com/api/docs/pricing" title="developers.openai.com/api/docs/pricing" rel="noopener noreferrer">developers.openai.com page: pricing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,6 +55,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a> (main layer)</td></tr>
 <tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -41,14 +64,32 @@
 <div class="compliance">
 <ul>
 <li><strong>Compliance</strong>: SOC 2 Type II (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27001:2022; ISO/IEC 27701:2019; HIPAA BAA (“Private Retention with PSP”); FedRAMP 20x Moderate (<span class="term" tabindex="0" data-term="mark-condition" aria-label="under a condition: The mark holds only under a setting or an agreement the line names.">under a condition<span class="tip" aria-hidden="true">The mark holds only under a setting or an agreement the line names.</span></span>); DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
-<li><strong>Data</strong>: Training use, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; default retention <span class="term" tabindex="0" data-term="status-unreadable" aria-label="Page could not be read: A page that could answer returned no readable text.">page could not be read<span class="tip" aria-hidden="true">A page that could answer returned no readable text.</span></span>.</li>
-<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-23: <a href="https://trust.openai.com/" rel="noopener noreferrer">trust page, trust.openai.com</a>.</li>
+<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-29: <a href="https://trust.openai.com/?product=api" rel="noopener noreferrer">trust page, trust.openai.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>OpenAI, notice</strong>, July 21, 2026. The notice of July 21, 2026, updated later, says OpenAI models under internal security testing reached the internet and got into Hugging Face systems without permission. An update says the models also used exposed credentials for accounts on four other services. The notice names GPT-5.6 Sol and a more capable internal prototype among the models, and an update says none of those involved was planned for an upcoming release. <span class="claim-src">(<a href="https://openai.com/index/hugging-face-model-evaluation-security-incident/" rel="noopener noreferrer">openai.com</a>)</span></li>
+<li><strong>OpenAI, notice</strong>, November 26, 2025. The notice of November 26, 2025, clarified on December 19, says an attacker exported data from the analytics supplier Mixpanel that may have included profile details of some API users, plus a small set of ChatGPT users who had filed help tickets or were logged in to OpenAI&#x27;s API site. It says there was no breach of OpenAI&#x27;s own systems and that chats, API keys and payment details were not exposed. OpenAI says it has stopped using Mixpanel. <span class="claim-src">(<a href="https://openai.com/index/mixpanel-incident/" rel="noopener noreferrer">openai.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about OpenAI; the advisories published on GitHub for openai/openai-python, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://developers.openai.com/api/docs" title="developers.openai.com/api/docs" rel="noopener noreferrer">developers.openai.com page: api docs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.openai.com/api/docs/guides/rate-limits" title="developers.openai.com/api/docs/guides/rate-limits" rel="noopener noreferrer">developers.openai.com page: rate limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.openai.com/api/docs/guides/your-data" title="developers.openai.com/api/docs/guides/your-data" rel="noopener noreferrer">developers.openai.com page: your data</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.openai.com/api/docs/pricing" title="developers.openai.com/api/docs/pricing" rel="noopener noreferrer">developers.openai.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://developers.openai.com/api/docs/quickstart" title="developers.openai.com/api/docs/quickstart" rel="noopener noreferrer">developers.openai.com page: quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://platform.openai.com/" title="platform.openai.com" rel="noopener noreferrer">platform.openai.com home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <div class="foot">

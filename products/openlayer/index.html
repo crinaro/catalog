@@ -21,36 +21,79 @@
 <header class="hero">
 <div class="wrap">
 <h1>Openlayer</h1>
-<p class="standfirst">A platform that inventories an organization&#x27;s AI systems and then tests, monitors and governs them, sold hosted or as a self-hosted deployment.</p>
+<p class="standfirst">Tests AI models and agents before release, watches them once live, and applies a company&#x27;s rules to them.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-11; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="status-note"><strong>Status:</strong> acquired by LogicMonitor in December 2026 <span class="claim-src">(<a href="https://www.logicmonitor.com/press/logicmonitor-acquires-openlayer-to-put-trusted-ai-to-work" rel="noopener noreferrer">www.logicmonitor.com page</a>, read 2026-12-30)</span></p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Openlayer is an online platform from Unbox inc. for overseeing AI systems, with a free Basic plan and a custom-priced Enterprise plan. The maker&#x27;s case is that many organizations run AI that was never properly tested or watched, and cannot show what any of it did. It keeps a list of every AI system in the company, including unapproved ones it detects by itself, and records each one&#x27;s owner, purpose and risk level.</p>
+<p>Teams test a system on their own data, then follow quality, cost and response time on real traffic, with alerts when behavior shifts. Engineers use it day to day; security and finance staff, among others, work from that same data to apply rules, get ready for audits and watch spending. Most teams start on Basic, connect a project through a code library (SDK) or a gateway that AI requests pass through, and run the ready-made tests. The maker hosts data in a choice of regions such as the EU or US, and it can also be run inside a customer&#x27;s own cloud network.</p>
+<p class="claim-src">From <a href="https://www.openlayer.com" title="www.openlayer.com" rel="noopener noreferrer">Openlayer home page</a>, <a href="https://www.openlayer.com/privacy-policy" title="www.openlayer.com/privacy-policy" rel="noopener noreferrer">Openlayer page: privacy policy</a>, <a href="https://www.openlayer.com/pricing" title="www.openlayer.com/pricing" rel="noopener noreferrer">Openlayer page: pricing</a>, <a href="https://www.openlayer.com/security" title="www.openlayer.com/security" rel="noopener noreferrer">Openlayer page: security</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>More than 175 ready-made tests that run before and after release, and can stop a change that makes results worse from getting through your automated build (CI). <span class="claim-src">(<a href="https://www.openlayer.com" title="www.openlayer.com" rel="noopener noreferrer">Openlayer home page</a>)</span></li>
+<li>Records what goes in and comes out, and alerts you as soon as behavior changes, in apps you built and in tools you bought. <span class="claim-src">(<a href="https://www.openlayer.com" title="www.openlayer.com" rel="noopener noreferrer">Openlayer home page</a>)</span></li>
+<li>Stops trick instructions (prompt injection and jailbreaks), leaks of personal or health information and off-policy answers before users see them. <span class="claim-src">(<a href="https://www.openlayer.com" title="www.openlayer.com" rel="noopener noreferrer">Openlayer home page</a>)</span></li>
+<li>Tracks model spending by project, team and person, sets hard spending caps per access key or team, and can send heavy users to cheaper models. <span class="claim-src">(<a href="https://www.openlayer.com" title="www.openlayer.com" rel="noopener noreferrer">Openlayer home page</a>)</span></li>
+<li>Fits existing software: most teams add it without reworking their applications much. <span class="claim-src">(<a href="https://www.openlayer.com" title="www.openlayer.com" rel="noopener noreferrer">Openlayer home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The free Basic plan is for one person, with up to five projects and 20,000 model responses (inferences) a month. <span class="claim-src">(<a href="https://www.openlayer.com/pricing" title="www.openlayer.com/pricing" rel="noopener noreferrer">Openlayer page: pricing</a>)</span></li>
+<li>On Basic, data is kept for three months in a single workspace; choosing your own retention period takes the Enterprise plan. <span class="claim-src">(<a href="https://www.openlayer.com/pricing" title="www.openlayer.com/pricing" rel="noopener noreferrer">Openlayer page: pricing</a>)</span></li>
+<li>Single sign-on, role-based permissions, running it on your own servers, custom tests and data export are listed as Enterprise features. <span class="claim-src">(<a href="https://www.openlayer.com/pricing" title="www.openlayer.com/pricing" rel="noopener noreferrer">Openlayer page: pricing</a>)</span></li>
+<li>The deepest oversight features, including reporting against regulatory frameworks, are also part of Enterprise. <span class="claim-src">(<a href="https://www.openlayer.com/pricing" title="www.openlayer.com/pricing" rel="noopener noreferrer">Openlayer page: pricing</a>)</span></li>
+<li>Enterprise has no list price; the quote depends on your size, how you deploy and the support you need. <span class="claim-src">(<a href="https://www.openlayer.com/pricing" title="www.openlayer.com/pricing" rel="noopener noreferrer">Openlayer page: pricing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer), <a class="src" href="../../views/by-layer/#l-register-and-version">Catalogs and registries</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://www.openlayer.com/security" title="www.openlayer.com/security, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://www.openlayer.com/security" title="www.openlayer.com/security, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
-<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination.</li>
+<li><strong>Compliance</strong>: SOC 2 Type II (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>; default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://trust.openlayer.com/" rel="noopener noreferrer">trust page, trust.openlayer.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Openlayer; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.openlayer.com" title="www.openlayer.com" rel="noopener noreferrer">Openlayer home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://www.openlayer.com" title="www.openlayer.com" rel="noopener noreferrer">Openlayer home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.openlayer.com/pricing" title="www.openlayer.com/pricing" rel="noopener noreferrer">Openlayer page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.openlayer.com/privacy-policy" title="www.openlayer.com/privacy-policy" rel="noopener noreferrer">Openlayer page: privacy policy</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.openlayer.com/security" title="www.openlayer.com/security" rel="noopener noreferrer">Openlayer page: security</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-256" data-claim="wr-256">Customer data lives in regions you pick in the maker&#x27;s hosting. <span class="claim-src">(<a href="https://www.openlayer.com/security" rel="noopener noreferrer">www.openlayer.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

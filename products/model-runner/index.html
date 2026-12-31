@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>model-runner</h1>
-<p class="standfirst">A Docker feature that downloads models and serves them on OpenAI-compatible and Ollama-compatible APIs using llama.cpp, vLLM, or Diffusers, and connects to coding tools such as Cline, Continue, Cursor, and Aider.</p>
+<p class="standfirst">Downloads and runs AI models on your own machine with Docker, and serves them to other programs.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-22; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Docker Model Runner is a tool from Docker for developers who want to pull, run and serve large language models and other AI models locally. You can enable it in Docker Desktop or Docker Engine, with a command line and a graphical screen; a standalone download called dmr needs neither. Models come from Docker Hub, Hugging Face or any registry that follows OCI, the open standard for container packages.</p>
+<p>To start in Docker Desktop, you switch the feature on, pull a model and run it, either from the screens or with the docker model pull and run commands. Other programs reach it through interfaces that match the OpenAI, Anthropic or Ollama formats, and it can be connected to coding tools, Cursor, Cline and Continue among them. On macOS and Windows, the model engines run outside containers, inside an operating system sandbox.</p>
+<p class="claim-src">From <a href="https://docs.docker.com/ai/model-runner/" title="docs.docker.com/ai/model-runner" rel="noopener noreferrer">docs.docker.com page: model runner</a>, <a href="https://docs.docker.com/ai/model-runner/get-started/" title="docs.docker.com/ai/model-runner/get-started" rel="noopener noreferrer">docs.docker.com page: model runner get started</a>, <a href="https://github.com/docker/model-runner" title="github.com/docker/model-runner" rel="noopener noreferrer">GitHub page: model-runner</a>, <a href="https://docs.docker.com/ai/model-runner/api-reference/" title="docs.docker.com/ai/model-runner/api-reference" rel="noopener noreferrer">docs.docker.com page: api reference</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>A model is loaded into memory when a request needs it and unloaded when idle, and stays on disk for quicker access later. <span class="claim-src">(<a href="https://docs.docker.com/ai/model-runner/" title="docs.docker.com/ai/model-runner" rel="noopener noreferrer">docs.docker.com page: model runner</a>)</span></li>
+<li>Three API formats are supported, those of OpenAI, Anthropic and Ollama. <span class="claim-src">(<a href="https://docs.docker.com/ai/model-runner/api-reference/" title="docs.docker.com/ai/model-runner/api-reference" rel="noopener noreferrer">docs.docker.com page: api reference</a>)</span></li>
+<li>Models can be retagged and pushed to any registry that accepts OCI artifacts, and GGUF files (a model format) can be packaged that way. <span class="claim-src">(<a href="https://docs.docker.com/ai/model-runner/" title="docs.docker.com/ai/model-runner" rel="noopener noreferrer">docs.docker.com page: model runner</a>, <a href="https://docs.docker.com/ai/model-runner/get-started/" title="docs.docker.com/ai/model-runner/get-started" rel="noopener noreferrer">docs.docker.com page: model runner get started</a>)</span></li>
+<li>Its dmrlet tool, for running inference containers, detects GPUs by itself and spreads work across several without configuration files, the maker says. <span class="claim-src">(<a href="https://github.com/docker/model-runner" title="github.com/docker/model-runner" rel="noopener noreferrer">GitHub page: model-runner</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The API has no authentication, so anything that can reach it, other containers on the same Docker network included, can pull and run models. <span class="claim-src">(<a href="https://docs.docker.com/ai/model-runner/" title="docs.docker.com/ai/model-runner" rel="noopener noreferrer">docs.docker.com page: model runner</a>)</span></li>
+<li>In Docker Desktop, the feature exists only in the classic interface. <span class="claim-src">(<a href="https://docs.docker.com/ai/model-runner/get-started/" title="docs.docker.com/ai/model-runner/get-started" rel="noopener noreferrer">docs.docker.com page: model runner get started</a>)</span></li>
+<li>Image generation, through the Diffusers engine, needs NVIDIA GPUs on Linux (x86_64 or ARM64). <span class="claim-src">(<a href="https://docs.docker.com/ai/model-runner/" title="docs.docker.com/ai/model-runner" rel="noopener noreferrer">docs.docker.com page: model runner</a>)</span></li>
+<li>Running it in Kubernetes is labeled experimental. <span class="claim-src">(<a href="https://github.com/docker/model-runner" title="github.com/docker/model-runner" rel="noopener noreferrer">GitHub page: model-runner</a>)</span></li>
+<li>With Docker Engine, requests to Docker Hub track model names whatever your settings are; prompts and responses are never collected, Docker says. <span class="claim-src">(<a href="https://docs.docker.com/ai/model-runner/" title="docs.docker.com/ai/model-runner" rel="noopener noreferrer">docs.docker.com page: model runner</a>)</span></li>
+<li>Docker&#x27;s supported list covers Macs with Apple silicon, Windows machines with an NVIDIA or Qualcomm Adreno GPU, and Linux under Docker Engine, where a CPU, NVIDIA, AMD or Vulkan backend works. <span class="claim-src">(<a href="https://docs.docker.com/ai/model-runner/" title="docs.docker.com/ai/model-runner" rel="noopener noreferrer">docs.docker.com page: model runner</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">model server</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/docker/model-runner" title="github.com/docker/model-runner, read 2026-12-31" rel="noopener noreferrer">model server</a>, <a class="form-word" href="https://github.com/docker/model-runner" title="github.com/docker/model-runner, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/docker/model-runner" title="github.com/docker/model-runner, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/docker/model-runner" title="github.com/docker/model-runner, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/docker/model-runner" title="github.com/docker/model-runner, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/docker/model-runner" title="github.com/docker/model-runner, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,35 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>Docker, CVE-2026-33990</strong>, March 30, 2026. The advisory says a malicious registry or an unprivileged container could make Model Runner issue requests to host-local services on the machine. Docker rates it High and lists 1.1.25 as patched. <span class="claim-src">(<a href="https://github.com/docker/model-runner/security/advisories/GHSA-x2f5-332j-9xwq" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Docker, CVE-2026-28400</strong>, February 27, 2026. The advisory says an attacker with network access could overwrite files and destroy containers, images, and volumes when Model Runner is bundled with Docker Desktop. Docker rates it High and lists 1.0.16 as patched. <span class="claim-src">(<a href="https://github.com/docker/model-runner/security/advisories/GHSA-m456-c56c-hh5c" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/docker/model-runner/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Docker; the advisories published on GitHub for docker/model-runner, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/docker/model-runner" title="github.com/docker/model-runner" rel="noopener noreferrer">GitHub page: model-runner</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.docker.com/ai/model-runner/" title="docs.docker.com/ai/model-runner" rel="noopener noreferrer">docs.docker.com page: model runner</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.docker.com/ai/model-runner/api-reference/" title="docs.docker.com/ai/model-runner/api-reference" rel="noopener noreferrer">docs.docker.com page: api reference</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.docker.com/ai/model-runner/get-started/" title="docs.docker.com/ai/model-runner/get-started" rel="noopener noreferrer">docs.docker.com page: model runner get started</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/docker/model-runner" title="github.com/docker/model-runner" rel="noopener noreferrer">GitHub page: model-runner</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-101" data-claim="wr-101">It serves language models through Docker. <span class="claim-src">(<a href="https://github.com/docker/model-runner" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-102" data-claim="wr-102">A separate program called dmr can be used with no Docker install. <span class="claim-src">(<a href="https://github.com/docker/model-runner" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

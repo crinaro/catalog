@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datadog Agent Observability · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Datadog Agent Observability">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/datadog-agent-observability/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Datadog Agent Observability</h1>
+<p class="standfirst">Records what an AI app or agent does at each step, and helps teams test its answers before and after release.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Datadog Agent Observability is a hosted service inside Datadog&#x27;s monitoring platform, with a free level and paid plans, for teams building on large language models (LLMs). The problem it answers: when a chatbot or agent misbehaves, teams need to find the root cause and judge speed, answer quality and risk. Data scientists use it to score agents with test sets and human review; site reliability and DevOps teams, who keep services running, use it alongside their other monitoring.</p>
+<p>To start, you add its library to a Python, Node.js or Java app, or send data through OpenTelemetry (an open format for traces) or an HTTP API. Common AI providers can be captured automatically. The result is a trace of each request across prompts, data lookups, tool calls and decisions, plus test datasets, experiments and live monitoring in one place.</p>
+<p class="claim-src">From <a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>, <a href="https://docs.datadoghq.com/llm_observability/" title="docs.datadoghq.com/llm_observability" rel="noopener noreferrer">docs.datadoghq.com page: llm observability</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Real production examples can become test sets, so prompts and models are compared on the same data before users see a change. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+<li>Every step shows errors, retries, response time and tokens used (the units models bill in), to pick out slow or heavy calls. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+<li>Connects an agent&#x27;s performance to the systems underneath and to real user sessions, so a slow database can be seen as the real cause. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+<li>Catches hallucinations (made-up answers), prompt injection attempts (hostile hidden instructions) and exposed personal data as they happen. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+<li>Its tracing shares technology with Datadog&#x27;s, which the maker says 60% of the Fortune 500 rely on, and holds up as agent use grows. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Billing is per LLM span, one call to a model provider. Free includes up to 40,000 a month; Pro starts at $160 a month with 100,000, and more is billed as used. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+<li>On-demand Free and Pro plans keep trace and experiment data for 15 days; paid add-ons offer 30-, 60- or 90-day trace retention. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+<li>Test runs that call a model count toward those billed spans, with no separate evaluation fee. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+<li>It is not currently available on Datadog&#x27;s US government (US-FED) site. <span class="claim-src">(<a href="https://www.datadoghq.com/pricing/" title="www.datadoghq.com/pricing" rel="noopener noreferrer">datadoghq.com page: pricing</a>)</span></li>
+<li>Instrumentation libraries are named for Python, Node.js and Java; other environments go through OpenTelemetry or the HTTP API. <span class="claim-src">(<a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability, read 2026-12-30" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: SOC 2 Type II (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27701 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 42001:2023 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HIPAA BAA.</li>
+<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://trust.datadoghq.com" rel="noopener noreferrer">trust page, trust.datadoghq.com</a>.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Datadog, quarterly report</strong>, August 8, 2025. Datadog&#x27;s quarterly report filed August 8, 2025 says it told customers in April 2025 that an outside party had accessed some of its source code repositories using compromised employee credentials. It says it revoked them and ended the access. <span class="claim-src">(<a href="https://www.sec.gov/Archives/edgar/data/1561550/000156155025000220/ddog-20250630.htm" rel="noopener noreferrer">sec.gov</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>These advisories are about the Datadog Python tracing library, software the maker publishes for people to install. They may not apply to the hosted service.</p>
+<ul>
+<li><strong>Datadog, CVE-2026-116588</strong>, October 8, 2026. The advisory says a crafted query string could consume excessive CPU and stall request processing in applications that use affected HTTP tracing integrations with query string obfuscation enabled by default. Datadog rates it High and lists 3.19.9 and 4.15.6 as patched. <span class="claim-src">(<a href="https://github.com/DataDog/dd-trace-py/security/advisories/GHSA-3633-r77q-h3v3" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Datadog, CVE-2026-116589</strong>, October 7, 2026. The advisory says the IAST instrumentation in dd-trace-py could terminate a monitored Python application when it processes attacker-controlled input and IAST is enabled. Datadog rates it High and lists &gt;= 4.15.5 as patched. <span class="claim-src">(<a href="https://github.com/DataDog/dd-trace-py/security/advisories/GHSA-p3m5-h5v9-vqj6" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Datadog, CVE-2026-50271</strong>, June 5, 2026. The advisory says a remote attacker could exhaust CPU and memory on HTTP services that use a Datadog tracing library with baggage propagation on, the default in most such libraries. Datadog rates it High and lists &gt;= 4.8.2 as patched. <span class="claim-src">(<a href="https://github.com/DataDog/dd-trace-py/security/advisories/GHSA-mw54-j2v2-42hr" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/DataDog/dd-trace-py/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Datadog; the advisories published on GitHub for DataDog/dd-trace-py and DataDog/datadog-agent, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://docs.datadoghq.com/llm_observability/" title="docs.datadoghq.com/llm_observability" rel="noopener noreferrer">docs.datadoghq.com page: llm observability</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.datadoghq.com/pricing/" title="www.datadoghq.com/pricing" rel="noopener noreferrer">datadoghq.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.datadoghq.com/products/ai/agent-observability/" title="www.datadoghq.com/products/ai/agent-observability" rel="noopener noreferrer">datadoghq.com page: agent observability</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

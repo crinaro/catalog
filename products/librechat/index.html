@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>LibreChat</h1>
-<p class="standfirst">A self-hosted chat interface that takes Ollama and OpenAI-compatible endpoints as configured endpoints.</p>
+<p class="standfirst">Gives you a chat website you host yourself, for using AI models from many providers and building assistants that use tools.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-20; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>LibreChat is an open source web application that you install on your own hardware and use in a browser. Its chat screen is inspired by ChatGPT. It connects to models from Anthropic, OpenAI, Google, AWS Bedrock (Amazon&#x27;s model service) and others. More providers, such as OpenRouter or Ollama, go into a settings file called librechat.yaml. Beyond chat, you can build agents: saved assistants with their own model, instructions, files and tools. Tools include web search, running code and MCP, a common way to plug outside services into AI.</p>
+<p>You install it with Docker (software that runs programs in packaged containers) or npm (a JavaScript installer), or use a Helm chart (an install package) for Kubernetes, a system that runs containers across servers. It handles sign-in for many users, and a project can be shared with people or groups; members&#x27; chats stay hidden until the person who wrote them shares them.</p>
+<p class="claim-src">From <a href="https://github.com/LibreChat-AI/LibreChat" title="github.com/LibreChat-AI/LibreChat" rel="noopener noreferrer">GitHub page: LibreChat</a>, <a href="https://www.librechat.ai/docs/features/agents" title="www.librechat.ai/docs/features/agents" rel="noopener noreferrer">LibreChat page: agents</a>, <a href="https://www.librechat.ai/docs/local" title="www.librechat.ai/docs/local" rel="noopener noreferrer">LibreChat page: local</a>, <a href="https://www.librechat.ai/docs/quick_start/custom_endpoints" title="www.librechat.ai/docs/quick_start/custom_endpoints" rel="noopener noreferrer">LibreChat page: custom endpoints</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Many providers in one place: services that mimic OpenAI&#x27;s programming interface work by default, and gateways that speak Anthropic&#x27;s format can be added too. <span class="claim-src">(<a href="https://www.librechat.ai/docs/quick_start/custom_endpoints" title="www.librechat.ai/docs/quick_start/custom_endpoints" rel="noopener noreferrer">LibreChat page: custom endpoints</a>)</span></li>
+<li>Agents can be equipped with code execution, file and web search, saved skills, memory, custom actions and MCP tools. <span class="claim-src">(<a href="https://www.librechat.ai/docs/features/agents" title="www.librechat.ai/docs/features/agents" rel="noopener noreferrer">LibreChat page: agents</a>)</span></li>
+<li>Shared projects give members common instructions and files to work from. <span class="claim-src">(<a href="https://github.com/LibreChat-AI/LibreChat" title="github.com/LibreChat-AI/LibreChat" rel="noopener noreferrer">GitHub page: LibreChat</a>)</span></li>
+<li>An agent can store access keys, limited to the tools you pick; their values stay out of the prompt and cannot be read back. <span class="claim-src">(<a href="https://github.com/LibreChat-AI/LibreChat" title="github.com/LibreChat-AI/LibreChat" rel="noopener noreferrer">GitHub page: LibreChat</a>)</span></li>
+<li>An admin panel changes settings from the browser, with overrides for particular roles or groups that apply at login without a restart. <span class="claim-src">(<a href="https://www.librechat.ai/docs/configuration/librechat_yaml" title="www.librechat.ai/docs/configuration/librechat_yaml" rel="noopener noreferrer">LibreChat page: librechat yaml</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>There is no installable Windows or macOS app: you set up the web application yourself. <span class="claim-src">(<a href="https://www.librechat.ai/docs/local" title="www.librechat.ai/docs/local" rel="noopener noreferrer">LibreChat page: local</a>)</span></li>
+<li>Slack support is labeled beta. Scheduled or event-triggered agent runs, and letting agents use files on your own computer, are labeled experimental. <span class="claim-src">(<a href="https://github.com/LibreChat-AI/LibreChat" title="github.com/LibreChat-AI/LibreChat" rel="noopener noreferrer">GitHub page: LibreChat</a>)</span></li>
+<li>Agent runs pause at a step limit, 50 by default. Sharing, the full marketplace and some opt-in abilities such as scheduling are off by default. <span class="claim-src">(<a href="https://www.librechat.ai/docs/features/agents" title="www.librechat.ai/docs/features/agents" rel="noopener noreferrer">LibreChat page: agents</a>)</span></li>
+<li>People who only view an agent cannot open its instructions or attachments in the editing screen, yet the model may still recite them in a chat, so the maker says never to store secrets in an agent those viewers should not see. <span class="claim-src">(<a href="https://www.librechat.ai/docs/features/agents" title="www.librechat.ai/docs/features/agents" rel="noopener noreferrer">LibreChat page: agents</a>)</span></li>
+<li>An agent&#x27;s actions cannot reach addresses on internal networks unless an admin lists them, and they do not follow redirects. <span class="claim-src">(<a href="https://www.librechat.ai/docs/features/agent_limits" title="www.librechat.ai/docs/features/agent_limits" rel="noopener noreferrer">LibreChat page: agent limits</a>)</span></li>
+<li>A custom provider missing its name, web address, key or model list is dropped from the menu with no error or log message. <span class="claim-src">(<a href="https://www.librechat.ai/docs/quick_start/custom_endpoints" title="www.librechat.ai/docs/quick_start/custom_endpoints" rel="noopener noreferrer">LibreChat page: custom endpoints</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -75,14 +97,31 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>LibreChat-AI, GHSA-37mx-pv68-m539</strong>, December 30, 2026. The advisory says a crafted web page could send an attacker&#x27;s prompt on a signed-in user&#x27;s behalf, with no click, and run the MCP tools that user has enabled. LibreChat-AI rates it Critical and lists 0.9.0 as patched. <span class="claim-src">(<a href="https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-37mx-pv68-m539" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>LibreChat-AI, GHSA-j3g4-gpmv-hh54</strong>, December 30, 2026. The advisory says an unauthenticated attacker could gain administrator access and promote accounts on installations that retained the original published JWT signing secret during an upgrade. LibreChat-AI rates it Critical and lists 0.9.0 as patched. <span class="claim-src">(<a href="https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-j3g4-gpmv-hh54" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>LibreChat-AI, GHSA-jmxr-fj9f-xvvq</strong>, November 17, 2026. The advisory says where registration is open and requests can pick their own tenant, an unauthenticated person could become a new tenant&#x27;s administrator and run commands in the server&#x27;s container. LibreChat-AI rates it Critical and lists 0.8.8 as patched. <span class="claim-src">(<a href="https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-jmxr-fj9f-xvvq" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/LibreChat-AI/LibreChat/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about LibreChat-AI; the advisories published on GitHub for LibreChat-AI/LibreChat, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.librechat.ai/docs/configuration/librechat_yaml" title="www.librechat.ai/docs/configuration/librechat_yaml" rel="noopener noreferrer">LibreChat page: librechat yaml</a> <span class="claim-src">(read 2026-10-23)</span></li>
+<li><a href="https://github.com/LibreChat-AI/LibreChat" title="github.com/LibreChat-AI/LibreChat" rel="noopener noreferrer">GitHub page: LibreChat</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.librechat.ai/docs/configuration/librechat_yaml" title="www.librechat.ai/docs/configuration/librechat_yaml" rel="noopener noreferrer">LibreChat page: librechat yaml</a> <span class="claim-src">(read 2026-10-23, 2026-12-30)</span></li>
 <li><a href="https://www.librechat.ai/docs/configuration/librechat_yaml/ai_endpoints/ollama" title="www.librechat.ai/docs/configuration/librechat_yaml/ai_endpoints/ollama" rel="noopener noreferrer">LibreChat page: ollama</a> <span class="claim-src">(read 2026-10-20)</span></li>
-<li><a href="https://www.librechat.ai/docs/features/agents" title="www.librechat.ai/docs/features/agents" rel="noopener noreferrer">LibreChat page: agents</a> <span class="claim-src">(read 2026-10-21)</span></li>
+<li><a href="https://www.librechat.ai/docs/features/agent_limits" title="www.librechat.ai/docs/features/agent_limits" rel="noopener noreferrer">LibreChat page: agent limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.librechat.ai/docs/features/agents" title="www.librechat.ai/docs/features/agents" rel="noopener noreferrer">LibreChat page: agents</a> <span class="claim-src">(read 2026-10-21, 2026-12-30)</span></li>
+<li><a href="https://www.librechat.ai/docs/local" title="www.librechat.ai/docs/local" rel="noopener noreferrer">LibreChat page: local</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://www.librechat.ai/docs/local/docker" title="www.librechat.ai/docs/local/docker" rel="noopener noreferrer">LibreChat page: docker</a> <span class="claim-src">(read 2026-10-22, 2026-10-24)</span></li>
-<li><a href="https://www.librechat.ai/docs/quick_start/custom_endpoints" title="www.librechat.ai/docs/quick_start/custom_endpoints" rel="noopener noreferrer">LibreChat page: custom endpoints</a> <span class="claim-src">(read 2026-10-20, 2026-10-23)</span></li>
-<li><a href="https://github.com/LibreChat-AI/LibreChat" title="github.com/LibreChat-AI/LibreChat" rel="noopener noreferrer">GitHub page: LibreChat</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://www.librechat.ai/docs/quick_start/custom_endpoints" title="www.librechat.ai/docs/quick_start/custom_endpoints" rel="noopener noreferrer">LibreChat page: custom endpoints</a> <span class="claim-src">(read 2026-10-20, 2026-10-23, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-20 to 2026-10-24); confirm on the vendor&#x27;s page.</p>

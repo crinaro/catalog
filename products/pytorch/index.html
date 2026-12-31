@@ -21,19 +21,39 @@
 <header class="hero">
 <div class="wrap">
 <h1>pytorch</h1>
-<p class="standfirst">A Python package with compiled kernels underneath, used to define and train models rather than to serve them.</p>
+<p class="standfirst">A Python library for building and training neural networks, with fast math on graphics processors.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>PyTorch is a Python package for machine learning that developers write programs with; it is open source, under a BSD-style license. A community of engineers and researchers develops it. Research labs and companies use it for work such as language processing, computer vision, reinforcement learning and generative AI.</p>
+<p>Its core is the tensor, a grid of numbers much like a NumPy array, which can live on the CPU or on a GPU that speeds the math greatly. Neural networks are built with a system that records operations as if on tape, then replays it in reverse to compute the derivatives used in training. Training can be spread across many machines, and models can be put to work in the cloud or on phones.</p>
+<p class="claim-src">From <a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a>, <a href="https://pytorch.org/projects/pytorch/" title="pytorch.org/projects/pytorch" rel="noopener noreferrer">pytorch page: pytorch</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>GPU speed for general array math, so it can stand in for NumPy. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a>)</span></li>
+<li>You can change how a network behaves at will, with what the maker calls no lag or overhead. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a>)</span></li>
+<li>Built into Python itself: new network layers can be written with familiar tools such as NumPy, SciPy, Cython or Numba. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a>)</span></li>
+<li>Code runs line by line, so error traces point to where your code was written and debugging stays simple. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a>)</span></li>
+<li>Custom GPU memory management is meant to let you train bigger models. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>AMD GPU support through ROCm, for those compiling it themselves, works on Linux only. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a>)</span></li>
+<li>Compiling it on Windows calls for particular Visual Studio releases: 2017 or 2019 in the CUDA build notes, 2022 for Intel GPU builds. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/pytorch/pytorch" title="github.com/pytorch/pytorch, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/pytorch/pytorch" title="github.com/pytorch/pytorch, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/pytorch/pytorch" title="github.com/pytorch/pytorch, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +67,39 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>pytorch, CVE-2025-32434</strong>, April 17, 2025. The advisory says an attacker could run commands on a host when a user loads a crafted model through torch.load even when weights_only=True is set. pytorch rates it Critical and lists 2.6.0 as patched. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch/security/advisories/GHSA-53q9-r3pm-6pq6" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-136426</strong>, November 24, 2026. The advisory says a remote attacker could execute arbitrary code on affected systems when a user-supplied string in a PT2 file is processed without proper validation. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-9hqx-6m26-fqj3" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-136427</strong>, November 24, 2026. The advisory says a remote attacker could run commands as the current user through the AOTIModelPackageLoader when a user-supplied string is not validated before a system call. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-3rwm-vcqc-hww8" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/pytorch/pytorch/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about pytorch; the advisories published on GitHub for pytorch/pytorch, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/pytorch/pytorch" title="github.com/pytorch/pytorch" rel="noopener noreferrer">GitHub page: pytorch</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/pytorch/pytorch" title="github.com/pytorch/pytorch" rel="noopener noreferrer">GitHub page: pytorch</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/pytorch/pytorch/blob/main/README.md" title="github.com/pytorch/pytorch/blob/main/README.md" rel="noopener noreferrer">GitHub page: pytorch, README</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://pytorch.org/projects/pytorch/" title="pytorch.org/projects/pytorch" rel="noopener noreferrer">pytorch page: pytorch</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-272" data-claim="wr-272">PyTorch is a package you install and import. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-355" data-claim="wr-355">A ready-made Docker image is available. <span class="claim-src">(<a href="https://github.com/pytorch/pytorch" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

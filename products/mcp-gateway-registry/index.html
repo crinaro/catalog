@@ -21,19 +21,43 @@
 <header class="hero">
 <div class="wrap">
 <h1>mcp-gateway-registry</h1>
-<p class="standfirst">An MCP gateway and registry: one governed address that agents discover MCP servers from once those servers are scattered.</p>
+<p class="standfirst">Gives an organization one governed place to register, find and reach its MCP servers, AI agents and other AI assets.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-09-09; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>MCP Gateway &amp; Registry is an open source platform, under the Apache 2.0 license, that you run yourself. MCP, the Model Context Protocol, is a standard way to connect AI tools to outside services. The problem it answers: each team wires up its own servers and agents by hand, with credentials scattered and no shared list or record of who did what. Each server, agent, skill or custom item is registered once; people find it by searching in plain language, and a single signed-in gateway checks access and logs each call.</p>
+<p>It works with your sign-in system, such as Keycloak, Okta or Entra ID, and keeps its records in a MongoDB or DocumentDB database. It runs on Amazon&#x27;s EKS or ECS services, or with Docker Compose on an Amazon server, and there is a guided way to try it on a Mac. Teams then connect their AI coding assistant by following its integration guide.</p>
+<p class="claim-src">From <a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Each user connects an account such as Slack, Atlassian or GitHub once, and the gateway holds that token in a secrets manager instead of on laptops. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>Agents find tools while running by searching in plain language, and tools from many servers can be merged behind one address with permissions per tool. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>The same gateway can also front AI model services, other agents and ordinary web interfaces. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>An audit log records access and administrator events, with credentials masked. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>New servers, agents and skills get a scan, and anything judged risky waits for a person&#x27;s review. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>If you use Keycloak and upgrade from a release before 1.40.0, back up its database first: the migration cannot be undone. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>It depends on an identity provider and on MongoDB or DocumentDB to store its data. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>Keycloak installs cannot yet use the on-behalf-of sign-in path (OBO, acting for a user) or backend discovery. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>Before upgrading a Helm (Kubernetes) install, set the allowed incoming address ranges; the new default would let no real traffic in. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>By default, traffic between agents goes directly from one to the other, not through the gateway. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+<li>Anonymous usage reporting is on by default and can be turned off; the maker says it never includes personal data, credentials, endpoints or model names. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-register-and-version">Catalogs and registries</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">server you run</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a> and <a class="form-word" href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry, read 2026-12-31" rel="noopener noreferrer">a cloud provider&#x27;s model service</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +71,33 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>agentic-community, CVE-2026-125926</strong>, November 11, 2026. The advisory says a signed-in user allowed to add or edit a server could have the gateway forward requests to internal services and receive their responses. agentic-community rates it High and lists 1.35.0 as patched. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry/security/advisories/GHSA-fc39-fwh3-wv5r" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>agentic-community, CVE-2026-100307</strong>, November 11, 2026. The advisory says an authenticated low-privileged user could escalate to registry administrator through the group import management endpoint. agentic-community rates it High and lists &gt;= 1.25.0 as patched. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry/security/advisories/GHSA-rxf3-qgpv-wxvr" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>agentic-community, CVE-2026-14471</strong>, July 6, 2026. The advisory says an authenticated user could send crafted SQL through the retention policy subsystem to access or modify stored records such as API key material. agentic-community rates it High and lists &gt;= v1.0.13 as patched. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry/security/advisories/GHSA-79qc-vqfr-xx5q" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/agentic-community/mcp-gateway-registry/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about agentic-community; the advisories published on GitHub for agentic-community/mcp-gateway-registry, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: github.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/agentic-community/mcp-gateway-registry" title="github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">GitHub page: mcp-gateway-registry</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-10" data-claim="wr-10">It can front model calls to OpenAI, Bedrock or compatible endpoints. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-9" data-claim="wr-9">You deploy this registry and gateway on your own cluster or containers. <span class="claim-src">(<a href="https://github.com/agentic-community/mcp-gateway-registry" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

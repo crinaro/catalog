@@ -21,19 +21,40 @@
 <header class="hero">
 <div class="wrap">
 <h1>mattpocock/skills</h1>
-<p class="standfirst">A Claude Code plugin of 37 skill directories grouped into engineering, productivity, misc and in-progress.</p>
+<p class="standfirst">Instruction files that teach coding agents everyday software engineering habits.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from not_maintainer_prose, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>These are agent skills, instruction files a coding agent loads, published by Matt Pocock, who says he uses them daily for real engineering. The problem he names: approaches that run the whole process for you take away control and make mistakes in that process hard to fix. His are meant to be small, easy to change and combine, usable with any model, and drawn from decades of engineering experience.</p>
+<p>You add them as a plugin to Claude Code, Codex or GitHub Copilot, or copy editable files into your project with the skills.sh installer for agents such as Cursor or OpenCode. Then you run a setup command once per repository, which asks about your issue tracker, ticket labels and where documents go. Some skills run only when you type them, such as /grill-me; others the agent can also pick up by itself when a task calls for them.</p>
+<p class="claim-src">From <a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Grilling sessions: the agent questions you closely before building, which the maker says heads off misunderstandings about what you want. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>)</span></li>
+<li>A shared glossary of project terms lets the agent say things briefly and, the maker says, keeps names consistent and code easier to navigate. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>)</span></li>
+<li>Test-first work (write a failing test, then make it pass) gives the agent steady feedback, which the maker says yields far better code. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>)</span></li>
+<li>One skill scans a codebase for places to improve its design and shows them in a visual report. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Choose one install route per agent: using both gives you each skill twice. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>)</span></li>
+<li>Files copied with skills.sh are updated by hand, and Gemini installs are updated by running the commands again. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>)</span></li>
+<li>The setup skill has to be run in each repository before the other engineering skills are used. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>)</span></li>
+<li>On a truly old codebase, the design scan finds candidates but does not untangle the mess for you. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +68,26 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about mattpocock; the advisories published on GitHub for mattpocock/skills, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: merginit.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/mattpocock/skills" title="github.com/mattpocock/skills" rel="noopener noreferrer">GitHub page: skills</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-203" data-claim="wr-203">The skills are added to coding agents as a plugin. <span class="claim-src">(<a href="https://github.com/mattpocock/skills" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

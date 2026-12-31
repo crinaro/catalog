@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>oMLX</h1>
-<p class="standfirst">A server for Apple Silicon Macs that loads local models from a folder and answers over HTTP with an OpenAI-style API and an Anthropic Messages endpoint.</p>
+<p class="standfirst">Runs AI models locally on an Apple Silicon Mac and serves them to other programs, managed from the menu bar.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-10-21.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A Mac app with a built-in model server that you install yourself, either with Homebrew, a Mac package tool, or from a downloaded disk image. Its creator wanted to keep everyday models loaded, swap heavier ones in when needed and control all of it from the menu bar. It handles language models, models that read images or scan text, and models that rank or index text for search.</p>
+<p>Programs written for OpenAI or Anthropic can use it in place of those services, by pointing at an address on your own machine. On first launch, a welcome screen walks you through choosing a model folder, starting the server and downloading a first model. A web dashboard shows activity and lets you manage, chat with and benchmark models.</p>
+<p class="claim-src">From <a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It saves work on earlier text in memory and on the disk drive, so a later request starting the same way reuses it, even after a restart. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>One server can host several models, dropping the least used when memory runs low, keeping pinned ones loaded and unloading idle ones on a timer. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>You can search Hugging Face, a public model-sharing site, and download models from the dashboard. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>One click sets up coding tools such as Codex, Copilot or OpenCode, with no configuration files to edit. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>The menu bar app starts and stops the server without a terminal, keeps usage history and restarts after a crash. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It is for Macs with Apple&#x27;s own chips (Apple Silicon). <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>Splitting one model across several Macs is experimental and needs a build from source code. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>A model can call tools only if its chat template (the format it expects messages in) accepts them. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>Transcription that labels who is speaking cannot stream its results. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>To accept connections from other machines, you must first set an API key, or the server will not start. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+<li>Encrypted connections (TLS) cannot yet be combined with splitting work across Macs. <span class="claim-src">(<a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,9 +56,9 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Model server</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-10-22" rel="noopener noreferrer">desktop app</a>, <a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-10-22" rel="noopener noreferrer">model server</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-10-24" rel="noopener noreferrer">Your machine</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-10-24; github.com/jundot/omlx, read 2026-10-24" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-12-31" rel="noopener noreferrer">desktop app</a>, <a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-12-31" rel="noopener noreferrer">model server</a>, <a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-10-24; github.com/jundot/omlx, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/jundot/omlx" title="github.com/jundot/omlx, read 2026-10-24; github.com/jundot/omlx, read 2026-10-24; github.com/jundot/omlx, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 </table>
 </div>
 
@@ -59,14 +81,28 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>jundot, GHSA-fg8r-qhxx-w47c</strong>, December 18, 2026. The advisory says a page on any site you visit could claim the admin key while oMLX runs unconfigured on loopback. jundot rates it High and lists 0.8.6 as patched. <span class="claim-src">(<a href="https://github.com/jundot/omlx/security/advisories/GHSA-fg8r-qhxx-w47c" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>jundot, GHSA-9gf4-gpm8-3532</strong>, December 18, 2026. The advisory says any API client could run code on the server by sending its own chat template while one of several vision-language model types is loaded. jundot rates it High and lists 0.8.6 as patched. <span class="claim-src">(<a href="https://github.com/jundot/omlx/security/advisories/GHSA-9gf4-gpm8-3532" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>jundot, GHSA-xgxq-jm3c-49h9</strong>, December 18, 2026. The advisory says a chat template in a checkpoint served with audio embedding enabled could write files to locations the server account has write access to. jundot rates it High and lists 0.8.5 as patched. <span class="claim-src">(<a href="https://github.com/jundot/omlx/security/advisories/GHSA-xgxq-jm3c-49h9" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/jundot/omlx/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about jundot; the advisories published on GitHub for jundot/omlx, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a> <span class="claim-src">(read 2026-10-21, 2026-10-22, 2026-10-24)</span></li>
+<li><a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a> <span class="claim-src">(read 2026-10-21, 2026-10-24, 2026-12-30, 2026-12-31)</span></li>
 <li><a href="https://github.com/jundot/omlx/blob/main/README.md" title="github.com/jundot/omlx/blob/main/README.md" rel="noopener noreferrer">GitHub page: omlx, README</a> <span class="claim-src">(read 2026-10-21)</span></li>
-<li><a href="https://github.com/jundot/omlx" title="github.com/jundot/omlx" rel="noopener noreferrer">GitHub page: omlx</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-21 to 2026-10-24); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-21 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Claude Code with a local server</p>
 <ul>
 <li class="claim" id="c-9107" data-claim="9107">The oMLX README lists a POST /v1/messages endpoint described as the Anthropic Messages API, next to OpenAI-style endpoints on the same server. <span class="claim-src">(<a href="https://github.com/jundot/omlx/blob/main/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-10-21)</span> <span class="claim-caveat">Caveat: The Claude Code gateway page says Anthropic provides no support when a gateway sends Claude Code&#x27;s requests to models that are not Claude <span class="claim-src">(<a href="https://code.claude.com/docs/en/llm-gateway" rel="noopener noreferrer">code.claude.com page</a>, read 2026-10-21)</span>.</span></li>
@@ -79,6 +115,8 @@
 <ul>
 <li class="claim" id="c-pl-26" data-claim="pl-26">oMLX&#x27;s README describes oMLX as LLM inference optimized for the user&#x27;s Mac. <span class="claim-src">(<a href="https://github.com/jundot/omlx" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
 <li class="claim" id="c-pl-37" data-claim="pl-37">oMLX&#x27;s README says its caching is meant to make locally run LLMs usable for real coding tasks, with tools like Claude Code. <span class="claim-src">(<a href="https://github.com/jundot/omlx" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-wr-167" data-claim="wr-167">It installs as a Mac application. <span class="claim-src">(<a href="https://github.com/jundot/omlx" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-168" data-claim="wr-168">It is built to serve local models. <span class="claim-src">(<a href="https://github.com/jundot/omlx" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

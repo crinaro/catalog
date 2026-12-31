@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TruffleHog · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="TruffleHog">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/trufflehog/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>TruffleHog</h1>
+<p class="standfirst">Searches code and other systems for leaked passwords and keys, and checks whether they still work.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A free, open-source program under the AGPL-3.0 license, written in Go. A paid Enterprise product also exists. It hunts for secrets, the credentials one machine uses to prove itself to another, such as API keys and database passwords. Places it can search include Git history, chats, wikis, logs, cloud storage, Docker images and local files.</p>
+<p>You run it from the command line, pointing it at a source such as a code repository. It reports each find with its type and location, and can write results as JSON or SARIF, two machine-readable formats. It can also run as a GitHub Action or as a check before each commit.</p>
+<p class="claim-src">From <a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>, <a href="https://trufflesecurity.com/pricing" title="trufflesecurity.com/pricing" rel="noopener noreferrer">trufflesecurity.com page: pricing</a>, <a href="https://trufflesecurity.com/trufflehog" title="trufflesecurity.com/trufflehog" rel="noopener noreferrer">trufflesecurity.com page: trufflehog</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It recognizes over 800 kinds of secret and links each to the identity it belongs to. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+<li>It can try logging in to see whether a secret is still live; over 700 detectors support this. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+<li>For about 20 common credential types, it can also map what the secret can reach and what permissions it has. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+<li>SARIF output can be uploaded to GitHub, which then shows findings on the changed lines of a pull request. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+<li>An experimental command can also scan deleted and hidden commits on GitHub. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Continuous monitoring of places such as Git, Jira, Slack and Microsoft Teams is offered as a separate Enterprise product. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+<li>In automated pipelines, the --fail option alone lets a scan that could not read the commits pass as clean; add --fail-on-scan-errors. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+<li>Scanning GitHub without signing in runs into rate limits; a personal access token raises them. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+<li>The deleted-commit scan is an alpha (early test) feature, and listing the commits takes from 20 minutes to a few hours. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a>)</span></li>
+<li>Enterprise pricing is available only by contacting the company. <span class="claim-src">(<a href="https://trufflesecurity.com/pricing" title="trufflesecurity.com/pricing" rel="noopener noreferrer">trufflesecurity.com page: pricing</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>trufflesecurity, GHSA-fg8w-m62h-jvvw</strong>, October 8, 2026. The advisory says a person who opens a pull request could hide real findings and forge workflow annotations in any GitHub Actions scan using the github-actions output mode. trufflesecurity rates it Medium and lists 3.98.0 as patched. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog/security/advisories/GHSA-fg8w-m62h-jvvw" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/trufflesecurity/trufflehog/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about trufflesecurity; the advisories published on GitHub for trufflesecurity/trufflehog, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/trufflesecurity/trufflehog" title="github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">GitHub page: trufflehog</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://trufflesecurity.com/pricing" title="trufflesecurity.com/pricing" rel="noopener noreferrer">trufflesecurity.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://trufflesecurity.com/trufflehog" title="trufflesecurity.com/trufflehog" rel="noopener noreferrer">trufflesecurity.com page: trufflehog</a> <span class="claim-src">(read 2026-12-30)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-325" data-claim="wr-325">Homebrew installs the scanner locally. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-326" data-claim="wr-326">A Docker image can scan an organization&#x27;s repositories. <span class="claim-src">(<a href="https://github.com/trufflesecurity/trufflehog" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

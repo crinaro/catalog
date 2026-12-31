@@ -21,19 +21,43 @@
 <header class="hero">
 <div class="wrap">
 <h1>browser-use</h1>
-<p class="standfirst">A Python library, a CLI and a hosted cloud service for having an agent control a browser to perform web tasks.</p>
+<p class="standfirst">An AI agent that does your web tasks in a real browser.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Browser Use is an open-source browser agent. You give it a task, and the model works through it by writing Python code that drives the browser. The maker&#x27;s examples include gathering product lists and prices, researching across sites, filling in applications, signing in to portals and taking a cart to checkout. You can use it as a hosted agent through an API, from a command line, or as a library in your own code, in Python or TypeScript.</p>
+<p>The Python library carries the MIT license, a permissive open-source one. To start, you install it with uv or pip, two Python package tools, and sign in to save a key. By default it then uses Browser Use&#x27;s own model and a cloud browser. You can swap in your own Chrome with its logins, a local Chromium, or another model, for instance from OpenAI, Anthropic or Google. Its cloud browser costs $0.06 an hour, with residential proxy traffic (routed through home internet addresses) billed at $5 per GB.</p>
+<p class="claim-src">From <a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>, <a href="https://browser-use.com/pricing" title="browser-use.com/pricing" rel="noopener noreferrer">browser-use page: pricing</a>, <a href="https://docs.browser-use.com/open-source/introduction" title="docs.browser-use.com/open-source/introduction" rel="noopener noreferrer">browser-use page: open source introduction</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>On Stealth Bench V2, a benchmark on its own site of visits that get past bot protection, it reports a 97.6% score (December 8, 2026). <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>, <a href="https://browser-use.com/enterprise" title="browser-use.com/enterprise" rel="noopener noreferrer">browser-use page: enterprise</a>)</span></li>
+<li>Results can come back in a data shape you define, and files the browser downloads are collected for the run. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+<li>Passwords can be handed over so they are typed only on the web domain you name. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+<li>After a run, the same model judges whether the task succeeded and jots down tips on each site for next time. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+<li>Enterprise customers can run its browsers inside their own network. In the maker&#x27;s cloud, runs in the EU region stay in Frankfurt. <span class="claim-src">(<a href="https://browser-use.com" title="browser-use.com" rel="noopener noreferrer">browser-use home page</a>, <a href="https://browser-use.com/pricing" title="browser-use.com/pricing" rel="noopener noreferrer">browser-use page: pricing</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It is not a sandbox. Code written by the model can read a typed password, and screenshots or the live view can show it. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+<li>A local Chromium or a copied Chrome profile opens a debugging port with no password, so other users of a shared computer can connect to it and use its logins. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+<li>By default cloud browsers print a live-view link, and anyone who has it can control the browser. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+<li>Usage statistics are on by default, including the web addresses visited without their query strings; you can turn them off. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+<li>Releases come fast and can break things, so the maker says to lock an exact version and upgrade only after reading the notes. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+<li>Web search is off by default, billed per search, and cannot be combined with a list of allowed domains. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer), <a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span>, <span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +71,46 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Browser Use, notice</strong>, November 30, 2026. The Browser Use notice of November 30, 2026 says an outsider reached an internal dashboard and then took control of some live cloud browsers. The notice puts the share of cloud customers affected under 0.1%, with open source libraries untouched. <span class="claim-src">(<a href="https://browser-use.com/posts/security-incident-nov-2026" rel="noopener noreferrer">browser-use.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>browser-use, CVE-2025-47241</strong>, May 4, 2025. The advisory says an attacker could reach restricted internal services if they craft a URL that tricks the allowed domains check in browser_use. browser-use rates it Critical and lists 0.1.45 as patched. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use/security/advisories/GHSA-x39x-9qw5-ghrf" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-136453</strong>, November 24, 2026. The advisory says an attacker could send crafted URLs to the SecurityWatchdog and bypass domain restrictions, redirecting navigation to an arbitrary host and exposing sensitive data. GitHub rates it High and lists 1.0.0 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-4vv7-w5fq-6r65" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-105053</strong>, December 28, 2026. The advisory says an attacker could get a URL incorrectly allowed past the domain allowlist when an allowed address that includes its scheme is matched by prefix. GitHub rates it Medium. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-qvr5-m64v-f56m" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/browser-use/browser-use/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about browser-use; the advisories published on GitHub for browser-use/browser-use, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://browser-use.com" title="browser-use.com" rel="noopener noreferrer">browser-use home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://browser-use.com/enterprise" title="browser-use.com/enterprise" rel="noopener noreferrer">browser-use page: enterprise</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://browser-use.com/pricing" title="browser-use.com/pricing" rel="noopener noreferrer">browser-use page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.browser-use.com/open-source/introduction" title="docs.browser-use.com/open-source/introduction" rel="noopener noreferrer">browser-use page: open source introduction</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/browser-use/browser-use" title="github.com/browser-use/browser-use" rel="noopener noreferrer">GitHub page: browser-use</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-60" data-claim="wr-60">The open library can run an agent from your own code. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-61" data-claim="wr-61">A hosted cloud runs both agent and browser. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-62" data-claim="wr-62">By default the model is served through the maker&#x27;s gateway. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

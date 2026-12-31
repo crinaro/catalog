@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Graphify</h1>
-<p class="standfirst">A hosted service that indexes repositories connected from GitHub or GitLab into a knowledge graph, rebuilds it when the default branch changes and serves it to coding agents over a remote MCP endpoint.</p>
+<p class="standfirst">Gives developers and their AI coding assistants a shared, searchable map of a codebase.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-17; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Graphify, from Graphify Labs, is a hosted service with a free open-source command-line tool beside it. Both turn code into a knowledge graph: a map of its parts and how they connect. It is meant to spare people and agents from relearning a codebase by hand or reading the whole repository again. The hosted product also saves a team&#x27;s decisions and lessons from incidents, writes a wiki per repository and reviews pull requests (proposed code changes).</p>
+<p>You sign up, let its GitHub app read the repositories you pick, and connect Claude Code, Cursor or Copilot through MCP, the common way agents reach outside tools. There is a free plan that needs no card, paid Pro and Teams plans, and a separately scoped Enterprise offer. Graphs held by the hosted service are stored on Amazon&#x27;s cloud, AWS, in the United States.</p>
+<p class="claim-src">From <a href="https://graphify.com/" title="graphify.com" rel="noopener noreferrer">Graphify home page</a>, <a href="https://docs.graphify.com/platform/how-it-works.md" title="docs.graphify.com/platform/how-it-works.md" rel="noopener noreferrer">Graphify page: how it works</a>, <a href="https://docs.graphify.com/platform/support/pricing.md" title="docs.graphify.com/platform/support/pricing.md" rel="noopener noreferrer">Graphify page: support pricing</a>, <a href="https://docs.graphify.com/platform/support/security.md" title="docs.graphify.com/platform/support/security.md" rel="noopener noreferrer">Graphify page: security</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Answers can be checked: you can open the trail through the graph behind each one, spanning code, documents, wikis and contracts. <span class="claim-src">(<a href="https://graphify.com/" title="graphify.com" rel="noopener noreferrer">Graphify home page</a>)</span></li>
+<li>The maker says the agent reads the graph in place of the whole repository, so the tokens (units AI models charge by) you pay for go to answers. <span class="claim-src">(<a href="https://graphify.com/" title="graphify.com" rel="noopener noreferrer">Graphify home page</a>)</span></li>
+<li>The open-source engine parses code on your own machine, sends nothing to Graphify and has no usage reporting. <span class="claim-src">(<a href="https://graphify.com/" title="graphify.com" rel="noopener noreferrer">Graphify home page</a>)</span></li>
+<li>On a public test of 50 real pull requests in November 2026, the maker reports that its reviews found 71% of the real bugs. <span class="claim-src">(<a href="https://graphify.com/" title="graphify.com" rel="noopener noreferrer">Graphify home page</a>)</span></li>
+<li>Hosted Graphify and the model companies behind it do not train on your code. <span class="claim-src">(<a href="https://graphify.com/" title="graphify.com" rel="noopener noreferrer">Graphify home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The hosted service sends your code and content to OpenAI and Anthropic to produce its results. <span class="claim-src">(<a href="https://docs.graphify.com/platform/support/security.md" title="docs.graphify.com/platform/support/security.md" rel="noopener noreferrer">Graphify page: security</a>)</span></li>
+<li>Free covers one developer, up to 3 repositories of 25,000 nodes (pieces of code) each, one wiki and 10 pull request reviews a month. Pro, also for one developer, is $15 a month or $120 a year. <span class="claim-src">(<a href="https://docs.graphify.com/platform/support/pricing.md" title="docs.graphify.com/platform/support/pricing.md" rel="noopener noreferrer">Graphify page: support pricing</a>, <a href="https://graphify.com/pricing" title="graphify.com/pricing" rel="noopener noreferrer">Graphify page: pricing</a>)</span></li>
+<li>Teams needs 2 seats or more. A seat is $29 monthly or $240 yearly for the first 100 teams, and $40 or $336 after that. <span class="claim-src">(<a href="https://docs.graphify.com/platform/support/pricing.md" title="docs.graphify.com/platform/support/pricing.md" rel="noopener noreferrer">Graphify page: support pricing</a>, <a href="https://graphify.com/pricing" title="graphify.com/pricing" rel="noopener noreferrer">Graphify page: pricing</a>)</span></li>
+<li>Pro and Teams trials run 14 days, ask for a card and become paid plans unless you cancel first. <span class="claim-src">(<a href="https://graphify.com/pricing" title="graphify.com/pricing" rel="noopener noreferrer">Graphify page: pricing</a>)</span></li>
+<li>The command-line tool makes a graph only on your own machine; Memory (saved team knowledge), wikis and reviews of pull requests come with the hosted service. <span class="claim-src">(<a href="https://docs.graphify.com/platform/how-it-works.md" title="docs.graphify.com/platform/how-it-works.md" rel="noopener noreferrer">Graphify page: how it works</a>)</span></li>
+<li>Some links can be missed, for instance with generated code or old scans. Coverage varies by language, unlisted file types are skipped, and Oracle PL/SQL is not supported yet. <span class="claim-src">(<a href="https://docs.graphify.com/platform/how-it-works.md" title="docs.graphify.com/platform/how-it-works.md" rel="noopener noreferrer">Graphify page: how it works</a>, <a href="https://docs.graphify.com/open-source/features/languages.md" title="docs.graphify.com/open-source/features/languages.md" rel="noopener noreferrer">Graphify page: languages</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,6 +56,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
 <tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.graphify.com/platform/graphify-vs-local.md" title="docs.graphify.com/platform/graphify-vs-local.md, read 2026-11-17" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.graphify.com/platform/graphify-vs-local.md" title="docs.graphify.com/platform/graphify-vs-local.md, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,11 +71,38 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<p>These advisories are about the open-source Graphify program, software the maker publishes for people to install. They may not apply to the hosted service.</p>
+<ul>
+<li><strong>Graphify Labs, GHSA-g6c9-j4vm-mwq4</strong>, November 23, 2026. The advisory says a hostile repository could coerce outbound SMB authentication on Windows when indexing is run, exposing NTLM credentials to an attacker-chosen host. Graphify Labs rates it High and lists 0.9.115 as patched. <span class="claim-src">(<a href="https://github.com/Graphify-Labs/graphify/security/advisories/GHSA-g6c9-j4vm-mwq4" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Graphify Labs, GHSA-pcc4-rvhr-2pr8</strong>, September 27, 2026. The advisory says the Fortran extractor could read arbitrary files from the host and place their contents into the graph when indexing an untrusted repository. Graphify Labs rates it High and lists 0.9.70 as patched. <span class="claim-src">(<a href="https://github.com/Graphify-Labs/graphify/security/advisories/GHSA-pcc4-rvhr-2pr8" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/Graphify-Labs/graphify/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Graphify Labs; the advisories published on GitHub for Graphify-Labs/graphify, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://docs.graphify.com/platform/graphify-vs-local.md" title="docs.graphify.com/platform/graphify-vs-local.md" rel="noopener noreferrer">Graphify page: graphify vs local</a> <span class="claim-src">(read 2026-11-17)</span></li>
-<li><a href="https://graphify.com/" title="graphify.com" rel="noopener noreferrer">Graphify home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.graphify.com/open-source/features/languages.md" title="docs.graphify.com/open-source/features/languages.md" rel="noopener noreferrer">Graphify page: languages</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.graphify.com/platform/graphify-vs-local.md" title="docs.graphify.com/platform/graphify-vs-local.md" rel="noopener noreferrer">Graphify page: graphify vs local</a> <span class="claim-src">(read 2026-11-17, 2026-12-31)</span></li>
+<li><a href="https://docs.graphify.com/platform/how-it-works.md" title="docs.graphify.com/platform/how-it-works.md" rel="noopener noreferrer">Graphify page: how it works</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.graphify.com/platform/support/pricing.md" title="docs.graphify.com/platform/support/pricing.md" rel="noopener noreferrer">Graphify page: support pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.graphify.com/platform/support/security.md" title="docs.graphify.com/platform/support/security.md" rel="noopener noreferrer">Graphify page: security</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://graphify.com/" title="graphify.com" rel="noopener noreferrer">Graphify home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://graphify.com/pricing" title="graphify.com/pricing" rel="noopener noreferrer">Graphify page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-137" data-claim="wr-137">The product indexes your repositories and serves them from its address. <span class="claim-src">(<a href="https://docs.graphify.com/platform/graphify-vs-local.md" rel="noopener noreferrer">docs.graphify.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Aider</h1>
-<p class="standfirst">A terminal coding agent that edits files in a local git repository and commits its own changes, driven from the command line with the user&#x27;s own model key.</p>
+<p class="standfirst">Works alongside you with an AI model to write a new project or change code you already have.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Aider is for pair programming with large language models, the AI systems behind chat assistants: you say what you want and it works on your code. You bring a model of your choice and give Aider its API key, the password a program uses to call it, on the command line or in a settings file. You then chat with it. By default it edits files to meet your request; another mode answers questions about the code without changing it.</p>
+<p>Its changes are committed to git, the standard version-control tool, with a message, so you can compare or undo them. You can also work from your editor by leaving comments in the code that Aider acts on, and add images or web pages as reference. Models can be online services or ones running locally, for instance through Ollama.</p>
+<p class="claim-src">From <a href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider" rel="noopener noreferrer">GitHub page: aider</a>, <a href="https://aider.chat/docs/config/api-keys.html" title="aider.chat/docs/config/api-keys.html" rel="noopener noreferrer">Aider page: api keys</a>, <a href="https://aider.chat/docs/usage/modes.html" title="aider.chat/docs/usage/modes.html" rel="noopener noreferrer">Aider page: modes</a>, <a href="https://aider.chat/docs/llms.html" title="aider.chat/docs/llms.html" rel="noopener noreferrer">Aider page: llms</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It builds a compact map of the whole codebase, which the maker says helps on larger projects. <span class="claim-src">(<a href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider" rel="noopener noreferrer">GitHub page: aider</a>, <a href="https://aider.chat/docs/faq.html" title="aider.chat/docs/faq.html" rel="noopener noreferrer">Aider page: faq</a>)</span></li>
+<li>It handles more than 100 programming languages, including Python, JavaScript, Rust and Go. <span class="claim-src">(<a href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider" rel="noopener noreferrer">GitHub page: aider</a>)</span></li>
+<li>It can run your linters (code-checking tools) and tests after each change and fix what they report. <span class="claim-src">(<a href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider" rel="noopener noreferrer">GitHub page: aider</a>)</span></li>
+<li>In architect mode, one model proposes a change and a second turns it into the actual file edits. <span class="claim-src">(<a href="https://aider.chat/docs/usage/modes.html" title="aider.chat/docs/usage/modes.html" rel="noopener noreferrer">Aider page: modes</a>)</span></li>
+<li>You can ask for features or fixes by speaking. <span class="claim-src">(<a href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider" rel="noopener noreferrer">GitHub page: aider</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Results depend on the model: weaker ones, below GPT 3.5, may fail to edit files properly. <span class="claim-src">(<a href="https://aider.chat/docs/llms.html" title="aider.chat/docs/llms.html" rel="noopener noreferrer">Aider page: llms</a>)</span></li>
+<li>It works with one git repository at a time. <span class="claim-src">(<a href="https://aider.chat/docs/faq.html" title="aider.chat/docs/faq.html" rel="noopener noreferrer">Aider page: faq</a>)</span></li>
+<li>It will run on a repository of any size, but is not tuned for fast responses in very large ones. <span class="claim-src">(<a href="https://aider.chat/docs/faq.html" title="aider.chat/docs/faq.html" rel="noopener noreferrer">Aider page: faq</a>)</span></li>
+<li>Architect mode makes two model requests, which can be slower and cost more. <span class="claim-src">(<a href="https://aider.chat/docs/usage/modes.html" title="aider.chat/docs/usage/modes.html" rel="noopener noreferrer">Aider page: modes</a>)</span></li>
+<li>Adding many unrelated files can confuse the model and lead to worse or failed edits. <span class="claim-src">(<a href="https://aider.chat/docs/faq.html" title="aider.chat/docs/faq.html" rel="noopener noreferrer">Aider page: faq</a>)</span></li>
+<li>Very large changes can exceed a model&#x27;s output limit, often as low as 4,000 tokens (small chunks of text). <span class="claim-src">(<a href="https://aider.chat/docs/troubleshooting/token-limits.html" title="aider.chat/docs/troubleshooting/token-limits.html" rel="noopener noreferrer">Aider page: token limits</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,9 +56,9 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Harness / agent client</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider, read 2026-10-22" rel="noopener noreferrer">command-line tool</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider, read 2026-10-24" rel="noopener noreferrer">Your machine</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://aider.chat/docs/llms.html" title="aider.chat/docs/llms.html, read 2026-10-19; github.com/Aider-AI/aider, read 2026-10-24" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://aider.chat/docs/config/api-keys.html" title="aider.chat/docs/config/api-keys.html, read 2026-10-23" rel="noopener noreferrer">the model company&#x27;s cloud</a> (<a class="svc" href="../openai-api/#data-and-compliance" title="Where OpenAI&#x27;s compliance items are shown: the data and compliance section of its catalog page">OpenAI</a>, <a class="svc" href="../anthropic-api/#data-and-compliance" title="Where Anthropic&#x27;s compliance items are shown: the data and compliance section of its catalog page">Anthropic</a>)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider, read 2026-10-24; github.com/Aider-AI/aider, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://aider.chat/docs/llms.html" title="aider.chat/docs/llms.html, read 2026-10-19; github.com/Aider-AI/aider, read 2026-10-24; github.com/Aider-AI/aider, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://aider.chat/docs/config/api-keys.html" title="aider.chat/docs/config/api-keys.html, read 2026-10-23" rel="noopener noreferrer">the model company&#x27;s cloud</a> (<a class="svc" href="../openai-api/#data-and-compliance" title="Where OpenAI&#x27;s compliance items are shown: the data and compliance section of its catalog page">OpenAI</a>, <a class="svc" href="../anthropic-api/#data-and-compliance" title="Where Anthropic&#x27;s compliance items are shown: the data and compliance section of its catalog page">Anthropic</a>)</td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://aider.chat/docs/llms.html" title="aider.chat/docs/llms.html, read 2026-10-19; aider.chat/docs/llms/ollama.html, read 2026-10-19" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://aider.chat/docs/llms/ollama.html" title="aider.chat/docs/llms/ollama.html, read 2026-10-22; settings: OLLAMA_API_BASE, --model" rel="noopener noreferrer">How to set it up</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-endpoints" aria-label="Several endpoints, built in (no proxy): The tool itself can hold more than one provider or address, so nothing has to sit in front of it to reach different providers.">Several endpoints built in<span class="tip" aria-hidden="true">The tool itself can hold more than one provider or address, so nothing has to sit in front of it to reach different providers.</span></span></td><td><a class="cell-word" href="https://aider.chat/docs/config/api-keys.html" title="aider.chat/docs/config/api-keys.html, read 2026-10-23; aider.chat/docs/llms/openai-compat.html, read 2026-10-23" rel="noopener noreferrer">Partly</a></td></tr>
 </table>
@@ -73,17 +95,33 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-10177</strong>, May 31, 2026. The advisory says a remote attacker could use server-side request forgery in the api_docs.py file to make Aider send requests involving the AWS EC2 metadata endpoint. GitHub rates it Low and lists no patched version. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-hchg-qm84-cj9p" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-10175</strong>, May 31, 2026. The advisory says arbitrary code execution could occur remotely through the run function in Architect Mode when a manipulation is performed. GitHub rates it Low and lists no patched version. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-7w7m-v5vp-w699" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/Aider-AI/aider/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Aider-AI; the advisories published on GitHub for Aider-AI/aider, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: advisories.gitlab.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://aider.chat/docs/config/api-keys.html" title="aider.chat/docs/config/api-keys.html" rel="noopener noreferrer">Aider page: api keys</a> <span class="claim-src">(read 2026-10-23)</span></li>
-<li><a href="https://aider.chat/docs/llms.html" title="aider.chat/docs/llms.html" rel="noopener noreferrer">Aider page: llms</a> <span class="claim-src">(read 2026-10-19)</span></li>
+<li><a href="https://aider.chat/docs/config/api-keys.html" title="aider.chat/docs/config/api-keys.html" rel="noopener noreferrer">Aider page: api keys</a> <span class="claim-src">(read 2026-10-23, 2026-12-30)</span></li>
+<li><a href="https://aider.chat/docs/faq.html" title="aider.chat/docs/faq.html" rel="noopener noreferrer">Aider page: faq</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://aider.chat/docs/llms.html" title="aider.chat/docs/llms.html" rel="noopener noreferrer">Aider page: llms</a> <span class="claim-src">(read 2026-10-19, 2026-12-30)</span></li>
 <li><a href="https://aider.chat/docs/llms/ollama.html" title="aider.chat/docs/llms/ollama.html" rel="noopener noreferrer">Aider page: ollama</a> <span class="claim-src">(read 2026-10-19)</span></li>
 <li><a href="https://aider.chat/docs/llms/openai-compat.html" title="aider.chat/docs/llms/openai-compat.html" rel="noopener noreferrer">Aider page: openai compat</a> <span class="claim-src">(read 2026-10-23)</span></li>
-<li><a href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider" rel="noopener noreferrer">GitHub page: aider</a> <span class="claim-src">(read 2026-10-22, 2026-10-24)</span></li>
-<li><a href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider" rel="noopener noreferrer">GitHub page: aider</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://aider.chat/docs/troubleshooting/token-limits.html" title="aider.chat/docs/troubleshooting/token-limits.html" rel="noopener noreferrer">Aider page: token limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://aider.chat/docs/usage/modes.html" title="aider.chat/docs/usage/modes.html" rel="noopener noreferrer">Aider page: modes</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/Aider-AI/aider" title="github.com/Aider-AI/aider" rel="noopener noreferrer">GitHub page: aider</a> <span class="claim-src">(read 2026-10-24, 2026-12-30, 2026-12-31)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-10-24); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Local models</p>
 <ul>
 <li class="claim" id="c-90013" data-claim="90013">Aider supports local models, including those accessed via Ollama or an API compatible with OpenAI. <span class="claim-src">(<a href="https://aider.chat/docs/llms.html" rel="noopener noreferrer">aider.chat page</a>, read 2026-10-19)</span></li>
@@ -102,8 +140,14 @@
 <ul>
 <li class="claim" id="c-pl-17" data-claim="pl-17">Aider&#x27;s README describes Aider as AI pair programming in the user&#x27;s terminal. <span class="claim-src">(<a href="https://github.com/Aider-AI/aider" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
 <li class="claim" id="c-pl-31" data-claim="pl-31">Aider&#x27;s README has a section on using Aider with cloud and local LLMs. <span class="claim-src">(<a href="https://github.com/Aider-AI/aider" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-wr-11" data-claim="wr-11">It is a terminal tool for coding with AI. <span class="claim-src">(<a href="https://github.com/Aider-AI/aider" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-12" data-claim="wr-12">It can connect to almost any model, local ones included. <span class="claim-src">(<a href="https://github.com/Aider-AI/aider" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

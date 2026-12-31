@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>codebase-memory-mcp</h1>
-<p class="standfirst">A native executable that, its maker states, indexes a codebase into a local knowledge graph by parsing its syntax tree and exposes it to agents as MCP tools, semantic search among them.</p>
+<p class="standfirst">Gives a coding agent a map of your code, so it can find features, follow calls and judge what a change may affect.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-25.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A coding agent working in a large project has to find where things are and what depends on what. codebase-memory-mcp builds a graph, a linked map of the code, and offers it to agents through MCP, a common way for AI tools to connect to outside tools. It offers agents 17 tools, and you can also query the map from the command line.</p>
+<p>An install script sets it up on macOS, Linux or Windows; you then start its background service. The installer also writes settings into the coding clients you choose, out of 48 supported integrations. Indexing and queries run on your own computer and need no hosted service or API key. An optional visual companion, CBM Lens, lets you read source and explore the map in a browser. The product itself is an MCP server that keeps its map on your computer.</p>
+<p class="claim-src">From <a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>One search combines names, text and meaning with callers and dependencies; the maker says targeted answers can cut the tokens (chunks of text an AI model processes) an agent uses. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>It links documents, design decision records and text in PDFs to the related code. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>It traces some relationships beyond source files, through tools such as Docker, Kubernetes and Terraform that describe how software is deployed. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>Indexes are kept between sessions, and a team can share a starting copy. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>CBM Lens is an open beta at version 0.0.1. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>Scanned PDFs without a text layer are not read, because it does no optical character recognition. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>The maker warns that a link absent from the map might reflect a limit in indexing or display; check coverage and the source first. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>Its feature for picking which tests to run is experimental and works only with supported C and C++ test setups. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>By default only git projects (folders under version control) are watched for changes; others stay as last indexed until you index them again. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>Its built-in code chat explains; it can neither edit files nor run tools. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+<li>Microsoft Defender may label the downloaded program a Trojan; the maker calls this a known false alarm. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,6 +56,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
 <tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +71,33 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>DeusData, CVE-2026-114495</strong>, November 17, 2026. The advisory says indexing a crafted repository could allow an attacker to corrupt heap memory and potentially run code on the machine performing the index. DeusData rates it High and lists 0.9.0 as patched. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp/security/advisories/GHSA-8xwq-xv2x-853r" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>DeusData, CVE-2026-114494</strong>, November 17, 2026. The advisory says a graph query asking for over 32 result fields could corrupt the server&#x27;s memory and crash it, including queries an agent writes from untrusted content. DeusData rates it High and lists 0.9.0 as patched. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp/security/advisories/GHSA-vpgh-g3jg-ggx9" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>DeusData, CVE-2026-114499</strong>, November 17, 2026. The advisory says a crafted .gitignore pattern with many wildcards could stall the indexer when scanning a repository containing that ignore rule. DeusData rates it Medium and lists 0.10.0 as patched. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp/security/advisories/GHSA-cjhf-76h2-4hwg" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/DeusData/codebase-memory-mcp/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about DeusData; the advisories published on GitHub for DeusData/codebase-memory-mcp, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/DeusData/codebase-memory-mcp" title="github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">GitHub page: codebase-memory-mcp</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-93" data-claim="wr-93">Code analysis and the graph stay on your computer. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-94" data-claim="wr-94">As an option you turn on, CBM Lens can download a model for AI in the browser, and that model runs on your device. <span class="claim-src">(<a href="https://github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

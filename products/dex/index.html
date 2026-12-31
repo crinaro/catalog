@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Dex</h1>
-<p class="standfirst">A Go binary or container image that issues OpenID Connect tokens to apps and clusters while the sign-in itself happens at an upstream identity source, which the documentation lists as connectors.</p>
+<p class="standfirst">Lets applications sign people in through the accounts a company already has, using one standard login method.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Dex is an identity service you run yourself, between your applications and wherever user accounts already live, such as a company directory or GitHub. It is a Sandbox project of the Cloud Native Computing Foundation. Applications only need to speak OpenID Connect (OIDC), a widely used login standard. Dex, a single program written in Go, handles the other methods, such as LDAP for directories and SAML for company sign-on. It is used for single sign-on to dashboards and internal tools, and for logging in to Kubernetes, a system that runs containers across many servers.</p>
+<p>To start, you pull its container image, deploy it with a Helm chart (a Kubernetes install package) or build from source, then list applications, storage and connections in one YAML settings file. After someone signs in, Dex returns a signed ID token, a digital pass saying who they are, which other services can accept as a credential. It runs on Kubernetes, as a Linux background service or in a container, on any system that the Go language supports. Dex is open source, under the Apache 2.0 license.</p>
+<p class="claim-src">From <a href="https://github.com/dexidp/dex" title="github.com/dexidp/dex" rel="noopener noreferrer">GitHub page: dex</a>, <a href="https://dexidp.io/docs/" title="dexidp.io/docs" rel="noopener noreferrer">dexidp.io page: docs</a>, <a href="https://dexidp.io/" title="dexidp.io" rel="noopener noreferrer">dexidp.io home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Change identity sources later: you can add another one while leaving your applications, their settings and their sign-in code as they are. <span class="claim-src">(<a href="https://dexidp.io/" title="dexidp.io" rel="noopener noreferrer">dexidp.io home page</a>)</span></li>
+<li>Small footprint: a lightweight program that needs little configuration and can do without a database, so it can sit beside your application. <span class="claim-src">(<a href="https://dexidp.io/" title="dexidp.io" rel="noopener noreferrer">dexidp.io home page</a>)</span></li>
+<li>Fits Kubernetes: it can handle logins to the cluster&#x27;s control interface, and one address covers dashboards and the kubectl command-line tool. <span class="claim-src">(<a href="https://github.com/dexidp/dex" title="github.com/dexidp/dex" rel="noopener noreferrer">GitHub page: dex</a>, <a href="https://dexidp.io/" title="dexidp.io" rel="noopener noreferrer">dexidp.io home page</a>)</span></li>
+<li>Ready-made connections to LDAP, SAML, GitHub, Google, GitLab, Microsoft and more. <span class="claim-src">(<a href="https://github.com/dexidp/dex" title="github.com/dexidp/dex" rel="noopener noreferrer">GitHub page: dex</a>, <a href="https://dexidp.io/" title="dexidp.io" rel="noopener noreferrer">dexidp.io home page</a>)</span></li>
+<li>A built-in mock connector lets developers test sign-in on their own machine without creating real accounts. <span class="claim-src">(<a href="https://dexidp.io/" title="dexidp.io" rel="noopener noreferrer">dexidp.io home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It stores no user accounts itself. Sign-in is passed to an identity system you must already run. <span class="claim-src">(<a href="https://dexidp.io/" title="dexidp.io" rel="noopener noreferrer">dexidp.io home page</a>)</span></li>
+<li>Depending on the source, Dex may be unable to issue refresh tokens (which renew a login without asking again) or report group membership. Programs that need offline access, meaning continued access without a new sign-in, depend on those tokens; kubectl is one. <span class="claim-src">(<a href="https://github.com/dexidp/dex" title="github.com/dexidp/dex" rel="noopener noreferrer">GitHub page: dex</a>)</span></li>
+<li>With SAML, its GitHub page says a refresh reuses the last sign-in&#x27;s data, so a removed group lingers until the next login; its documentation says SAML sign-ins get no refresh token. <span class="claim-src">(<a href="https://github.com/dexidp/dex" title="github.com/dexidp/dex" rel="noopener noreferrer">GitHub page: dex</a>, <a href="https://dexidp.io/docs/connectors/" title="dexidp.io/docs/connectors" rel="noopener noreferrer">dexidp.io page: connectors</a>)</span></li>
+<li>The LDAP connection still allows links without TLS encryption, though TLS is strongly advised. Setups on port 389 get no compatibility promise for later releases. <span class="claim-src">(<a href="https://dexidp.io/docs/connectors/ldap/" title="dexidp.io/docs/connectors/ldap" rel="noopener noreferrer">dexidp.io page: ldap</a>)</span></li>
+<li>Connectors carry grades of stable, beta or alpha, so check the grade of the one you need. <span class="claim-src">(<a href="https://dexidp.io/docs/connectors/" title="dexidp.io/docs/connectors" rel="noopener noreferrer">dexidp.io page: connectors</a>)</span></li>
+<li>The project&#x27;s GitHub page warns that its SAML connection is unmaintained and probably open to sign-in bypasses, though the same table still grades it stable. <span class="claim-src">(<a href="https://github.com/dexidp/dex" title="github.com/dexidp/dex" rel="noopener noreferrer">GitHub page: dex</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,8 +56,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md" title="github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md, read 2026-11-18" rel="noopener noreferrer">server you run</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md" title="github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md, read 2026-11-18" rel="noopener noreferrer">A container environment you run</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/dexidp/dex" title="github.com/dexidp/dex, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md" title="github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md, read 2026-11-18; github.com/dexidp/dex, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
@@ -50,16 +72,34 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>dexidp, GHSA-7qjx-gp9h-65qj</strong>, May 20, 2026. The advisory says in unreleased builds, someone holding a client&#x27;s leaked secret and their own identity token could get tokens through a connector that client is barred from using. dexidp rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/dexidp/dex/security/advisories/GHSA-7qjx-gp9h-65qj" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/dexidp/dex/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about dexidp; the advisories published on GitHub for dexidp/dex, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: github.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://dexidp.io/" title="dexidp.io" rel="noopener noreferrer">dexidp.io home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://dexidp.io/docs/" title="dexidp.io/docs" rel="noopener noreferrer">dexidp.io page: docs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://dexidp.io/docs/connectors/" title="dexidp.io/docs/connectors" rel="noopener noreferrer">dexidp.io page: connectors</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://dexidp.io/docs/connectors/ldap/" title="dexidp.io/docs/connectors/ldap" rel="noopener noreferrer">dexidp.io page: ldap</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/dexidp/dex" title="github.com/dexidp/dex" rel="noopener noreferrer">GitHub page: dex</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 <li><a href="https://github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md" title="github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md" rel="noopener noreferrer">GitHub page: dex, README</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://github.com/dexidp/dex" title="github.com/dexidp/dex" rel="noopener noreferrer">GitHub page: dex</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-11-18 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-52" data-claim="pl-52">Dex&#x27;s README says Dex runs natively on any Kubernetes cluster by way of Custom Resource Definitions, and that it can drive the cluster&#x27;s API server authentication through an OpenID Connect plugin. <span class="claim-src">(<a href="https://github.com/dexidp/dex/blob/8b89fe0ae9cc41ff2bd5ecdc82756d42cac53d21/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-11-18)</span></li>
+<li class="claim" id="c-wr-98" data-claim="wr-98">It can be deployed on Kubernetes clusters. <span class="claim-src">(<a href="https://github.com/dexidp/dex" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

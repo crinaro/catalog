@@ -21,36 +21,77 @@
 <header class="hero">
 <div class="wrap">
 <h1>LangSmith Context Hub</h1>
-<p class="standfirst">A hosted registry, versioned and tagged by environment, for the prompts and contexts an agent loads.</p>
+<p class="standfirst">Keeps the prompts and instructions behind an AI agent under version control, so they can change without a full release.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-06; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Instructions to a model change more often than the program around them, and the people who should edit them may have no engineering background. The Prompt and Context Hub is a tool in LangChain&#x27;s LangSmith platform for storing, versioning, reviewing and updating the parts of an agent that are not code. A prompt is a message template sent to a model. A context is a versioned bundle of instructions and tools defining a skill or whole agent, promoted through stages such as staging and production.</p>
+<p>You build prompts in the web interface or with a software development kit, and can manage agent and skill repositories from code, including pushing and pulling them. Workspace members can edit the same prompts, including product managers and subject experts. LangSmith itself can be set up as a cloud, hybrid or self-hosted installation.</p>
+<p class="claim-src">From <a href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub" rel="noopener noreferrer">docs.langchain.com page: context hub</a>, <a href="https://docs.langchain.com/langsmith/deploy-overview" title="docs.langchain.com/langsmith/deploy-overview" rel="noopener noreferrer">docs.langchain.com page: deploy overview</a>, <a href="https://docs.langchain.com/langsmith/prompt-engineering-concepts" title="docs.langchain.com/langsmith/prompt-engineering-concepts" rel="noopener noreferrer">docs.langchain.com page: prompt engineering concepts</a>, <a href="https://docs.langchain.com/langsmith/prompt-engineering-quickstart" title="docs.langchain.com/langsmith/prompt-engineering-quickstart" rel="noopener noreferrer">docs.langchain.com page: prompt engineering quickstart</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Lets agent behavior change without a full deployment, with domain experts looking after the context they know. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub" rel="noopener noreferrer">docs.langchain.com page: context hub</a>)</span></li>
+<li>Every saved prompt update becomes a commit with a unique ID, and the full history can be viewed. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/prompt-engineering-concepts" title="docs.langchain.com/langsmith/prompt-engineering-concepts" rel="noopener noreferrer">docs.langchain.com page: prompt engineering concepts</a>)</span></li>
+<li>A tag can be moved to a different commit, changing which version your code loads while the code stays as it is. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/prompt-engineering-concepts" title="docs.langchain.com/langsmith/prompt-engineering-concepts" rel="noopener noreferrer">docs.langchain.com page: prompt engineering concepts</a>)</span></li>
+<li>Can send each agent and skill commit to a web address of your own. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub" rel="noopener noreferrer">docs.langchain.com page: context hub</a>)</span></li>
+<li>In its Playground you can ask an assistant called Engine to improve prompts and generate tools and output formats. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub" rel="noopener noreferrer">docs.langchain.com page: context hub</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>You cannot freely use the tag names staging and production: the Environments feature, which promotes versions, keeps them for itself. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/prompt-engineering-concepts" title="docs.langchain.com/langsmith/prompt-engineering-concepts" rel="noopener noreferrer">docs.langchain.com page: prompt engineering concepts</a>)</span></li>
+<li>You need a LangSmith instance to use it, whether cloud, hybrid or self-hosted. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub" rel="noopener noreferrer">docs.langchain.com page: context hub</a>)</span></li>
+<li>Self-hosting LangSmith takes the Enterprise plan, which supplies the license key you need. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/deploy-to-self-hosted-overview" title="docs.langchain.com/langsmith/deploy-to-self-hosted-overview" rel="noopener noreferrer">docs.langchain.com page: deploy to self hosted overview</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-register-and-version">Catalogs and registries</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: None marked from the pages read.</li>
-<li><strong>Data</strong>: Training use, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
-<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26: <a href="https://trust.langchain.com/" rel="noopener noreferrer">trust page, trust.langchain.com</a>.</li>
+<li><strong>Compliance</strong>: SOC 2 Type II; ISO/IEC 27001:2022; ISO/IEC 42001:2023 (<span class="term" tabindex="0" data-term="mark-condition" aria-label="under a condition: The mark holds only under a setting or an agreement the line names.">under a condition<span class="tip" aria-hidden="true">The mark holds only under a setting or an agreement the line names.</span></span>); HIPAA; GDPR; DPA.</li>
+<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention <span class="term" tabindex="0" data-term="status-plan-specific" aria-label="Only on some plans or options: Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.">only on some plans or options<span class="tip" aria-hidden="true">Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.</span></span> (Cloud, Enterprise); data residency <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-plan-specific" aria-label="Only on some plans or options: Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.">only on some plans or options<span class="tip" aria-hidden="true">Nothing found covers the product as a whole; what was found holds only for the plans, options or regions named.</span></span> (Cloud); where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://trust.langchain.com/" rel="noopener noreferrer">trust page, trust.langchain.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about LangChain; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: status.smith.langchain.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub" rel="noopener noreferrer">docs.langchain.com page: context hub</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.langchain.com/langsmith/context-hub" title="docs.langchain.com/langsmith/context-hub" rel="noopener noreferrer">docs.langchain.com page: context hub</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://docs.langchain.com/langsmith/deploy-overview" title="docs.langchain.com/langsmith/deploy-overview" rel="noopener noreferrer">docs.langchain.com page: deploy overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.langchain.com/langsmith/deploy-to-self-hosted-overview" title="docs.langchain.com/langsmith/deploy-to-self-hosted-overview" rel="noopener noreferrer">docs.langchain.com page: deploy to self hosted overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.langchain.com/langsmith/prompt-engineering-concepts" title="docs.langchain.com/langsmith/prompt-engineering-concepts" rel="noopener noreferrer">docs.langchain.com page: prompt engineering concepts</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.langchain.com/langsmith/prompt-engineering-quickstart" title="docs.langchain.com/langsmith/prompt-engineering-quickstart" rel="noopener noreferrer">docs.langchain.com page: prompt engineering quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-194" data-claim="wr-194">The LangSmith platform can be set up in the cloud, as a hybrid, or self-hosted. <span class="claim-src">(<a href="https://docs.langchain.com/langsmith/context-hub" rel="noopener noreferrer">docs.langchain.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

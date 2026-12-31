@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Greptile</h1>
-<p class="standfirst">An AI agent that builds a graph index of your codebase to review pull requests with full context, available as a cloud service or self-hosted through Docker or Kubernetes.</p>
+<p class="standfirst">Reviews and tests pull requests (proposed code changes) for software teams, with knowledge of the whole codebase.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A change in one file can affect distant parts of a system, which checks that look at files one at a time miss. Greptile is an AI agent for code review. A companion agent, TREX, writes and runs tests for each change in a sandbox, a walled-off space. You connect GitHub, GitLab or Bitbucket and switch on repositories; it then maps every function, class and dependency before reviewing.</p>
+<p>Its findings appear in about 3 minutes as comments on the pull request, with suggested fixes. You can use its cloud, which runs on AWS. On the Enterprise plan, priced by quote, you can host it yourself with Docker Compose or Kubernetes (tools for running packaged software) and your own model providers. Each new account gets 100 free credits, good for 2 weeks, and qualified open-source projects pay nothing.</p>
+<p class="claim-src">From <a href="https://www.greptile.com/docs/introduction" title="www.greptile.com/docs/introduction" rel="noopener noreferrer">Greptile page: introduction</a>, <a href="https://www.greptile.com" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a>, <a href="https://www.greptile.com/pricing" title="www.greptile.com/pricing" rel="noopener noreferrer">Greptile page: pricing</a>, <a href="https://www.greptile.com/security" title="www.greptile.com/security" rel="noopener noreferrer">Greptile page: security</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Because it holds the whole codebase in view, the maker says it catches problems people miss. <span class="claim-src">(<a href="https://www.greptile.com/docs/introduction" title="www.greptile.com/docs/introduction" rel="noopener noreferrer">Greptile page: introduction</a>)</span></li>
+<li>It learns from your thumbs-up, thumbs-down and replies, and after 2 to 3 weeks stops commenting on things you do not care about. <span class="claim-src">(<a href="https://www.greptile.com/docs/introduction" title="www.greptile.com/docs/introduction" rel="noopener noreferrer">Greptile page: introduction</a>)</span></li>
+<li>You can write team standards in plain English and have them applied to each pull request. <span class="claim-src">(<a href="https://www.greptile.com" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a>)</span></li>
+<li>A button on each comment hands the issue, with file paths and line numbers, to a coding agent such as Claude Code, Codex or Cursor. <span class="claim-src">(<a href="https://www.greptile.com/docs/introduction" title="www.greptile.com/docs/introduction" rel="noopener noreferrer">Greptile page: introduction</a>)</span></li>
+<li>Through MCP, the common way agents reach outside tools, other agents can read its comments and keep fixing until issues are resolved. <span class="claim-src">(<a href="https://www.greptile.com" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>On the Pro plan a credit costs $1 after the free ones; a base review uses 1 credit, deeper levels 3 or 10, and a test run 3. <span class="claim-src">(<a href="https://www.greptile.com" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a>)</span></li>
+<li>Core is $100 a month for a single developer; only its lightest review level is unlimited, and the rest uses credits. <span class="claim-src">(<a href="https://www.greptile.com" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a>)</span></li>
+<li>When credits are used up, no new reviews run until you buy more. <span class="claim-src">(<a href="https://www.greptile.com/docs/account/billing-seats" title="www.greptile.com/docs/account/billing-seats" rel="noopener noreferrer">Greptile page: billing seats</a>)</span></li>
+<li>Full support covers 12 languages, among them Python, TypeScript, Java, Go and Rust; most others get slightly weaker results. <span class="claim-src">(<a href="https://www.greptile.com" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a>)</span></li>
+<li>Its security page gives organization admins a setting to opt out of AI training, and says Greptile owns de-identified data and AI learnings, though not your underlying data. <span class="claim-src">(<a href="https://www.greptile.com/security" title="www.greptile.com/security" rel="noopener noreferrer">Greptile page: security</a>)</span></li>
+<li>Perforce, a version control system, is supported only when you host Greptile yourself. <span class="claim-src">(<a href="https://www.greptile.com/docs/introduction" title="www.greptile.com/docs/introduction" rel="noopener noreferrer">Greptile page: introduction</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,7 +56,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-code-review">Code review</a> (main layer), <a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span>, <span class="form-word" title="from our list of products; no page was read for this form">server you run</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://www.greptile.com/docs" title="www.greptile.com/docs, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://www.greptile.com/" title="www.greptile.com, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://www.greptile.com/" title="www.greptile.com, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a> and <a class="form-word" href="https://www.greptile.com/docs" title="www.greptile.com/docs, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
@@ -49,19 +72,34 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Greptile; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: greptile.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://www.greptile.com" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.greptile.com/" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a> <span class="claim-src">(read 2026-12-31)</span></li>
 <li><a href="https://www.greptile.com/blog/how-to-build-a-code-review-agent" title="www.greptile.com/blog/how-to-build-a-code-review-agent" rel="noopener noreferrer">Greptile page: how to build a code review agent</a> <span class="claim-src">(read 2026-10-25)</span></li>
 <li><a href="https://www.greptile.com/content-library/self-hosted-ai-code-review" title="www.greptile.com/content-library/self-hosted-ai-code-review" rel="noopener noreferrer">Greptile page: self hosted ai code review</a> <span class="claim-src">(read 2026-10-25)</span></li>
-<li><a href="https://www.greptile.com/docs/code-review-bot/billing-seats.md" title="www.greptile.com/docs/code-review-bot/billing-seats.md" rel="noopener noreferrer">Greptile page: billing seats</a> <span class="claim-src">(read 2026-10-25)</span></li>
+<li><a href="https://www.greptile.com/docs" title="www.greptile.com/docs" rel="noopener noreferrer">Greptile page: docs</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.greptile.com/docs/account/billing-seats" title="www.greptile.com/docs/account/billing-seats" rel="noopener noreferrer">Greptile page: account billing seats</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.greptile.com/docs/code-review-bot/billing-seats.md" title="www.greptile.com/docs/code-review-bot/billing-seats.md" rel="noopener noreferrer">Greptile page: code review bot billing seats</a> <span class="claim-src">(read 2026-10-25)</span></li>
 <li><a href="https://www.greptile.com/docs/code-review/review-tiers.md" title="www.greptile.com/docs/code-review/review-tiers.md" rel="noopener noreferrer">Greptile page: review tiers</a> <span class="claim-src">(read 2026-10-25)</span></li>
 <li><a href="https://www.greptile.com/docs/docker-compose/manual-setup.md" title="www.greptile.com/docs/docker-compose/manual-setup.md" rel="noopener noreferrer">Greptile page: manual setup</a> <span class="claim-src">(read 2026-10-25)</span></li>
+<li><a href="https://www.greptile.com/docs/introduction" title="www.greptile.com/docs/introduction" rel="noopener noreferrer">Greptile page: introduction</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://www.greptile.com/enterprise.md" title="www.greptile.com/enterprise.md" rel="noopener noreferrer">Greptile page: enterprise</a> <span class="claim-src">(read 2026-10-25)</span></li>
-<li><a href="https://www.greptile.com/pricing.md" title="www.greptile.com/pricing.md" rel="noopener noreferrer">Greptile page: pricing</a> <span class="claim-src">(read 2026-10-25)</span></li>
-<li><a href="https://www.greptile.com" title="www.greptile.com" rel="noopener noreferrer">Greptile home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://www.greptile.com/pricing" title="www.greptile.com/pricing" rel="noopener noreferrer">Greptile page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.greptile.com/pricing.md" title="www.greptile.com/pricing.md" rel="noopener noreferrer">Greptile page: pricing (2)</a> <span class="claim-src">(read 2026-10-25)</span></li>
+<li><a href="https://www.greptile.com/security" title="www.greptile.com/security" rel="noopener noreferrer">Greptile page: security</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-10-25; confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-25 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Models from different providers in one session</p>
 <ul>
 <li class="claim" id="c-cov-greptile-q1-049" data-claim="cov-greptile-q1-049">Greptile&#x27;s blog post on building a code review agent says the company uses both frontier and open source models, selecting the right-sized model for each subtask in code review and testing workflows. <span class="claim-src">(<a href="https://www.greptile.com/blog/how-to-build-a-code-review-agent" rel="noopener noreferrer">www.greptile.com page</a>, read 2026-10-25)</span></li>
@@ -84,6 +122,8 @@
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-cov-greptile-l3-042" data-claim="cov-greptile-l3-042">Greptile&#x27;s manual setup page for running Greptile with Docker Compose lists the server&#x27;s supported operating systems as Ubuntu 20.04 or later, Amazon Linux 2023, Debian 11 or later, and RHEL 8 or later. <span class="claim-src">(<a href="https://www.greptile.com/docs/docker-compose/manual-setup.md" rel="noopener noreferrer">www.greptile.com page</a>, read 2026-10-25)</span></li>
+<li class="claim" id="c-wr-142" data-claim="wr-142">A self-run install is possible using Docker Compose or Kubernetes, including with your own model vendors. <span class="claim-src">(<a href="https://www.greptile.com/" rel="noopener noreferrer">www.greptile.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-143" data-claim="wr-143">The maker also offers a hosted version under the name Greptile Cloud. <span class="claim-src">(<a href="https://www.greptile.com/docs" rel="noopener noreferrer">www.greptile.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

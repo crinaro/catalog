@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>OpenLLM</h1>
-<p class="standfirst">A Python library and CLI you install that runs open-source LLMs as OpenAI-compatible API endpoints.</p>
+<p class="standfirst">Turns an open or custom AI language model into a web service that existing OpenAI-style tools can call.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="status-note"><strong>Status:</strong> its company joined Modular in February 2026 <span class="claim-src">(<a href="https://www.modular.com/blog/bentoml-joins-modular" rel="noopener noreferrer">www.modular.com page</a>, read 2026-12-30)</span></p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An open-source command-line tool from BentoML, under the Apache 2.0 license. It is for developers who want to run models such as Llama, Qwen or their own, instead of only calling a hosted one. You install it with pip, Python&#x27;s package tool, and can try it through an interactive hello command.</p>
+<p>A serve command with a model name then starts a server on your computer. The server answers in the same format as OpenAI&#x27;s API, and offers a chat page in the browser. The maker also describes a simpler route to company cloud deployments using Docker and Kubernetes, tools for running software in containers.</p>
+<p class="claim-src">From <a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>A single command serves an open or custom model. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+<li>Frameworks and tools that support OpenAI-style interfaces can call it. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+<li>A chat page in the browser and a chat mode in the terminal are built in. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+<li>A default catalog lists recent open models, and you can add a repository of your own. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+<li>It comes with engines for running the models, which the maker calls state of the art. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It does not store model weights, the large files that make up a model. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+<li>Restricted models need you to request access and supply a Hugging Face token (a key from a model-sharing site). <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+<li>Only public repositories can currently be added. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+<li>Custom models have to be packaged with BentoML in its required layout. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span>, <span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <span class="form-word" title="from our list of products; no page was read for this form">library</span>, <a class="form-word" href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM, read 2026-12-31" rel="noopener noreferrer">model server</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,28 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about BentoML; the advisories published on GitHub for bentoml/OpenLLM, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: osv.dev. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/bentoml/OpenLLM" title="github.com/bentoml/OpenLLM" rel="noopener noreferrer">GitHub page: OpenLLM</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-358" data-claim="wr-358">It supports deployment with Docker and Kubernetes. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-51" data-claim="wr-51">You can start a model server on your own computer. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-52" data-claim="wr-52">Models are served from that local machine. <span class="claim-src">(<a href="https://github.com/bentoml/OpenLLM" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

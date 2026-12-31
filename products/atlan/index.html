@@ -21,12 +21,29 @@
 <header class="hero">
 <div class="wrap">
 <h1>Atlan</h1>
-<p class="standfirst">A hosted service that connects to an organization&#x27;s business systems and builds what it calls an Enterprise Data Graph of metadata, lineage, glossary, quality signals and business semantics, queryable by people and agents through chat tools, MCP, APIs and SQL.</p>
+<p class="standfirst">Gives a company&#x27;s AI agents the business meaning behind its information, such as definitions, where figures come from and who may access them.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-25.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Atlan argues that agents which look good as prototypes stall in real use because they do not understand the business, such as how it defines revenue. It calls its product a context layer. It sits between business systems and agents, gathering data lineage (the path data took), definitions, written procedures, quality scores and access rules into one store. AI leaders, data engineers and governance teams use it; the maker names General Motors, Workday and Mastercard among customers.</p>
+<p>It connects to more than 80 systems, including Snowflake, Databricks, Tableau and Postgres. Agents read the results through SQL, APIs or its MCP server, a common way for agents to reach tools. A new customer starts with a workshop that maps their data setup around one chosen use, followed by four weeks of building an agent whose accuracy can be compared with today&#x27;s approach. You can book a demonstration or join a weekly live one.</p>
+<p class="claim-src">From <a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Its AI agents read query history, reporting definitions and pipeline code to draft descriptions and link business terms; Atlan says about 80% of the layer exists before a person checks it. <span class="claim-src">(<a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a>)</span></li>
+<li>In April 2026, Atlan says, its agents wrote over 690,000 descriptions for more than 50 enterprise customers, 87% of them rated equal to or better than human work. <span class="claim-src">(<a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a>)</span></li>
+<li>A query returns the data relationships, definitions, lineage and access rules relevant to that particular task. <span class="claim-src">(<a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a>)</span></li>
+<li>It can sit on top of catalogs you already run, such as Microsoft Purview or Snowflake Horizon, and stores context in open formats so it stays portable. <span class="claim-src">(<a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>What the AI writes is only a draft: your own subject experts need to settle conflicts, note unusual cases and sign off before it ships. <span class="claim-src">(<a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a>)</span></li>
+<li>Getting started is a guided project of a workshop and a multi-week sprint; the maker says most teams see first value within weeks. <span class="claim-src">(<a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,6 +51,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
 <tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -41,15 +60,24 @@
 <div class="compliance">
 <ul>
 <li><strong>Compliance</strong>: SOC 2; ISO/IEC 27001:2022; ISO/IEC 27701:2019; ISO/IEC 42001:2023.</li>
-<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-conditional" aria-label="Only under a condition: Every sentence found holds only under a condition, such as a setting or a signed agreement.">only under a condition<span class="tip" aria-hidden="true">Every sentence found holds only under a condition, such as a setting or a signed agreement.</span></span>; default retention <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26: <a href="https://security.atlan.com/" rel="noopener noreferrer">trust page, security.atlan.com</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://security.atlan.com/" rel="noopener noreferrer">trust page, security.atlan.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Atlan; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: docs.atlan.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://atlan.com/" title="atlan.com" rel="noopener noreferrer">Atlan home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>

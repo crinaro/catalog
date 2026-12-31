@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Agent Registry · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="AWS Agent Registry">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/aws-agent-registry/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=c484d29c9970">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>AWS Agent Registry</h1>
+<p class="standfirst">Gives an organization one searchable catalog of its AI agents and tools, so people and agents can find what already exists.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>AWS Agent Registry is a hosted service that Amazon Web Services runs for you. It catalogs agents, agent skills (reusable abilities), tools and MCP servers (connectors that give agents tools). The problem it answers: teams build these things separately, others cannot find them, and the same work gets done twice. An administrator creates a registry in an AWS account. Publishers add a record describing each resource and submit it; a curator or the administrator approves or rejects it, unless auto-approval is switched on.</p>
+<p>Others then search or browse the approved records, or point an agent at the registry&#x27;s MCP address to look things up. You can keep one registry for the whole organization or split them by type, stage or team, each with its own sign-in and approval settings. Besides adding records by hand, you can switch on auto-detection so the service finds resources, in one account or across an AWS Organization, within a region. Billing is by use. Each month the first 5,000 records, 1,000,000 searches and 2,000,000 list and get calls cost nothing; beyond that, each 1,000 costs $0.40 for records, $0.02 for searches and $0.004 for list and get calls.</p>
+<p class="claim-src">From <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry</a>, <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry get started</a>, <a href="https://aws.amazon.com/bedrock/agentcore/pricing/" title="aws.amazon.com/bedrock/agentcore/pricing" rel="noopener noreferrer">aws.amazon.com page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Control over what people find: only records that pass your approval step are discoverable, and administrators can remove them at any time. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry</a>)</span></li>
+<li>Search matches meaning as well as exact words, so both a plain question and a name lookup return results. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry</a>)</span></li>
+<li>MCP server and agent records are checked against the published format for their kind, and every resource type can carry your own labels. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry</a>)</span></li>
+<li>Optionally, an approved record can be made findable by other organizations through AWS-authenticated search, under a domain you prove you own. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Each registry takes one sign-in method, AWS identities (IAM) or tokens from an identity provider, and it cannot be changed later. Searching must use the same method. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry get started</a>)</span></li>
+<li>Auto-detection&#x27;s reach, one account or the whole organization, cannot be changed once set, and it covers only the region you set it up in. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry get started</a>)</span></li>
+<li>Covering a whole organization needs access enabled in AWS Organizations, and you must work from its management account or an administrator account registered for the job. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry get started</a>)</span></li>
+<li>The identity provider&#x27;s discovery address cannot be changed after the registry is created. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry get started</a>)</span></li>
+<li>A workload on Amazon EKS, AWS&#x27;s Kubernetes service, is picked up by auto-detection only if you mark it with a specific label. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry get started</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-register-and-version">Catalogs and registries</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html, read 2026-12-30" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
+<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Amazon Web Services; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://aws.amazon.com/bedrock/agentcore/pricing/" title="aws.amazon.com/bedrock/agentcore/pricing" rel="noopener noreferrer">aws.amazon.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-get-started.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry get started</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" title="docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" rel="noopener noreferrer">docs.aws.amazon.com page: registry</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-41" data-claim="wr-41">AWS runs the registry for you. <span class="claim-src">(<a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International</a>: docs.aws.amazon.com (license stated on <span data-host="docs.aws.amazon.com"><a href="https://aws.amazon.com/terms/" title="aws.amazon.com/terms" rel="noopener noreferrer">this aws.amazon.com page</a>, read 2026-09-26</span>). Our lines that summarize those pages are changed from the originals and are offered under Creative Commons Attribution-ShareAlike 4.0 International, not under the catalog's own license. Each license applies as its page states it. Our lines are summaries, not the publisher's text, and the publisher does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>GitHub Codespaces</h1>
-<p class="standfirst">A vendor-hosted workspace defined by a file in the repository, so workspaces start from one template without the team running its own infrastructure.</p>
+<p class="standfirst">Gives developers a ready-to-use coding environment in the cloud for a project, opened from a browser or editor.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-08; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>GitHub Codespaces is a hosted service from GitHub. Each codespace is a development environment in a Docker container, a packaged software setup, on a cloud virtual machine. Personal accounts include some free compute time and storage, and use beyond that is billed. You create one from a branch, commit or pull request in a repository, or from a template, a ready-made starting point.</p>
+<p>You can then work in it from VS Code, a web browser or GitHub&#x27;s command-line tool. Teams can commit configuration files, called dev containers, so that everyone gets the same setup. Unless you configure otherwise, it starts from an Ubuntu Linux image with popular languages and tools; other Linux distributions can be used.</p>
+<p class="claim-src">From <a href="https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" title="docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" rel="noopener noreferrer">docs.github.com page: what are codespaces</a>, <a href="https://docs.github.com/en/billing/concepts/product-billing/github-codespaces" title="docs.github.com/en/billing/concepts/product-billing/github-codespaces" rel="noopener noreferrer">docs.github.com page: github codespaces</a>, <a href="https://docs.github.com/en/codespaces/about-codespaces/deep-dive" title="docs.github.com/en/codespaces/about-codespaces/deep-dive" rel="noopener noreferrer">docs.github.com page: deep dive</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Choice of size: machines go from 2 cores and 8 GB of memory up to 32 cores and 128 GB. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" title="docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" rel="noopener noreferrer">docs.github.com page: what are codespaces</a>)</span></li>
+<li>A virtual machine of your own, so all of its computing power is available to you. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/deep-dive" title="docs.github.com/en/codespaces/about-codespaces/deep-dive" rel="noopener noreferrer">docs.github.com page: deep dive</a>)</span></li>
+<li>Start anywhere: a new environment can open straight onto an unfinished pull request or an older commit. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" title="docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" rel="noopener noreferrer">docs.github.com page: what are codespaces</a>, <a href="https://docs.github.com/en/codespaces/about-codespaces/deep-dive" title="docs.github.com/en/codespaces/about-codespaces/deep-dive" rel="noopener noreferrer">docs.github.com page: deep dive</a>)</span></li>
+<li>Familiar editing: VS Code extensions are available from its Marketplace, and Settings Sync can bring your local settings along. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" title="docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" rel="noopener noreferrer">docs.github.com page: what are codespaces</a>, <a href="https://docs.github.com/en/codespaces/quickstart" title="docs.github.com/en/codespaces/quickstart" rel="noopener noreferrer">docs.github.com page: quickstart</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Organization and enterprise plans include no free allowance, though their owners can pay for members&#x27; use. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" title="docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" rel="noopener noreferrer">docs.github.com page: what are codespaces</a>, <a href="https://docs.github.com/en/billing/concepts/product-billing/github-codespaces" title="docs.github.com/en/billing/concepts/product-billing/github-codespaces" rel="noopener noreferrer">docs.github.com page: github codespaces</a>)</span></li>
+<li>The environment is always Linux; Windows and macOS are not supported inside it. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" title="docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" rel="noopener noreferrer">docs.github.com page: what are codespaces</a>)</span></li>
+<li>A codespace runs for at most 12 hours, and by default stops after 30 minutes of inactivity. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/deep-dive" title="docs.github.com/en/codespaces/about-codespaces/deep-dive" rel="noopener noreferrer">docs.github.com page: deep dive</a>)</span></li>
+<li>You can only create and run so many. At the maximum, one must be removed before another is made. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/deep-dive" title="docs.github.com/en/codespaces/about-codespaces/deep-dive" rel="noopener noreferrer">docs.github.com page: deep dive</a>)</span></li>
+<li>If your account has no working payment method, use stops when the free quota is spent. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" title="docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" rel="noopener noreferrer">docs.github.com page: what are codespaces</a>)</span></li>
+<li>Repositories owned by managed user accounts, ones an enterprise controls, cannot use it. <span class="claim-src">(<a href="https://docs.github.com/en/billing/concepts/product-billing/github-codespaces" title="docs.github.com/en/billing/concepts/product-billing/github-codespaces" rel="noopener noreferrer">docs.github.com page: github codespaces</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.github.com/en/codespaces/overview" title="docs.github.com/en/codespaces/overview, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.github.com/en/codespaces/overview" title="docs.github.com/en/codespaces/overview, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -43,14 +66,43 @@
 <li><strong>Compliance</strong>: None marked from the pages read.</li>
 <li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention and data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-23: <a href="https://github.com/trust-center" rel="noopener noreferrer">trust page, github.com</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://github.com/trust-center" rel="noopener noreferrer">trust page, github.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>BleepingComputer, report</strong>, December 11, 2026. A BleepingComputer report of December 11, 2026 says GitHub raised its count to about 4,300 internal repositories copied in the May incident. It quotes GitHub as saying that data its customers host there was not affected. <span class="claim-src">(<a href="https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident" rel="noopener noreferrer">bleepingcomputer.com</a>)</span></li>
+<li><strong>Canadian Centre for Cyber Security, alert</strong>, May 29, 2026. The alert of May 29, 2026 says GitHub found on May 18 that someone had got into internal systems through an employee&#x27;s device. It says about 3,800 of GitHub&#x27;s internal repositories were copied out. It advises GitHub Enterprise Server customers to follow the vendor&#x27;s recommendations and says Enterprise Cloud customers need to do nothing. <span class="claim-src">(<a href="https://cyber.gc.ca/en/alerts-advisories/al26-013-security-incident-impacting-github-internal-repositories" rel="noopener noreferrer">cyber.gc.ca</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about GitHub; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://docs.github.com/en/billing/concepts/product-billing/github-codespaces" title="docs.github.com/en/billing/concepts/product-billing/github-codespaces" rel="noopener noreferrer">docs.github.com page: github codespaces</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.github.com/en/codespaces/about-codespaces/deep-dive" title="docs.github.com/en/codespaces/about-codespaces/deep-dive" rel="noopener noreferrer">docs.github.com page: deep dive</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" title="docs.github.com/en/codespaces/about-codespaces/what-are-codespaces" rel="noopener noreferrer">docs.github.com page: what are codespaces</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.github.com/en/codespaces/overview" title="docs.github.com/en/codespaces/overview" rel="noopener noreferrer">docs.github.com page: codespaces overview</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.github.com/en/codespaces/quickstart" title="docs.github.com/en/codespaces/quickstart" rel="noopener noreferrer">docs.github.com page: quickstart</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://github.com/features/codespaces" title="github.com/features/codespaces" rel="noopener noreferrer">GitHub page: codespaces</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-117" data-claim="wr-117">GitHub runs every environment on its own virtual machines. <span class="claim-src">(<a href="https://docs.github.com/en/codespaces/overview" rel="noopener noreferrer">docs.github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: docs.github.com, by GitHub, Inc. (license stated on <span data-host="docs.github.com"><a href="https://github.com/github/docs" title="github.com/github/docs" rel="noopener noreferrer">this github.com page</a>, read 2026-09-27</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

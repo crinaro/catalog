@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>mem0</h1>
-<p class="standfirst">A Python library and CLI that gives AI agents persistent, personalized memory by extracting, storing and retrieving facts from conversations.</p>
+<p class="standfirst">Gives AI agents a memory of each user that carries over from one session to the next.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Mem0 is a memory layer for applications built on language models, from Embedchain, inc. It comes as a code library, an open source engine (Apache 2.0) you host, or a hosted cloud service. The hosted service has a free plan. After you connect your own model key, you can choose to pay by usage above the free limits, up to a monthly ceiling you set. The maker&#x27;s case is that token costs rise with all that is remembered, and that without identity boundaries one person&#x27;s context can leak to another.</p>
+<p>It condenses conversations, actions and confirmed results into short memories, each tagged with an ID for the session, app, agent or user. Developers call it from Python, TypeScript or REST (web requests), or teach a coding assistant such as Claude Code to build with it. A four-command quick start installs the command-line tool, signs up, saves a memory and searches it.</p>
+<p class="claim-src">From <a href="https://mem0.ai" title="mem0.ai" rel="noopener noreferrer">mem0 home page</a>, <a href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0" rel="noopener noreferrer">GitHub page: mem0</a>, <a href="https://mem0.ai/privacy-policy" title="mem0.ai/privacy-policy" rel="noopener noreferrer">mem0 page: privacy policy</a>, <a href="https://docs.mem0.ai/platform/pricing" title="docs.mem0.ai/platform/pricing" rel="noopener noreferrer">mem0 page: platform pricing</a>, <a href="https://mem0.ai/pricing" title="mem0.ai/pricing" rel="noopener noreferrer">mem0 page: pricing</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Search combines meaning, keywords and named things, returning what matters for the request instead of the whole history. <span class="claim-src">(<a href="https://mem0.ai" title="mem0.ai" rel="noopener noreferrer">mem0 home page</a>)</span></li>
+<li>When a fact changes, earlier versions are kept and searches return the current one. <span class="claim-src">(<a href="https://mem0.ai" title="mem0.ai" rel="noopener noreferrer">mem0 home page</a>)</span></li>
+<li>Time-aware search ranks the right dated item for questions about the present, the past or plans. <span class="claim-src">(<a href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0" rel="noopener noreferrer">GitHub page: mem0</a>)</span></li>
+<li>Each search is narrowed to one session, app, agent and user, so the maker says one person&#x27;s memories never appear in another&#x27;s answers. <span class="claim-src">(<a href="https://mem0.ai" title="mem0.ai" rel="noopener noreferrer">mem0 home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It needs a language model and an embedding model (which turns text into numbers for search); OpenAI supplies both by default. <span class="claim-src">(<a href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0" rel="noopener noreferrer">GitHub page: mem0</a>)</span></li>
+<li>Its published benchmark scores come from the managed platform; the open source version lacks some of its optimizations. <span class="claim-src">(<a href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0" rel="noopener noreferrer">GitHub page: mem0</a>)</span></li>
+<li>On the free plan, Mem0 pays for model calls during the first 30 days, up to 1,000 retrievals and 10,000 adds a month. After that you connect your own model key, which raises the monthly caps to 10,000 retrievals and 50,000 adds. <span class="claim-src">(<a href="https://docs.mem0.ai/platform/pricing" title="docs.mem0.ai/platform/pricing" rel="noopener noreferrer">mem0 page: platform pricing</a>)</span></li>
+<li>Once the 30 days end, new memories are refused until a key is connected, and calls over a limit fail until the monthly reset. <span class="claim-src">(<a href="https://docs.mem0.ai/platform/pricing" title="docs.mem0.ai/platform/pricing" rel="noopener noreferrer">mem0 page: platform pricing</a>)</span></li>
+<li>Organizations created through the Vercel Marketplace cannot bring their own model key. <span class="claim-src">(<a href="https://docs.mem0.ai/platform/pricing" title="docs.mem0.ai/platform/pricing" rel="noopener noreferrer">mem0 page: platform pricing</a>)</span></li>
+<li>The privacy policy says Free Plan users&#x27; information may be used to help train the company&#x27;s AI models. <span class="claim-src">(<a href="https://mem0.ai/privacy-policy" title="mem0.ai/privacy-policy" rel="noopener noreferrer">mem0 page: privacy policy</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">library</span>, <span class="form-word" title="from our list of products; no page was read for this form">server you run</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span>, <span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0, read 2026-12-31" rel="noopener noreferrer">The model company&#x27;s cloud</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,47 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Mem0, postmortem</strong>, December 18, 2026. Mem0&#x27;s postmortem of December 18, 2026 says someone used an internal secret to get into 721 accounts between December 6 and 8. The postmortem says stored memories were read in a few accounts and deleted in two, and affected owners were emailed. <span class="claim-src">(<a href="https://mem0.ai/blog/postmortem-december-2026-security-incident" rel="noopener noreferrer">mem0.ai</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-115324</strong>, October 22, 2026. The advisory says an attacker could execute SQL on a Databricks SQL warehouse by placing crafted text or metadata into stored memories. GitHub rates it Critical and lists 1.0.8 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-7587-9684-52r6" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-59706</strong>, July 7, 2026. The advisory says an attacker without authentication could retrieve stored LLM API keys from the config endpoints and direct the server toward internal network addresses. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-225m-p565-9h68" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-59705</strong>, July 7, 2026. The advisory says an attacker could read, write or delete user memories without logging in, because mem0&#x27;s OpenMemory API registers routes with no authentication middleware. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-xgj7-grxr-prrp" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/mem0ai/mem0/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about mem0ai; the advisories published on GitHub for mem0ai/mem0, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0" rel="noopener noreferrer">GitHub page: mem0</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.mem0.ai/platform/pricing" title="docs.mem0.ai/platform/pricing" rel="noopener noreferrer">mem0 page: platform pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/mem0ai/mem0" title="github.com/mem0ai/mem0" rel="noopener noreferrer">GitHub page: mem0</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://mem0.ai" title="mem0.ai" rel="noopener noreferrer">mem0 home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://mem0.ai/pricing" title="mem0.ai/pricing" rel="noopener noreferrer">mem0 page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://mem0.ai/privacy-policy" title="mem0.ai/privacy-policy" rel="noopener noreferrer">mem0 page: privacy policy</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-207" data-claim="wr-207">The package installs with pip. <span class="claim-src">(<a href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-208" data-claim="wr-208">You can start a server with Docker Compose. <span class="claim-src">(<a href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-209" data-claim="wr-209">There is a hosted platform you register for. <span class="claim-src">(<a href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-210" data-claim="wr-210">By default it calls an OpenAI model. <span class="claim-src">(<a href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,19 +21,41 @@
 <header class="hero">
 <div class="wrap">
 <h1>Atomic-Chat</h1>
-<p class="standfirst">A desktop and mobile app that runs open-weight models on the device and starts agent tools against them.</p>
+<p class="standfirst">Runs downloadable AI models on your own computer, for chatting, building agents and serving other tools.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-22; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Atomic Chat is an app and inference engine (the software that runs a model) for open-weight language models, ones whose files you can download, with agents in mind. You install it like other apps, pick an engine for your hardware under Settings and Providers, then download a model from Hugging Face, a model-sharing site, in one click. From there you can chat, sort conversations into projects, build agent workflows, or generate speech and sound.</p>
+<p>Other tools reach it at a local address that speaks the same format as OpenAI&#x27;s API, so compatible coding tools and agents can use your local models. It runs on macOS 13.6 or newer (Intel and Apple Silicon), Windows and Linux, and has iOS and Android downloads. The maker says your data stays on the device and it works offline; its core component can also route requests to cloud providers. The maker calls it open source and says anyone can read all of its code.</p>
+<p class="claim-src">From <a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a>, <a href="https://atomic.chat/" title="atomic.chat" rel="noopener noreferrer">Atomic-Chat home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Speed on NVIDIA graphics cards: on cards with 8 or 12 GB of memory, the maker measured its engine generating text from one 31 GB Qwen model at between 2.6 and 3.1 times the rate of llama.cpp, another engine. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a>)</span></li>
+<li>You can switch the engine underneath without reconfiguring the tools connected to it. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a>)</span></li>
+<li>No message caps or rate limits, and no internet connection required. <span class="claim-src">(<a href="https://atomic.chat/" title="atomic.chat" rel="noopener noreferrer">Atomic-Chat home page</a>)</span></li>
+<li>Shrinks the memory a model uses to track a conversation (the KV cache) at least sixfold, with no loss of output quality according to the maker. <span class="claim-src">(<a href="https://atomic.chat/" title="atomic.chat" rel="noopener noreferrer">Atomic-Chat home page</a>)</span></li>
+<li>Its local server is reachable only from your own computer unless you change a setting to open it to your network. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>On Linux, only models in GGUF format, a common file type for local models, will run. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a>)</span></li>
+<li>DFlash, one speed-up method, requires Apple Silicon and cannot be turned on alongside MTP, another such method. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a>)</span></li>
+<li>For the engine that uses AMD&#x27;s NPU (a chip for AI work), you install drivers yourself, and a model appearing in the list is no sign it suits your hardware. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a>)</span></li>
+<li>On ARM processors, the Linux packages require version 2.38 or later of glibc, a core system library. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">desktop app</span>, <span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">model server</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat, read 2026-12-31" rel="noopener noreferrer">desktop app</a>, <a class="form-word" href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat, read 2026-12-31" rel="noopener noreferrer">model server</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat, read 2026-12-31" rel="noopener noreferrer">the model company&#x27;s cloud</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +69,29 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about AtomicBot-ai; the advisories published on GitHub for AtomicBot-ai/Atomic-Chat, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://atomic.chat/" title="atomic.chat" rel="noopener noreferrer">Atomic-Chat home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/AtomicBot-ai/Atomic-Chat" title="github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">GitHub page: Atomic-Chat</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-36" data-claim="wr-36">It is an AI app and inference engine that runs locally. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-37" data-claim="wr-37">Open models run on your computer. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-38" data-claim="wr-38">Cloud models from makers such as OpenAI and Anthropic are built in. <span class="claim-src">(<a href="https://github.com/AtomicBot-ai/Atomic-Chat" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

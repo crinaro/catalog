@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>Daytona</h1>
-<p class="standfirst">A hosted sandbox cloud for agent-run code, giving disposable, isolated workspaces on demand rather than a template-defined workspace a person provisions once.</p>
+<p class="standfirst">Hands AI agents a virtual computer on demand, sized for each job, to run code and do their work in.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Training a model, testing it and running it for real call for different computing power, by Daytona&#x27;s account. Its answer is a paid platform, billed by use, that gives every AI agent a whole computer set up for the job. Each of these, called a sandbox, is a virtual machine that has a separate operating system core, file system and network. You choose Linux, Windows or macOS and the processor, memory and disk, adding graphics processors where needed. You can work from Python, TypeScript or Go code, a command line, an API (the interface programs use) or a web dashboard.</p>
+<p>It is meant for running code you cannot vouch for, for testing agents and for starting many copies side by side for training runs. A person can connect to a running sandbox to check on an agent or help it. To start, you create an API key (a password for programs) and a first sandbox; ready-made instructions for coding agents are also offered. Personal organizations can earn $200 of free credit: $100 for adding a card and $100 for verifying an email address.</p>
+<p class="claim-src">From <a href="https://www.daytona.com/" title="www.daytona.com" rel="noopener noreferrer">Daytona home page</a>, <a href="https://www.daytona.com/pricing" title="www.daytona.com/pricing" rel="noopener noreferrer">Daytona page: pricing</a>, <a href="https://www.daytona.com/docs/" title="www.daytona.com/docs" rel="noopener noreferrer">Daytona page: docs</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Quick starts: a machine is running in under 90 milliseconds from any image, and Daytona says booting is up to 110 times faster than a cloud virtual machine. <span class="claim-src">(<a href="https://www.daytona.com/" title="www.daytona.com" rel="noopener noreferrer">Daytona home page</a>)</span></li>
+<li>Size can change in mid-task: processor, memory and disk can be added while the agent works and taken back afterwards, and the machine can stay up for days. <span class="claim-src">(<a href="https://www.daytona.com/" title="www.daytona.com" rel="noopener noreferrer">Daytona home page</a>)</span></li>
+<li>Many copies from one starting point: a running sandbox can seed new ones with its memory and processes intact, one for each test, training run or parallel agent. <span class="claim-src">(<a href="https://www.daytona.com/" title="www.daytona.com" rel="noopener noreferrer">Daytona home page</a>, <a href="https://www.daytona.com/docs/" title="www.daytona.com/docs" rel="noopener noreferrer">Daytona page: docs</a>)</span></li>
+<li>Keys stay out of reach: an agent can call outside services without reading the secret key, because a go-between swaps the real value in only for sites you allow. <span class="claim-src">(<a href="https://www.daytona.com/" title="www.daytona.com" rel="noopener noreferrer">Daytona home page</a>)</span></li>
+<li>A record of actions: each is logged with who did it, the credential used, the target and the result, kept for 365 days. Audit logs are listed under the plan for large organizations. <span class="claim-src">(<a href="https://www.daytona.com/" title="www.daytona.com" rel="noopener noreferrer">Daytona home page</a>, <a href="https://www.daytona.com/pricing" title="www.daytona.com/pricing" rel="noopener noreferrer">Daytona page: pricing</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The plan aimed at small teams and solo developers allows 100 sandboxes and sessions of up to 24 hours. The one aimed at growing companies allows 5,000 and 48 hours. <span class="claim-src">(<a href="https://www.daytona.com/pricing" title="www.daytona.com/pricing" rel="noopener noreferrer">Daytona page: pricing</a>)</span></li>
+<li>Caps are enforced: too many requests in a time window are turned away until it resets, and new sandboxes beyond the running limit wait in a queue, which also has a cap. <span class="claim-src">(<a href="https://www.daytona.com/docs/en/limits/" title="www.daytona.com/docs/en/limits" rel="noopener noreferrer">Daytona page: limits</a>)</span></li>
+<li>Company single sign-on, audit logs and running in your own cloud account are aimed at the large-organization plan, which has custom pricing. <span class="claim-src">(<a href="https://www.daytona.com/pricing" title="www.daytona.com/pricing" rel="noopener noreferrer">Daytona page: pricing</a>)</span></li>
+<li>Mac machines are reserved by the day and paid in advance for each 24-hour period. <span class="claim-src">(<a href="https://www.daytona.com/" title="www.daytona.com" rel="noopener noreferrer">Daytona home page</a>, <a href="https://www.daytona.com/docs/billing" title="www.daytona.com/docs/billing" rel="noopener noreferrer">Daytona page: billing</a>)</span></li>
+<li>Processor time costs more on Windows, and pausing does not end all charges: a paused sandbox&#x27;s disk and saved memory are still billed. <span class="claim-src">(<a href="https://www.daytona.com/docs/billing" title="www.daytona.com/docs/billing" rel="noopener noreferrer">Daytona page: billing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted service</span>, <span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/daytonaio/daytona" title="github.com/daytonaio/daytona, read 2026-12-31" rel="noopener noreferrer">hosted service</a>, <a class="form-word" href="https://www.daytona.io/docs/en/" title="www.daytona.io/docs/en, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://www.daytona.io/docs/en/" title="www.daytona.io/docs/en, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://www.daytona.io/docs/en/" title="www.daytona.io/docs/en, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://www.daytona.io/docs/en/regions/" title="www.daytona.io/docs/en/regions, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -43,14 +66,49 @@
 <li><strong>Compliance</strong>: SOC 2 Type II; ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
 <li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
 <li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2026-12-26: <a href="https://trust.daytona.io" rel="noopener noreferrer">trust page, trust.daytona.io</a>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://trust.daytona.io" rel="noopener noreferrer">trust page, trust.daytona.io</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>The Next Web, report</strong>, December 21, 2026. The Next Web reported on December 21, 2026 that CodeAnt AI researchers say a single paying account could take control of Daytona&#x27;s production servers. It says Daytona fixed this on October 5, three days after the report, and told CodeAnt on December 18 that all its servers run the fixed release. It says CodeAnt, giving its own advice and not Daytona&#x27;s, tells customers to replace any secret they gave a sandbox before October 5. <span class="claim-src">(<a href="https://thenextweb.com/news/daytona-sandbox-exploit-syncjack-sysbox-root-codeant" rel="noopener noreferrer">thenextweb.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>These advisories are about the open-source Daytona program. At least one also affected the hosted service: the record for CVE-2026-54322 says the maker updated its managed platform when release 0.185.0 came out.</p>
+<ul>
+<li><strong>Daytona, CVE-2026-54322</strong>, June 9, 2026. The advisory says an authenticated org owner could rewrite or delete a role in another org if they know that role&#x27;s identifier. Daytona rates it High and lists 0.185.0 as patched. <span class="claim-src">(<a href="https://github.com/daytonaio/daytona/security/advisories/GHSA-qxvm-pcfm-qc39" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Daytona, CVE-2026-54321</strong>, June 5, 2026. The advisory says a public sandbox preview could remain reachable without a login for a short time after the owner stops sharing it publicly. Daytona rates it High and lists 0.184.0 as patched. <span class="claim-src">(<a href="https://github.com/daytonaio/daytona/security/advisories/GHSA-ww63-pv5x-vfc8" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Daytona, CVE-2026-54320</strong>, June 5, 2026. The advisory says an actor could accept a pending organization invitation and gain access to organization resources if they register the invited email address without verifying it through the identity provider. Daytona rates it High and lists 0.184.0 as patched. <span class="claim-src">(<a href="https://github.com/daytonaio/daytona/security/advisories/GHSA-m6hx-cffh-3f3h" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/daytonaio/daytona/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Daytona; the advisories published on GitHub for daytonaio/daytona, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.daytona.io" title="www.daytona.io" rel="noopener noreferrer">Daytona home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/daytonaio/daytona" title="github.com/daytonaio/daytona" rel="noopener noreferrer">GitHub page: daytona</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.daytona.com/" title="www.daytona.com" rel="noopener noreferrer">Daytona home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.daytona.com/docs/" title="www.daytona.com/docs" rel="noopener noreferrer">Daytona page: docs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.daytona.com/docs/billing" title="www.daytona.com/docs/billing" rel="noopener noreferrer">Daytona page: billing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.daytona.com/docs/en/limits/" title="www.daytona.com/docs/en/limits" rel="noopener noreferrer">Daytona page: limits</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.daytona.com/pricing" title="www.daytona.com/pricing" rel="noopener noreferrer">Daytona page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.daytona.io/docs/en/" title="www.daytona.io/docs/en" rel="noopener noreferrer">Daytona page: en</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.daytona.io/docs/en/regions/" title="www.daytona.io/docs/en/regions" rel="noopener noreferrer">Daytona page: regions</a> <span class="claim-src">(read 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-88" data-claim="wr-88">You install its SDK into your own project. <span class="claim-src">(<a href="https://www.daytona.io/docs/en/" rel="noopener noreferrer">www.daytona.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-89" data-claim="wr-89">Sandboxes run in regions Daytona manages, or on compute your organization supplies. <span class="claim-src">(<a href="https://www.daytona.io/docs/en/regions/" rel="noopener noreferrer">www.daytona.io page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

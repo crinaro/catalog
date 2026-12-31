@@ -21,19 +21,38 @@
 <header class="hero">
 <div class="wrap">
 <h1>jax</h1>
-<p class="standfirst">A Python library for array computation and program transformation, with automatic differentiation and compilation to accelerators.</p>
+<p class="standfirst">Runs numerical Python code on accelerator chips and works out derivatives for you, including for large machine learning jobs.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>JAX is a Python library, code that developers build with, for calculating over arrays of numbers on accelerators: specialized chips such as GPUs. Its maintainers call it a research project, outside Google&#x27;s official products, and ask people to try it and report bugs. It is meant for high-performance numerical work and large-scale machine learning. At heart it is an extensible set of function transformations that can be combined.</p>
+<p>A person writes Python or NumPy functions (NumPy is a Python library for working with arrays). JAX can then supply their derivatives, the rate at which a result changes as inputs change, or compile them with a call named jax.jit. Out come faster or derived versions of those functions: compiled for GPUs, TPUs or other accelerators, or mapped along the axes of an array with a tool called vmap. An early version, covering only derivatives and compiling, was described in a 2018 paper.</p>
+<p class="claim-src">From <a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Differentiates ordinary Python and NumPy functions automatically, including code that contains recursion, loops, closures (functions carrying values from where they were created) or branches. <span class="claim-src">(<a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a>)</span></li>
+<li>Offers both reverse mode (also called backpropagation) and forward mode differentiation, which can be stacked in any order to take derivatives of derivatives. <span class="claim-src">(<a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a>)</span></li>
+<li>Uses XLA, a compiler, to run and scale NumPy programs on accelerator hardware, and compiling mixes freely with differentiation. <span class="claim-src">(<a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a>)</span></li>
+<li>Its vmap tool moves a loop down into the underlying math, for instance turning repeated matrix-vector multiplications into one matrix-matrix multiplication for more speed. <span class="claim-src">(<a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It is a research project and, by its maintainers&#x27; own statement, is not an official product of Google. <span class="claim-src">(<a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a>)</span></li>
+<li>Compiling with jax.jit limits what kinds of Python control flow (if statements and loops, for example) a function can use. <span class="claim-src">(<a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +66,26 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about jax-ml; the advisories published on GitHub for jax-ml/jax, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: discourse.julialang.org. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/jax-ml/jax" title="github.com/jax-ml/jax" rel="noopener noreferrer">GitHub page: jax</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-159" data-claim="wr-159">It installs as a Python package on your hardware. <span class="claim-src">(<a href="https://github.com/jax-ml/jax" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

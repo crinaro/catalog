@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>coder/coder</h1>
-<p class="standfirst">A self-hosted control plane that provisions workspaces from Terraform templates you write and supplies the machine and its isolation, while the agent that runs there is installed separately.</p>
+<p class="standfirst">Gives developers and AI coding agents work environments that run on servers your organization controls.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-03.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Coder is an open source platform that you host yourself, that runs coding agents built on AI, along with remote workspaces for developers. It is free under the AGPL 3.0 license, and a paid Premium license adds support. The maker&#x27;s case: consistent, reliable setups are hard to keep up across many developers&#x27; own machines, so the work moves to servers your team manages. Platform teams describe each environment, called a workspace, in Terraform, a language for defining infrastructure as files, and set which images, limits and policies apply.</p>
+<p>Knowing Terraform is not required at the start, since ready-made templates cover AWS, Azure, Google Cloud, Kubernetes and others. Developers connect from VS Code, a JetBrains editor, a web terminal or SSH (a remote command line), and can hand tasks to Coder Agents, the built-in coding agent. It all runs in your cloud network, your own data center or a network cut off from the internet, where self-hosted models can be used.</p>
+<p class="claim-src">From <a href="https://coder.com/docs" title="coder.com/docs" rel="noopener noreferrer">coder.com page: docs</a>, <a href="https://coder.com/docs/ai-coder" title="coder.com/docs/ai-coder" rel="noopener noreferrer">coder.com page: ai coder</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The agent works from Coder&#x27;s central server on your own infrastructure, so AI model keys never need to sit in workspaces, and models from Anthropic, OpenAI, Google, Bedrock or your own servers can be used. <span class="claim-src">(<a href="https://coder.com/docs" title="coder.com/docs" rel="noopener noreferrer">coder.com page: docs</a>)</span></li>
+<li>Lower cloud bills: a workspace that sits idle shuts itself down and comes back within seconds when someone needs it. <span class="claim-src">(<a href="https://coder.com/docs" title="coder.com/docs" rel="noopener noreferrer">coder.com page: docs</a>)</span></li>
+<li>Central control of Coder Agents, its built-in coding agent: administrators choose which models developers can pick. Per-user spending caps and audit logs come only with the paid Premium and AI Premium licenses. <span class="claim-src">(<a href="https://coder.com/docs" title="coder.com/docs" rel="noopener noreferrer">coder.com page: docs</a>, <a href="https://coder.com/pricing" title="coder.com/pricing" rel="noopener noreferrer">coder.com page: pricing</a>, <a href="https://coder.com/docs/ai-coder" title="coder.com/docs/ai-coder" rel="noopener noreferrer">coder.com page: ai coder</a>, <a href="https://coder.com/docs/ai-coder/agents/platform-controls/usage-insights" title="coder.com/docs/ai-coder/agents/platform-controls/usage-insights" rel="noopener noreferrer">coder.com page: usage insights</a>)</span></li>
+<li>One installation can serve Windows, Linux and macOS workspaces on both ARM and x86-64 processors. <span class="claim-src">(<a href="https://coder.com/docs" title="coder.com/docs" rel="noopener noreferrer">coder.com page: docs</a>)</span></li>
+<li>Lost laptops matter less: the maker says code and credentials are not stored on them, so you just revoke access. <span class="claim-src">(<a href="https://coder.com/docs" title="coder.com/docs" rel="noopener noreferrer">coder.com page: docs</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The free Community and the Premium plans run at most 5 Coder Agents at once; lifting that cap takes AI Premium. Premium is billed per user each year, and AI Premium is priced on request. <span class="claim-src">(<a href="https://coder.com/pricing" title="coder.com/pricing" rel="noopener noreferrer">coder.com page: pricing</a>)</span></li>
+<li>Coder points teams of more than about 50 people to Premium, which it says brings high availability (staying up when one server fails). <span class="claim-src">(<a href="https://coder.com/pricing" title="coder.com/pricing" rel="noopener noreferrer">coder.com page: pricing</a>)</span></li>
+<li>It does not replace a code editor: Coder Agents is where you start, steer and check the agent&#x27;s work. <span class="claim-src">(<a href="https://coder.com/docs/ai-coder" title="coder.com/docs/ai-coder" rel="noopener noreferrer">coder.com page: ai coder</a>)</span></li>
+<li>Coder Agents needs a network path from Coder&#x27;s server to a model provider, unless you point it at a model you host. <span class="claim-src">(<a href="https://coder.com/docs/ai-coder" title="coder.com/docs/ai-coder" rel="noopener noreferrer">coder.com page: ai coder</a>, <a href="https://coder.com/docs" title="coder.com/docs" rel="noopener noreferrer">coder.com page: docs</a>)</span></li>
+<li>Features labeled early access are unfinished and can be unstable, and Coder advises keeping them out of production. <span class="claim-src">(<a href="https://coder.com/docs/about/feature-stages" title="coder.com/docs/about/feature-stages" rel="noopener noreferrer">coder.com page: feature stages</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">server you run</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://coder.com/docs/install/kubernetes" title="coder.com/docs/install/kubernetes, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://coder.com/docs/install" title="coder.com/docs/install, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://coder.com/docs/install/kubernetes" title="coder.com/docs/install/kubernetes, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,44 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Coder, notice</strong>, September 4, 2026. The notice of September 4, 2026 says that on August 31 some traffic to Coder&#x27;s module registry was redirected to a server that delivered tampered modules built to collect cloud credentials. The notice says Coder fixed this the same day, that its code base was not affected, and that customers should update. <span class="claim-src">(<a href="https://coder.com/blog/coder-registry-security-incident-what-happened-and-what-to-do" rel="noopener noreferrer">coder.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>coder, GHSA-vx42-ghc9-gw65</strong>, September 1, 2026. The advisory says for part of August 31, Coder&#x27;s module registry served some users tampered modules designed to collect credentials and send them to an outside server. coder rates it Critical and lists 2.37.0, 2.36.4, 2.35.7, 2.34.9 as patched. <span class="claim-src">(<a href="https://github.com/coder/coder/security/advisories/GHSA-vx42-ghc9-gw65" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>coder, CVE-2026-46354</strong>, May 13, 2026. The advisory says without signing in, an attacker who knows an Azure VM&#x27;s ID could obtain that workspace agent&#x27;s session token and reach its SSH key and secrets. coder rates it Critical and lists 2.33.3; 2.32.2; 2.31.12; 2.30.8; 2.29.13; 2.24.5 as patched. <span class="claim-src">(<a href="https://github.com/coder/coder/security/advisories/GHSA-6x44-w3xg-hqqf" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>coder, GHSA-9jw5-958p-75pv</strong>, December 9, 2026. The advisory says a crafted dashboard link could cause a prompt-free command to run in another user&#x27;s workspace terminal if they opened it. coder rates it High and lists 2.40.1, 2.39.6, 2.38.12 and 2.34.23 as patched. <span class="claim-src">(<a href="https://github.com/coder/coder/security/advisories/GHSA-9jw5-958p-75pv" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/coder/coder/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about coder; the advisories published on GitHub for coder/coder, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://coder.com/docs" title="coder.com/docs" rel="noopener noreferrer">coder.com page: docs</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://coder.com/docs/about/feature-stages" title="coder.com/docs/about/feature-stages" rel="noopener noreferrer">coder.com page: feature stages</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://coder.com/docs/ai-coder" title="coder.com/docs/ai-coder" rel="noopener noreferrer">coder.com page: ai coder</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://coder.com/docs/ai-coder/agents/platform-controls/usage-insights" title="coder.com/docs/ai-coder/agents/platform-controls/usage-insights" rel="noopener noreferrer">coder.com page: usage insights</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://coder.com/docs/install" title="coder.com/docs/install" rel="noopener noreferrer">coder.com page: install</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://coder.com/docs/install/kubernetes" title="coder.com/docs/install/kubernetes" rel="noopener noreferrer">coder.com page: kubernetes</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://coder.com/pricing" title="coder.com/pricing" rel="noopener noreferrer">coder.com page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://github.com/coder/coder" title="github.com/coder/coder" rel="noopener noreferrer">GitHub page: coder</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-77" data-claim="wr-77">Production installs use the Helm chart on Kubernetes. <span class="claim-src">(<a href="https://coder.com/docs/install/kubernetes" rel="noopener noreferrer">coder.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-78" data-claim="wr-78">A quickstart covers trying the server locally. <span class="claim-src">(<a href="https://coder.com/docs/install" rel="noopener noreferrer">coder.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>twinny</h1>
-<p class="standfirst">An IDE extension for VS Code that connects to a local or hosted model server for code completion, chat and inline editing, plus an optional self-hosted gateway server for team management.</p>
+<p class="standfirst">Adds code completion, chat, edits and review to VS Code, using an AI model you pick.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A free, open-source (MIT license) coding assistant that installs into Visual Studio Code. A single developer has built and looked after it since 2023. You choose where the model runs: your machine, another of your computers over a direct encrypted link, a hosted API, or a gateway your team shares. Install it from the Marketplace. At first start it looks for programs that run models locally, such as llama.cpp, LM Studio or Ollama, and asks which models to use.</p>
+<p>It suggests code as you type, proposes edits you accept or reject, chats, reviews changes, writes commit messages and drafts terminal commands. For teams, a small server, run beside the models, serves every developer&#x27;s editor, with a key each and usage figures. Prompts go to that gateway and its model backend. The team gateway costs nothing for up to five developers, and a paid license adds seats. One person can pay $29 once for every licensed feature.</p>
+<p class="claim-src">From <a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a>, <a href="https://twinny.dev" title="twinny.dev" rel="noopener noreferrer">twinny home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>No telemetry and no sign-in, and the gateway never contacts twinny, even to check a license. <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a>, <a href="https://twinny.dev/privacy" title="twinny.dev/privacy" rel="noopener noreferrer">twinny page: privacy</a>)</span></li>
+<li>Draws context for suggestions from open files, imports, recent edits and the language server (the editor&#x27;s code-understanding helper). <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a>)</span></li>
+<li>The maker tunes it for a fairly small model, around 7 billion parameters. <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a>)</span></li>
+<li>From chat, the model can search your files, change them and execute commands, showing its steps. You are asked before a command runs unless you allow it. <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a>)</span></li>
+<li>A team of five can keep running the gateway with no license, including keys, usage figures, invite links and shared GPUs. <span class="claim-src">(<a href="https://docs.twinny.dev/teams/overview/" title="docs.twinny.dev/teams/overview" rel="noopener noreferrer">twinny page: teams overview</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Requires version 1.93 of VS Code or a later one. <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a>)</span></li>
+<li>Team policy, recording and plugins on the gateway need a paid license. <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a>)</span></li>
+<li>Past five developers, the gateway charges $15 per seat a month, billed yearly. <span class="claim-src">(<a href="https://twinny.dev" title="twinny.dev" rel="noopener noreferrer">twinny home page</a>)</span></li>
+<li>By default the gateway logs details of each request, such as time, model and key name, and deletes them after 30 days. <span class="claim-src">(<a href="https://twinny.dev/privacy" title="twinny.dev/privacy" rel="noopener noreferrer">twinny page: privacy</a>)</span></li>
+<li>An administrator with a paid license can switch on recording of prompt content, kept 90 days by default; developers are shown what is recorded. <span class="claim-src">(<a href="https://twinny.dev/privacy" title="twinny.dev/privacy" rel="noopener noreferrer">twinny page: privacy</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer), <a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a>, <a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">editor extension</span>, <span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">server you run</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny, read 2026-12-31" rel="noopener noreferrer">editor extension</a>, <a class="form-word" href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,31 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about twinnydotdev; the advisories published on GitHub for twinnydotdev/twinny, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.twinny.dev/teams/overview/" title="docs.twinny.dev/teams/overview" rel="noopener noreferrer">twinny page: teams overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/twinnydotdev/twinny" title="github.com/twinnydotdev/twinny" rel="noopener noreferrer">GitHub page: twinny</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://twinny.dev" title="twinny.dev" rel="noopener noreferrer">twinny home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://twinny.dev/privacy" title="twinny.dev/privacy" rel="noopener noreferrer">twinny page: privacy</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-327" data-claim="wr-327">You add it to VS Code from the extension store. <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-328" data-claim="wr-328">Models may sit on your computer, another device, a vendor API, or a team gateway. <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-357" data-claim="wr-357">The team gateway can be run with Docker or Helm. <span class="claim-src">(<a href="https://github.com/twinnydotdev/twinny" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

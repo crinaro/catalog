@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>Kilo Code</h1>
-<p class="standfirst">An open-source coding agent with its own default provider that, per its provider docs, also takes a user&#x27;s own keys, local models through Ollama, and gateways.</p>
+<p class="standfirst">An open source coding agent that writes and debugs code in your editor or terminal, using whichever AI model you pick.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-20; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Kilo Code is an extension for the VS Code editor, a plugin for JetBrains editors and a command-line tool. It is open source under the MIT license, which permits commercial use. An account opens 500 or more AI models, charged at the model provider&#x27;s price with no markup. No API keys (access codes from model companies) are needed to begin. Built-in agents handle writing code, planning before writing, answering questions without touching files, and tracking down bugs. You can define your own.</p>
+<p>From a request in ordinary language it produces code across several files, runs terminal commands and drives a web browser. You start by installing the extension, plugin or command-line tool; a web version runs with no local machine. You can also bring your own keys for over 30 providers, or use gateways (services that pass requests on to models) and models on your own computer.</p>
+<p class="claim-src">From <a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a>, <a href="https://kilo.ai/docs/ai-providers" title="kilo.ai/docs/ai-providers" rel="noopener noreferrer">kilo.ai page: ai providers</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Models can be switched partway through a task, to balance speed, cost and reasoning for the job at hand. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a>)</span></li>
+<li>The agent goes back over its own work and corrects it. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a>)</span></li>
+<li>A marketplace adds agents, skills, plugins and MCP servers (connectors to outside tools). <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a>)</span></li>
+<li>An --auto option runs it with no permission prompts, for automated build pipelines. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>In --auto mode, actions are approved automatically unless a rule denies them, and the maker says to use it only in environments you trust. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a>)</span></li>
+<li>In general, local models are far smaller than cloud ones, more prone to loops, tool mistakes and broken code, and often slow. To run the models its guide discusses at decent speed takes a graphics card with at least 24 GB of memory, or a MacBook with at least 32 GB. <span class="claim-src">(<a href="https://kilo.ai/docs/ai-providers/ollama" title="kilo.ai/docs/ai-providers/ollama" rel="noopener noreferrer">kilo.ai page: ollama</a>)</span></li>
+<li>With Ollama, a tool for running local models, raise the context length (how much text the model reads at once) to at least 32k, because its default cuts prompts very short. <span class="claim-src">(<a href="https://kilo.ai/docs/ai-providers/ollama" title="kilo.ai/docs/ai-providers/ollama" rel="noopener noreferrer">kilo.ai page: ollama</a>)</span></li>
+<li>Blocking particular models or providers is an Enterprise-only control; Teams organizations cannot do it. <span class="claim-src">(<a href="https://kilo.ai/docs/collaborate/enterprise/model-access-controls" title="kilo.ai/docs/collaborate/enterprise/model-access-controls" rel="noopener noreferrer">kilo.ai page: model access controls</a>)</span></li>
+<li>Teams costs $15 per user a month billed yearly or $18 monthly, Enterprise $60 or $72, and neither includes model credits. <span class="claim-src">(<a href="https://kilo.ai/docs/collaborate/teams/about-plans" title="kilo.ai/docs/collaborate/teams/about-plans" rel="noopener noreferrer">kilo.ai page: about plans</a>)</span></li>
+<li>Billing linked to your own Claude account works only with Claude API organizations. A Pro or Max subscription to Claude cannot be used. <span class="claim-src">(<a href="https://kilo.ai/docs/ai-providers/claude-linked-billing" title="kilo.ai/docs/ai-providers/claude-linked-billing" rel="noopener noreferrer">kilo.ai page: claude linked billing</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,8 +55,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Harness / agent client</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-10-22" rel="noopener noreferrer">editor extension</a>, <a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-10-22" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-10-24" rel="noopener noreferrer">hosted or cloud agent</a></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-10-24" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-10-24" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-12-31" rel="noopener noreferrer">editor extension</a>, <a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-12-31" rel="noopener noreferrer">hosted or cloud agent</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-10-24; github.com/Kilo-Org/kilocode, read 2026-12-31; github.com/Kilo-Org/kilocode, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode, read 2026-10-24; github.com/Kilo-Org/kilocode, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://kilo.ai/docs/ai-providers" title="kilo.ai/docs/ai-providers, read 2026-10-20" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://kilo.ai/docs/customize/custom-modes" title="kilo.ai/docs/customize/custom-modes, read 2026-10-21" rel="noopener noreferrer">the model company&#x27;s cloud</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-machine" aria-label="A model on your machine: The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.">Model on your machine<span class="tip" aria-hidden="true">The tool can use a model running on your own computer, for example through Ollama, LM Studio, oMLX or llama.cpp.</span></span></td><td><a class="cell-word" href="https://kilo.ai/docs/ai-providers/ollama" title="kilo.ai/docs/ai-providers/ollama, read 2026-10-20" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://kilo.ai/docs/ai-providers/ollama" title="kilo.ai/docs/ai-providers/ollama, read 2026-10-19; settings: kilo.json, provider, models" rel="noopener noreferrer">How to set it up</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="col-providers" aria-label="Models from different providers in one session: One session can use models from different providers, for example one agent on one maker&#x27;s model and another on a second maker&#x27;s. Switching the single model for the whole session does not count on its own. A tool that is itself a gateway or library routing to the providers its page names counts.">Several providers in one session<span class="tip" aria-hidden="true">One session can use models from different providers, for example one agent on one maker&#x27;s model and another on a second maker&#x27;s. Switching the single model for the whole session does not count on its own. A tool that is itself a gateway or library routing to the providers its page names counts.</span></span></td><td><a class="cell-word" href="https://kilo.ai/docs/customize/custom-modes" title="kilo.ai/docs/customize/custom-modes, read 2026-10-21" rel="noopener noreferrer">Yes</a><a class="setup-link" href="https://kilo.ai/docs/customize/custom-modes" title="kilo.ai/docs/customize/custom-modes, read 2026-10-22; settings: model, provider/model, kilo.jsonc, .kilo/agents/" rel="noopener noreferrer">How to set it up</a></td></tr>
@@ -78,23 +99,35 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Anaconda, notice</strong>, August 7, 2026. The notice, first posted August 7, 2026 by Kilo Code&#x27;s owner Anaconda and last updated August 14, says an unknown party reached Kilo customer records held at Metabase, an analytics supplier. It says some users may have had prompts or personal details exposed, and that Slack access tokens of a small group of Kilo Slackbot users were exposed. It says payment information was not exposed and those tokens were cancelled. <span class="claim-src">(<a href="https://www.anaconda.com/blog/metabase-incident-impacting-kilo-code-customer-data" rel="noopener noreferrer">anaconda.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Kilo-Org; the advisories published on GitHub for Kilo-Org/kilocode, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a> <span class="claim-src">(read 2026-10-22, 2026-10-24)</span></li>
-<li><a href="https://kilo.ai/docs/ai-providers" title="kilo.ai/docs/ai-providers" rel="noopener noreferrer">kilo.ai page: ai providers</a> <span class="claim-src">(read 2026-10-19, 2026-10-20)</span></li>
+<li><a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a> <span class="claim-src">(read 2026-10-24, 2026-12-30, 2026-12-31)</span></li>
+<li><a href="https://kilo.ai/docs/ai-providers" title="kilo.ai/docs/ai-providers" rel="noopener noreferrer">kilo.ai page: ai providers</a> <span class="claim-src">(read 2026-10-19, 2026-10-20, 2026-12-30)</span></li>
+<li><a href="https://kilo.ai/docs/ai-providers/claude-linked-billing" title="kilo.ai/docs/ai-providers/claude-linked-billing" rel="noopener noreferrer">kilo.ai page: claude linked billing</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://kilo.ai/docs/ai-providers/kilocode" title="kilo.ai/docs/ai-providers/kilocode" rel="noopener noreferrer">kilo.ai page: kilocode</a> <span class="claim-src">(read 2026-10-23)</span></li>
-<li><a href="https://kilo.ai/docs/ai-providers/ollama" title="kilo.ai/docs/ai-providers/ollama" rel="noopener noreferrer">kilo.ai page: ollama</a> <span class="claim-src">(read 2026-10-19, 2026-10-20)</span></li>
+<li><a href="https://kilo.ai/docs/ai-providers/ollama" title="kilo.ai/docs/ai-providers/ollama" rel="noopener noreferrer">kilo.ai page: ollama</a> <span class="claim-src">(read 2026-10-19, 2026-10-20, 2026-12-30)</span></li>
 <li><a href="https://kilo.ai/docs/code-with-ai/agents/model-selection" title="kilo.ai/docs/code-with-ai/agents/model-selection" rel="noopener noreferrer">kilo.ai page: model selection</a> <span class="claim-src">(read 2026-10-23)</span></li>
-<li><a href="https://kilo.ai/docs/collaborate/enterprise/model-access-controls" title="kilo.ai/docs/collaborate/enterprise/model-access-controls" rel="noopener noreferrer">kilo.ai page: model access controls</a> <span class="claim-src">(read 2026-10-23)</span></li>
-<li><a href="https://kilo.ai/docs/collaborate/teams/about-plans" title="kilo.ai/docs/collaborate/teams/about-plans" rel="noopener noreferrer">kilo.ai page: about plans</a> <span class="claim-src">(read 2026-10-23)</span></li>
+<li><a href="https://kilo.ai/docs/collaborate/enterprise/model-access-controls" title="kilo.ai/docs/collaborate/enterprise/model-access-controls" rel="noopener noreferrer">kilo.ai page: model access controls</a> <span class="claim-src">(read 2026-10-23, 2026-12-30)</span></li>
+<li><a href="https://kilo.ai/docs/collaborate/teams/about-plans" title="kilo.ai/docs/collaborate/teams/about-plans" rel="noopener noreferrer">kilo.ai page: about plans</a> <span class="claim-src">(read 2026-10-23, 2026-12-30)</span></li>
 <li><a href="https://kilo.ai/docs/customize/custom-modes" title="kilo.ai/docs/customize/custom-modes" rel="noopener noreferrer">kilo.ai page: custom modes</a> <span class="claim-src">(read 2026-10-21)</span></li>
 <li><a href="https://kilo.ai/docs/getting-started/using-kilo-for-free" title="kilo.ai/docs/getting-started/using-kilo-for-free" rel="noopener noreferrer">kilo.ai page: using kilo for free</a> <span class="claim-src">(read 2026-10-23)</span></li>
 <li><a href="https://kilo.ai/docs/llms.txt" title="kilo.ai/docs/llms.txt" rel="noopener noreferrer">kilo.ai page: llms.txt</a> <span class="claim-src">(read 2026-10-21)</span></li>
 <li><a href="https://kilo.ai/enterprise" title="kilo.ai/enterprise" rel="noopener noreferrer">kilo.ai page: enterprise</a> <span class="claim-src">(read 2026-10-23)</span></li>
-<li><a href="https://github.com/Kilo-Org/kilocode" title="github.com/Kilo-Org/kilocode" rel="noopener noreferrer">GitHub page: kilocode</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-10-24); confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-10-19 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">Local models</p>
 <ul>
 <li class="claim" id="c-91036" data-claim="91036">Kilo Code allows local model execution via Ollama. <span class="claim-src">(<a href="https://kilo.ai/docs/ai-providers/ollama" rel="noopener noreferrer">kilo.ai page</a>, read 2026-10-20)</span></li>
@@ -132,6 +165,9 @@
 <ul>
 <li class="claim" id="c-pl-23" data-claim="pl-23">Kilo Code&#x27;s README describes Kilo Code as an open source coding agent that can be used inside VS Code or JetBrains, or from the command line. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
 <li class="claim" id="c-pl-24" data-claim="pl-24">Kilo Code&#x27;s README says Kilo can be run from the web at app.kilo.ai/cloud, with no local machine needed. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
+<li class="claim" id="c-wr-174" data-claim="wr-174">An extension is available for code editors. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-175" data-claim="wr-175">A command-line package installs from npm. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-176" data-claim="wr-176">A browser version runs remotely. <span class="claim-src">(<a href="https://github.com/Kilo-Org/kilocode" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

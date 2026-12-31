@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>Arize-ai/phoenix</h1>
-<p class="standfirst">An open-source tracing and evaluation library that instruments applications via OpenTelemetry to capture traces and runs LLM-graded and code-graded evaluations against recorded runs or curated datasets.</p>
+<p class="standfirst">Records what an AI agent does on each run, scores the results and lets developers test a change before releasing it.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s GitHub description and the maintainer&#x27;s own site, as of 2026-09-24.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="status-note"><strong>Status:</strong> its maker, Arize, was acquired by Dynatrace in 2026 <span class="claim-src">(<a href="https://www.dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize/" rel="noopener noreferrer">www.dynatrace.com page</a>, read 2026-12-30)</span></p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Phoenix, from Arize AI, is an open-source platform for people building agents who want to locate the failing step in a run and tell whether a fix helped. A trace, the step-by-step record of one run, covers model calls, lookups, tool use and your own code, along with time, tokens (the units models count text in) and cost. Install it with pip, Python&#x27;s package installer, or try it through uvx without installing. A setup command then detects your framework and model provider and starts sending traces.</p>
+<p>It takes data from OpenInference, the maker&#x27;s instrumentation libraries for Python, TypeScript, Java and Go, or from existing OpenTelemetry tracing, a common open standard. It is one container with a SQLite or PostgreSQL database, for a laptop, Docker or Kubernetes. Running it yourself is free, under the Elastic License 2.0.</p>
+<p class="claim-src">From <a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Scores live traffic as it arrives, using an AI model, your own code or built-in checks, with filters and sampling to pick what gets scored. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+<li>Turns failed runs into test sets, then compares two versions to show which examples a change fixed or broke. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+<li>Tests written with pytest, Vitest or Jest can fail a build pipeline when a test fails or the pass rate drops under your threshold. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+<li>Hosting it yourself costs nothing and unlocks all features, single sign-on and retention rules among them, even with no internet connection. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+<li>Gives coding agents the same data through its built-in MCP server (a common way agents reach tools) or the px command line. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It needs Python 3.11 through 3.15; on an older Python, pip falls back to an earlier compatible release if one exists. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+<li>By default it gathers basic web analytics such as page views and clicks; Arize says traces and evaluation results are never collected, and you can turn this off. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+<li>The one-click Azure template serves unencrypted HTTP, so the maker says to put an encrypting proxy in front before production use. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+<li>Arize points teams that want a managed platform to a separate product, Arize AX. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span>, <span class="form-word" title="from our list of products; no page was read for this form">server you run</span></td></tr>
+<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">library</span>, <a class="form-word" href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,33 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>Arize-ai, CVE-2024-56160</strong>, December 21, 2026. The advisory says an attacker could inject scripts into the main page to obtain a user&#x27;s API key or refresh token and gain unauthorized access to their account. Arize-ai rates it Critical and lists 7.2.0 as patched. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix/security/advisories/GHSA-g67w-w88j-v4gv" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Arize-ai, CVE-2026-53998</strong>, November 9, 2026. The advisory says anyone who can reach an install with sign-in turned off, or any account where it is on, could read server environment variables and secrets through a template query. Arize-ai rates it Critical and lists v15.7.0 as patched. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix/security/advisories/GHSA-gfv3-m769-5xm3" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Arize-ai, GHSA-r942-gq85-88p5</strong>, December 21, 2026. The advisory says the built-in AI agent, if it reads crafted trace or prompt content, could change data with the signed-in user&#x27;s access even with the mutations setting turned off. Arize-ai rates it High and lists 20.0.0 as patched. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix/security/advisories/GHSA-r942-gq85-88p5" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/Arize-ai/phoenix/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Arize-ai; the advisories published on GitHub for Arize-ai/phoenix, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: security.snyk.io. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/Arize-ai/phoenix" title="github.com/Arize-ai/phoenix" rel="noopener noreferrer">GitHub page: phoenix</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-34" data-claim="wr-34">It can run on a laptop. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-35" data-claim="wr-35">Docker and Kubernetes are supported ways to run it. <span class="claim-src">(<a href="https://github.com/Arize-ai/phoenix" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

@@ -21,12 +21,31 @@
 <header class="hero">
 <div class="wrap">
 <h1>Trivy</h1>
-<p class="standfirst">A command-line scanner that checks container images, filesystems, remote git repositories, virtual machine images and Kubernetes for known vulnerabilities, misconfigurations, secrets and software bills of materials.</p>
+<p class="standfirst">Scans containers, code and Kubernetes clusters for known vulnerabilities, leaked secrets and configuration mistakes.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An open-source command-line security scanner from Aqua Security, under the Apache 2.0 license. It checks container images, file systems, remote Git repositories (code stores), virtual machine images and Kubernetes (container management) clusters. It reports known vulnerabilities, the software packages in use (a bill of materials), infrastructure-as-code mistakes, sensitive data and software licenses.</p>
+<p>You install it with Homebrew (a package installer), Docker or a downloaded program, then name what to scan, for example a container image or a folder. It connects to other tools, for instance GitHub Actions, a Kubernetes operator and a VS Code plugin. Commands follow one pattern: you choose a target to examine and the scanners that look for problems in it.</p>
+<p class="claim-src">From <a href="https://github.com/aquasecurity/trivy" title="github.com/aquasecurity/trivy" rel="noopener noreferrer">GitHub page: trivy</a>, <a href="https://trivy.dev/docs/latest/getting-started/" title="trivy.dev/docs/latest/getting-started" rel="noopener noreferrer">trivy page: getting started</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>One tool covers several kinds of target and several kinds of problem, in most popular programming languages and operating systems. <span class="claim-src">(<a href="https://github.com/aquasecurity/trivy" title="github.com/aquasecurity/trivy" rel="noopener noreferrer">GitHub page: trivy</a>)</span></li>
+<li>Reads the packages listed in lock files, and lets you ignore particular vulnerabilities by ID or property. <span class="claim-src">(<a href="https://trivy.dev/docs/latest/commercial/compare/" title="trivy.dev/docs/latest/commercial/compare" rel="noopener noreferrer">trivy page: compare</a>)</span></li>
+<li>Can fail a whole build on any finding. <span class="claim-src">(<a href="https://trivy.dev/docs/latest/commercial/compare/" title="trivy.dev/docs/latest/commercial/compare" rel="noopener noreferrer">trivy page: compare</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Setup and integration take some skill, and support comes from the community, with no firm commitment. <span class="claim-src">(<a href="https://trivy.dev/docs/latest/commercial/compare/" title="trivy.dev/docs/latest/commercial/compare" rel="noopener noreferrer">trivy page: compare</a>)</span></li>
+<li>It runs one scan at a time. <span class="claim-src">(<a href="https://trivy.dev/docs/latest/commercial/compare/" title="trivy.dev/docs/latest/commercial/compare" rel="noopener noreferrer">trivy page: compare</a>)</span></li>
+<li>The files it depends on are hosted on free public servers, which may throttle requests. <span class="claim-src">(<a href="https://trivy.dev/docs/latest/commercial/compare/" title="trivy.dev/docs/latest/commercial/compare" rel="noopener noreferrer">trivy page: compare</a>)</span></li>
+<li>Scanning inside a cluster takes capacity planning, and the size and number of reports are capped by the cluster&#x27;s etcd storage (its internal database). <span class="claim-src">(<a href="https://trivy.dev/docs/latest/commercial/compare/" title="trivy.dev/docs/latest/commercial/compare" rel="noopener noreferrer">trivy page: compare</a>)</span></li>
+<li>Canary builds, made from every change to the main code, might have critical bugs and are not meant for production. <span class="claim-src">(<a href="https://github.com/aquasecurity/trivy" title="github.com/aquasecurity/trivy" rel="noopener noreferrer">GitHub page: trivy</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,8 +53,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/aquasecurity/trivy" title="github.com/aquasecurity/trivy, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/aquasecurity/trivy" title="github.com/aquasecurity/trivy, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
@@ -50,16 +69,39 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Aqua Security, notice</strong>, April 1, 2026. Aqua&#x27;s notice, updated April 1, 2026, says stolen credentials were used on March 19 to publish tampered Trivy releases and related GitHub Actions. It says the tampered versions were built to steal secrets, and tells open source users who may have run one to replace every secret it could reach. It says further malicious Docker images appeared on March 22, and internal repositories were made public. Aqua says it sees no sign that its commercial products were affected. <span class="claim-src">(<a href="https://www.aquasec.com/blog/trivy-supply-chain-attack-what-you-need-to-know" rel="noopener noreferrer">aquasec.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>Aqua Security, CVE-2026-33634</strong>, March 21, 2026. The advisory says some Trivy releases, container images, and GitHub Action tags served in short windows from March 19 to 23, 2026 carried code that steals credentials. Aqua Security rates it Critical and lists 0.69.3, 0.35.0 and 0.2.6 as patched. CISA&#x27;s catalog lists it as exploited, added March 26, 2026. <span class="claim-src">(<a href="https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Aqua Security, CVE-2026-55092</strong>, June 15, 2026. The advisory says a crafted artifact annotation could allow an attacker to write files to arbitrary locations on the host if a non-default repository is configured. Aqua Security rates it High and lists 0.71.1 as patched. <span class="claim-src">(<a href="https://github.com/aquasecurity/trivy/security/advisories/GHSA-mcj4-mphf-j9ff" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Aqua Security, CVE-2026-63328</strong>, June 30, 2026. The advisory says installing a crafted plugin could allow its files to be written outside the plugin root wherever the running user has write access. Aqua Security rates it Medium and lists 0.72.0 as patched. <span class="claim-src">(<a href="https://github.com/aquasecurity/trivy/security/advisories/GHSA-8rc5-4fr6-64pw" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Aqua Security, CVE-2026-54448</strong>, June 4, 2026. The advisory says a crafted Helm chart archive in a scanned path could exhaust available memory and terminate the trivy process or affect other processes on the same host. Aqua Security rates it Medium and lists 0.71.0 as patched. <span class="claim-src">(<a href="https://github.com/aquasecurity/trivy/security/advisories/GHSA-q3fv-x8vg-qqm4" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/aquasecurity/trivy/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Aqua Security; the advisories published on GitHub for aquasecurity/trivy, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://github.com/aquasecurity/trivy" title="github.com/aquasecurity/trivy" rel="noopener noreferrer">GitHub page: trivy</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 <li><a href="https://github.com/aquasecurity/trivy/blob/b12cc9634756eb6e425c24c05e568473e4cf608e/README.md" title="github.com/aquasecurity/trivy/blob/b12cc9634756eb6e425c24c05e568473e4cf608e/README.md" rel="noopener noreferrer">GitHub page: trivy, README</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://github.com/aquasecurity/trivy" title="github.com/aquasecurity/trivy" rel="noopener noreferrer">GitHub page: trivy</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://trivy.dev/docs/latest/commercial/compare/" title="trivy.dev/docs/latest/commercial/compare" rel="noopener noreferrer">Trivy page: compare</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://trivy.dev/docs/latest/getting-started/" title="trivy.dev/docs/latest/getting-started" rel="noopener noreferrer">Trivy page: getting started</a> <span class="claim-src">(read 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-11-18 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-60" data-claim="pl-60">Trivy&#x27;s README distinguishes scanners, which search for security problems, from targets, the places where Trivy can find them. <span class="claim-src">(<a href="https://github.com/aquasecurity/trivy/blob/b12cc9634756eb6e425c24c05e568473e4cf608e/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-11-18)</span></li>
+<li class="claim" id="c-wr-33" data-claim="wr-33">It installs through Homebrew. <span class="claim-src">(<a href="https://github.com/aquasecurity/trivy" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

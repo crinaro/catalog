@@ -21,12 +21,33 @@
 <header class="hero">
 <div class="wrap">
 <h1>XTDB</h1>
-<p class="standfirst">An open-source SQL database.</p>
+<p class="standfirst">Keeps every earlier version of your data, so you can ask in SQL, the standard database query language, what a record said in the past.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>XTDB is a free, open source database (MPL 2.0 license) that runs on the Java virtual machine. It is built for applications handling regulated data and also supports analysis. The problem, its maker says: most systems record only how things stand now, so history is hard to query and analysis turns unreliable as data shifts. XTDB versions every insert, update and delete automatically, on two timelines: system time (when recorded) and valid time (when it applies).</p>
+<p>It aims at auditable reporting, such as showing the state of a business at a past moment with later corrections counted. Try it in XTDB Play, a web console, or run it with Docker (a tool for packaged software) and connect using tools made for Postgres, a popular database. You write SQL or XTQL, its other query language; queries show current data unless you ask otherwise. It runs on your own premises or through a cloud provider, and is designed around object storage such as Amazon S3.</p>
+<p class="claim-src">From <a href="https://docs.xtdb.com/quickstart/sql-overview.html" title="docs.xtdb.com/quickstart/sql-overview.html" rel="noopener noreferrer">xtdb page: sql overview</a>, <a href="https://xtdb.com/" title="xtdb.com" rel="noopener noreferrer">xtdb home page (2)</a>, <a href="https://docs.xtdb.com/intro/what-is-xtdb.html" title="docs.xtdb.com/intro/what-is-xtdb.html" rel="noopener noreferrer">xtdb page: what is xtdb</a>, <a href="https://docs.xtdb.com/" title="docs.xtdb.com" rel="noopener noreferrer">xtdb home page</a>, <a href="https://docs.xtdb.com/intro/installation-via-docker.html" title="docs.xtdb.com/intro/installation-via-docker.html" rel="noopener noreferrer">xtdb page: installation via docker</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Little history code to write: the maker says automatic versioning helps you avoid audit tables and soft-delete flags, which mark a row as gone without removing it. <span class="claim-src">(<a href="https://docs.xtdb.com/quickstart/sql-overview.html" title="docs.xtdb.com/quickstart/sql-overview.html" rel="noopener noreferrer">xtdb page: sql overview</a>)</span></li>
+<li>Past states without snapshots: a query can be run against the database as it stood earlier, with nothing copied or saved in advance, which the maker suggests for debugging and audits. <span class="claim-src">(<a href="https://docs.xtdb.com/quickstart/sql-overview.html" title="docs.xtdb.com/quickstart/sql-overview.html" rel="noopener noreferrer">xtdb page: sql overview</a>)</span></li>
+<li>Familiar tools: by the maker&#x27;s account, many PostgreSQL clients and drivers connect without trouble and run many useful queries. <span class="claim-src">(<a href="https://docs.xtdb.com/quickstart/sql-overview.html" title="docs.xtdb.com/quickstart/sql-overview.html" rel="noopener noreferrer">xtdb page: sql overview</a>, <a href="https://docs.xtdb.com/drivers.html" title="docs.xtdb.com/drivers.html" rel="noopener noreferrer">xtdb page: drivers</a>)</span></li>
+<li>Flexible records: nested structures need no schema designed up front, and you can use it as a document store, a classic normalized database, or both. <span class="claim-src">(<a href="https://docs.xtdb.com/intro/what-is-xtdb.html" title="docs.xtdb.com/intro/what-is-xtdb.html" rel="noopener noreferrer">xtdb page: what is xtdb</a>)</span></li>
+<li>Storage is separate from computing, and the maker says this design lowers running costs when you keep a lot of history. <span class="claim-src">(<a href="https://docs.xtdb.com/intro/what-is-xtdb.html" title="docs.xtdb.com/intro/what-is-xtdb.html" rel="noopener noreferrer">xtdb page: what is xtdb</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The docs say its design puts a firm ceiling on transaction throughput, meaning how many changes it can process. <span class="claim-src">(<a href="https://docs.xtdb.com/intro/what-is-xtdb.html" title="docs.xtdb.com/intro/what-is-xtdb.html" rel="noopener noreferrer">xtdb page: what is xtdb</a>)</span></li>
+<li>Interactive transactions are ruled out: a program cannot run queries partway through a transaction made of several statements. <span class="claim-src">(<a href="https://docs.xtdb.com/quickstart/sql-overview.html" title="docs.xtdb.com/quickstart/sql-overview.html" rel="noopener noreferrer">xtdb page: sql overview</a>)</span></li>
+<li>It does not imitate PostgreSQL feature by feature. The docs say it differs a good deal in some areas, especially in how tables and schemas are defined. <span class="claim-src">(<a href="https://docs.xtdb.com/drivers.html" title="docs.xtdb.com/drivers.html" rel="noopener noreferrer">xtdb page: drivers</a>)</span></li>
+<li>Every table needs a primary key column named _id, and you supply its value. <span class="claim-src">(<a href="https://docs.xtdb.com/quickstart/sql-overview.html" title="docs.xtdb.com/quickstart/sql-overview.html" rel="noopener noreferrer">xtdb page: sql overview</a>)</span></li>
+<li>Run with Docker, it keeps data only temporarily, inside the container, by default. Keeping it across restarts means attaching a folder that the container&#x27;s non-root user (UID 20000) can write to. <span class="claim-src">(<a href="https://docs.xtdb.com/intro/installation-via-docker.html" title="docs.xtdb.com/intro/installation-via-docker.html" rel="noopener noreferrer">xtdb page: installation via docker</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -50,9 +71,23 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about xtdb; the advisories published on GitHub for xtdb/xtdb, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://xtdb.com/" title="xtdb.com" rel="noopener noreferrer">XTDB home page</a> <span class="claim-src">(read 2026-11-18)</span></li>
+<li><a href="https://docs.xtdb.com/" title="docs.xtdb.com" rel="noopener noreferrer">XTDB home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.xtdb.com/drivers.html" title="docs.xtdb.com/drivers.html" rel="noopener noreferrer">XTDB page: drivers</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.xtdb.com/intro/installation-via-docker.html" title="docs.xtdb.com/intro/installation-via-docker.html" rel="noopener noreferrer">XTDB page: installation via docker</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.xtdb.com/intro/what-is-xtdb.html" title="docs.xtdb.com/intro/what-is-xtdb.html" rel="noopener noreferrer">XTDB page: what is xtdb</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.xtdb.com/quickstart/sql-overview.html" title="docs.xtdb.com/quickstart/sql-overview.html" rel="noopener noreferrer">XTDB page: sql overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://xtdb.com/" title="xtdb.com" rel="noopener noreferrer">XTDB home page (2)</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
 <li><a href="https://github.com/xtdb/xtdb" title="github.com/xtdb/xtdb" rel="noopener noreferrer">GitHub page: xtdb</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>

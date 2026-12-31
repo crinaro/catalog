@@ -21,12 +21,29 @@
 <header class="hero">
 <div class="wrap">
 <h1>Aqua Platform</h1>
-<p class="standfirst">Aqua Security&#x27;s commercial platform, which its pages describe as a cloud native application protection platform.</p>
+<p class="standfirst">Helps teams find risks in cloud applications before release and stop attacks while those applications run.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Aqua aims to show teams which flaws can really be exploited. Its platform ties findings in source code and container images (packaged copies of an application) to what live software is doing. It watches processes, files, network traffic and memory on containers, virtual machines, serverless functions (code a cloud runs on demand) and Kubernetes, the widely used system for running containers. The result is a filtered view of which risks matter. Teams can enforce rules, contain threats and block releases that exceed a risk limit they set.</p>
+<p>Aqua sells it as an online service or an installation you host yourself, for public clouds, company-run sites and disconnected networks. To try it, a team signs up for a live demonstration with one of the maker&#x27;s cloud security specialists.</p>
+<p class="claim-src">From <a href="https://www.aquasec.com/aqua-cloud-native-security-platform/" title="www.aquasec.com/aqua-cloud-native-security-platform" rel="noopener noreferrer">aquasec.com page: aqua cloud native security platform</a>, <a href="https://www.aquasec.com/privacy/" title="www.aquasec.com/privacy" rel="noopener noreferrer">aquasec.com page: privacy</a>, <a href="https://www.aquasec.com/demo" title="www.aquasec.com/demo" rel="noopener noreferrer">aquasec.com page: demo</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Ranks problems by whether flawed code can be reached, by EPSS scores (a public estimate of how likely a flaw is to be attacked) and by signs that attackers are already using it. <span class="claim-src">(<a href="https://www.aquasec.com/aqua-cloud-native-security-platform/" title="www.aquasec.com/aqua-cloud-native-security-platform" rel="noopener noreferrer">aquasec.com page: aqua cloud native security platform</a>)</span></li>
+<li>Blocks unauthorized actions at the core of the operating system (the kernel), without first checking back with its online controller and without killing the container. <span class="claim-src">(<a href="https://www.aquasec.com/demo" title="www.aquasec.com/demo" rel="noopener noreferrer">aquasec.com page: demo</a>, <a href="https://www.aquasec.com/aqua-cloud-native-security-platform/" title="www.aquasec.com/aqua-cloud-native-security-platform" rel="noopener noreferrer">aquasec.com page: aqua cloud native security platform</a>)</span></li>
+<li>Can shield a vulnerable component from attack without waiting for a patch or a developer fix, with no change to the image or code. <span class="claim-src">(<a href="https://www.aquasec.com/aqua-cloud-native-security-platform/" title="www.aquasec.com/aqua-cloud-native-security-platform" rel="noopener noreferrer">aquasec.com page: aqua cloud native security platform</a>)</span></li>
+<li>When a workload is compromised, it keeps evidence from memory before shutdown so teams can reconstruct how the attack unfolded. <span class="claim-src">(<a href="https://www.aquasec.com/aqua-cloud-native-security-platform/" title="www.aquasec.com/aqua-cloud-native-security-platform" rel="noopener noreferrer">aquasec.com page: aqua cloud native security platform</a>)</span></li>
+<li>Shows the state of your cloud workloads right away with nothing installed on them, and flags risky or unapproved use of AI. <span class="claim-src">(<a href="https://www.aquasec.com/aqua-cloud-native-security-platform/" title="www.aquasec.com/aqua-cloud-native-security-platform" rel="noopener noreferrer">aquasec.com page: aqua cloud native security platform</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Aqua&#x27;s privacy policy says its services, the platform among them, are designed for businesses rather than individual people. <span class="claim-src">(<a href="https://www.aquasec.com/privacy/" title="www.aquasec.com/privacy" rel="noopener noreferrer">aquasec.com page: privacy</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -34,7 +51,8 @@
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://www.aquasec.com/products/aqua-saas/" title="www.aquasec.com/products/aqua-saas, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://www.aquasec.com/products/aqua-saas/" title="www.aquasec.com/products/aqua-saas, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
@@ -42,23 +60,39 @@
 <h2 id="data-and-compliance">Data and compliance</h2>
 <div class="compliance">
 <ul>
-<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
-<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>; default retention and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
-<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
-<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-02-16.</li>
+<li><strong>Compliance</strong>: SOC 2 Type II (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27001:2022 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27701:2019 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 42001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); FedRAMP (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); GDPR (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-02-16: <a href="https://www.aquasec.com/trust/compliance/" rel="noopener noreferrer">trust page, www.aquasec.com</a>.</li>
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Aqua Security, notice</strong>, April 1, 2026. Aqua&#x27;s notice, updated April 1, 2026, says stolen credentials were used on March 19 to publish tampered Trivy releases and related GitHub Actions. It says the tampered versions were built to steal secrets, and tells open source users who may have run one to replace every secret it could reach. It says further malicious Docker images appeared on March 22, and internal repositories were made public. Aqua says it sees no sign that its commercial products were affected. <span class="claim-src">(<a href="https://www.aquasec.com/blog/trivy-supply-chain-attack-what-you-need-to-know" rel="noopener noreferrer">aquasec.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Aqua Security; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.aquasec.com/privacy/" title="www.aquasec.com/privacy" rel="noopener noreferrer">aquasec.com page: privacy</a> <span class="claim-src">(read 2026-11-18)</span></li>
+<li><a href="https://www.aquasec.com/aqua-cloud-native-security-platform/" title="www.aquasec.com/aqua-cloud-native-security-platform" rel="noopener noreferrer">aquasec.com page: aqua cloud native security platform</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.aquasec.com/demo" title="www.aquasec.com/demo" rel="noopener noreferrer">aquasec.com page: demo</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://www.aquasec.com/privacy/" title="www.aquasec.com/privacy" rel="noopener noreferrer">aquasec.com page: privacy</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
+<li><a href="https://www.aquasec.com/products/aqua-saas/" title="www.aquasec.com/products/aqua-saas" rel="noopener noreferrer">aquasec.com page: aqua saas</a> <span class="claim-src">(read 2026-12-31)</span></li>
 <li><a href="https://www.aquasec.com/products/trivy/" title="www.aquasec.com/products/trivy" rel="noopener noreferrer">aquasec.com page: trivy</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-11-18 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-61" data-claim="pl-61">Aqua Security&#x27;s privacy policy says the policy does not cover its practices for people using the Aqua Platform at a customer&#x27;s direction. <span class="claim-src">(<a href="https://www.aquasec.com/privacy/" rel="noopener noreferrer">www.aquasec.com page</a>, read 2026-11-18)</span></li>
+<li class="claim" id="c-wr-32" data-claim="wr-32">Aqua offers the platform as software it hosts, including in Europe. <span class="claim-src">(<a href="https://www.aquasec.com/products/aqua-saas/" rel="noopener noreferrer">www.aquasec.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

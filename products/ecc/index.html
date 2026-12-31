@@ -21,19 +21,42 @@
 <header class="hero">
 <div class="wrap">
 <h1>ECC</h1>
-<p class="standfirst">An open-source toolkit of skills, agents, hooks and security scanning for coding agents, which installs as a native plugin in harnesses like Claude Code and Codex or runs as a hosted GitHub App for repository analysis.</p>
+<p class="standfirst">Adds a set working method to an AI coding agent, so it plans, tests and reviews its work.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-14; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>An AI coding agent can write code; ECC is an open-source toolkit under the MIT license that gives it a shared routine: plan first, test changes, review its own work and keep what it learns. It is a large bundle of ready-made parts, including 72 agents (specialized helpers), 329 skills (reusable instructions), memory, rules and a scanner called AgentShield. It works most fully with Claude Code, has plugin routes for Codex and Qoder, and offers more limited adapters for tools such as Cursor, Gemini, Zed and GitHub Copilot.</p>
+<p>To start, you need Node.js 18 or newer and run a guided setup command; the Claude Code plugin also needs Git and Claude Code 2.1 or newer. The toolkit itself stays free. A hosted GitHub App called ECC Pro is the paid option for repositories that are not public. Sponsors and paying subscribers fund the work, and the pages say a single maintainer ships updates weekly.</p>
+<p class="claim-src">From <a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>A repeatable cycle: plan, test, build, review, verify, remember and improve, set up once rather than spelled out in every prompt. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>)</span></li>
+<li>A second look: the agent checks its own output starting from a clean context, and approaches that keep working are turned into reusable skills and workflows. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>)</span></li>
+<li>Configuration checks: AgentShield looks for exposed credentials, risky instructions, broad permissions and dangerous hook settings, and each finding can be examined. <span class="claim-src">(<a href="https://ecc.tools/security" title="ecc.tools/security" rel="noopener noreferrer">ecc.tools page: security</a>)</span></li>
+<li>Setup looks before it acts: for Claude Code, the wizard lists what is already installed before changing anything, and running it again updates ECC or changes where it applies. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Features differ by tool: the adapters outside Claude Code, Codex and Qoder are limited, and the maker says to check its support table before assuming they match. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>)</span></li>
+<li>Use one install method for each agent; stacking a manual install on top of the plugin is warned against. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>)</span></li>
+<li>Claude Code plugins cannot ship rule files, so you copy the rule packs you want by hand. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>)</span></li>
+<li>Free hosted analysis covers public repositories, with 10 runs a month of up to 200 commits each; other repositories start at $19 per seat a month. <span class="claim-src">(<a href="https://ecc.tools/pricing" title="ecc.tools/pricing" rel="noopener noreferrer">ecc.tools page: pricing</a>, <a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>)</span></li>
+<li>The hosted app sends commit data to Anthropic&#x27;s Claude for processing. The maker says code samples are handled in memory and not stored for good. <span class="claim-src">(<a href="https://ecc.tools/privacy" title="ecc.tools/privacy" rel="noopener noreferrer">ecc.tools page: privacy</a>)</span></li>
+<li>Pinning a version number does not check the code; the maker advises reviewing the release before running it. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-author">Skills and specs</a> (main layer), <a class="src" href="../../views/by-layer/#l-publish-and-deliver">Distribution to teams</a>, <a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a></td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span>, <span class="form-word" title="from our list of products; no page was read for this form">plugin or content pack</span>, <span class="form-word" title="from our list of products; no page was read for this form">hosted service</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a>, <a class="form-word" href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +70,37 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>GitHub, CVE-2026-160584</strong>, December 27, 2026. The advisory says an attacker could execute arbitrary shell commands on the host through crafted MCP server names in prompt-injection scenarios that trigger a reconnect call. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-rj6q-m6g7-ph9q" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about affaan-m; the advisories published on GitHub for affaan-m/ECC, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://ecc.tools/pricing" title="ecc.tools/pricing" rel="noopener noreferrer">ecc.tools page: pricing</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://ecc.tools/privacy" title="ecc.tools/privacy" rel="noopener noreferrer">ecc.tools page: privacy</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://ecc.tools/security" title="ecc.tools/security" rel="noopener noreferrer">ecc.tools page: security</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/affaan-m/ECC" title="github.com/affaan-m/ECC" rel="noopener noreferrer">GitHub page: ECC</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-6" data-claim="wr-6">A one-line npx command sets it up without cloning. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-7" data-claim="wr-7">ECC Pro is a hosted GitHub App for repositories an account keeps closed to the public. <span class="claim-src">(<a href="https://github.com/affaan-m/ECC" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

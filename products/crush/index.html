@@ -21,19 +21,40 @@
 <header class="hero">
 <div class="wrap">
 <h1>crush</h1>
-<p class="standfirst">A coding agent for the terminal from Charm.</p>
+<p class="standfirst">A coding assistant that lives in your terminal and runs on the AI model you choose.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-10-22; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Crush, from Charm, is a coding agent: you type a request in ordinary language, and it reads your project, edits files and runs commands to carry it out. Charm pitches it as a terminal assistant that connects your own tools and code to whichever model you pick. You install it with a package manager such as Homebrew or npm. On first start you choose a model: from Hyper, the paid model service Charm runs, or from a provider such as Anthropic, OpenAI or Gemini using your key. A model on your own computer is added through its settings.</p>
+<p>By default it asks before it changes files or runs most commands, though you can approve tools ahead of time or switch the prompts off. A project can hold several separate sessions. Editors such as Zed and the JetBrains IDEs can also use it as their agent. It installs on macOS, Linux, Windows, several BSD systems and Android, where releases cover 64-bit Arm (arm64) devices only. The code is published under the FSL-1.1-MIT license.</p>
+<p class="claim-src">From <a href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush" rel="noopener noreferrer">GitHub page: crush</a>, <a href="https://crush.charm.land/getting-started" title="crush.charm.land/getting-started" rel="noopener noreferrer">crush page: getting started</a>, <a href="https://crush.charm.land/installation" title="crush.charm.land/installation" rel="noopener noreferrer">crush page: installation</a>, <a href="https://crush.charm.land/providers/local" title="crush.charm.land/providers/local" rel="noopener noreferrer">crush page: local</a>, <a href="https://crush.charm.land/configuration/permissions" title="crush.charm.land/configuration/permissions" rel="noopener noreferrer">crush page: permissions</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Freedom to change models: you can switch in the middle of a session and keep the conversation so far. <span class="claim-src">(<a href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush" rel="noopener noreferrer">GitHub page: crush</a>)</span></li>
+<li>Help with local models: add Ollama, LM Studio, llama.cpp or another supported server to its settings, and it can fill in the model list for you. <span class="claim-src">(<a href="https://crush.charm.land/providers/local" title="crush.charm.land/providers/local" rel="noopener noreferrer">crush page: local</a>)</span></li>
+<li>Extra context on your code: it draws on language servers, the same helpers editors use to understand a project. <span class="claim-src">(<a href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush" rel="noopener noreferrer">GitHub page: crush</a>)</span></li>
+<li>Room to extend: outside tools connect through MCP, and tool permissions can be allowed or denied one at a time. <span class="claim-src">(<a href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush" rel="noopener noreferrer">GitHub page: crush</a>, <a href="https://crush.charm.land/configuration/permissions" title="crush.charm.land/configuration/permissions" rel="noopener noreferrer">crush page: permissions</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The docs say its check on which commands run without asking is there to prevent accidents and will not hold back malicious code. For a repository you do not trust, they advise a container or virtual machine. <span class="claim-src">(<a href="https://crush.charm.land/configuration/permissions" title="crush.charm.land/configuration/permissions" rel="noopener noreferrer">crush page: permissions</a>)</span></li>
+<li>You have to line up a model yourself: Charm sells Hyper by subscription or prepaid, other online providers ask for your API key, or you can run one locally. <span class="claim-src">(<a href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush" rel="noopener noreferrer">GitHub page: crush</a>)</span></li>
+<li>Letting outside tools push events into a session is still marked experimental and is off until you enable it. <span class="claim-src">(<a href="https://crush.charm.land/integrations/channels" title="crush.charm.land/integrations/channels" rel="noopener noreferrer">crush page: channels</a>)</span></li>
+<li>It records usage metrics by default, tied to a hashed device ID, and if you use Hyper they may also be linked to that account. The docs say prompts and replies are not collected, and you can turn metrics off. <span class="claim-src">(<a href="https://crush.charm.land/advanced/metrics" title="crush.charm.land/advanced/metrics" rel="noopener noreferrer">crush page: metrics</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-interface">Coding agents and assistants</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">command-line tool</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
 </table>
 </div>
 
@@ -47,10 +68,33 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about charmbracelet; the advisories published on GitHub for charmbracelet/crush, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush" rel="noopener noreferrer">GitHub page: crush</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://crush.charm.land/advanced/metrics" title="crush.charm.land/advanced/metrics" rel="noopener noreferrer">crush page: metrics</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://crush.charm.land/configuration/permissions" title="crush.charm.land/configuration/permissions" rel="noopener noreferrer">crush page: permissions</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://crush.charm.land/getting-started" title="crush.charm.land/getting-started" rel="noopener noreferrer">crush page: getting started</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://crush.charm.land/installation" title="crush.charm.land/installation" rel="noopener noreferrer">crush page: installation</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://crush.charm.land/integrations/channels" title="crush.charm.land/integrations/channels" rel="noopener noreferrer">crush page: channels</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://crush.charm.land/providers/local" title="crush.charm.land/providers/local" rel="noopener noreferrer">crush page: local</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/charmbracelet/crush" title="github.com/charmbracelet/crush" rel="noopener noreferrer">GitHub page: crush</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-64" data-claim="wr-64">The maker supports it in terminals on macOS, Linux and other systems. <span class="claim-src">(<a href="https://github.com/charmbracelet/crush" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-wr-65" data-claim="wr-65">Local models are among the choices. <span class="claim-src">(<a href="https://github.com/charmbracelet/crush" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

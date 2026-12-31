@@ -21,12 +21,32 @@
 <header class="hero">
 <div class="wrap">
 <h1>OAuth2 Proxy</h1>
-<p class="standfirst">An MIT-licensed reverse proxy written in Go that requires a sign-in through an OAuth2 or OpenID Connect identity provider before a request reaches the app behind it.</p>
+<p class="standfirst">Adds a sign-in step in front of a web application, using an outside login service.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Open-source software under the MIT license that you run yourself, maintained by a community of volunteers. It is a Sandbox project of the Cloud Native Computing Foundation. It works as a reverse proxy, a go-between that receives requests before your app does, and sends people to sign in elsewhere. It can cover several applications at once.</p>
+<p>The login services, called providers, include Google, Microsoft Entra ID, GitHub, login.gov and any that follow OIDC, a common sign-in standard. To start, install a ready-built program or a Docker container image, or use the Helm manifest for Kubernetes. Then register an application with your chosen provider and set the proxy up through a file, command options or environment variables. Once running, it can pass user details to your application in HTTP headers.</p>
+<p class="claim-src">From <a href="https://github.com/oauth2-proxy/oauth2-proxy" title="github.com/oauth2-proxy/oauth2-proxy" rel="noopener noreferrer">GitHub page: oauth2-proxy</a>, <a href="https://oauth2-proxy.github.io/oauth2-proxy/" title="oauth2-proxy.github.io/oauth2-proxy" rel="noopener noreferrer">oauth2-proxy page: oauth2 proxy</a>, <a href="https://oauth2-proxy.github.io/oauth2-proxy/installation" title="oauth2-proxy.github.io/oauth2-proxy/installation" rel="noopener noreferrer">oauth2-proxy page: installation</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It has purpose-built support for several well-known providers, plus a general OIDC connector for others. <span class="claim-src">(<a href="https://github.com/oauth2-proxy/oauth2-proxy" title="github.com/oauth2-proxy/oauth2-proxy" rel="noopener noreferrer">GitHub page: oauth2-proxy</a>)</span></li>
+<li>Some providers supply extra details such as usernames and groups, which your application can receive. <span class="claim-src">(<a href="https://github.com/oauth2-proxy/oauth2-proxy" title="github.com/oauth2-proxy/oauth2-proxy" rel="noopener noreferrer">GitHub page: oauth2-proxy</a>)</span></li>
+<li>Access can be limited to members of chosen groups. <span class="claim-src">(<a href="https://oauth2-proxy.github.io/oauth2-proxy/configuration/overview" title="oauth2-proxy.github.io/oauth2-proxy/configuration/overview" rel="noopener noreferrer">oauth2-proxy page: configuration overview</a>)</span></li>
+<li>Ready-built programs and container images cover many processor types, including ARM64 and less common ones. <span class="claim-src">(<a href="https://github.com/oauth2-proxy/oauth2-proxy" title="github.com/oauth2-proxy/oauth2-proxy" rel="noopener noreferrer">GitHub page: oauth2-proxy</a>, <a href="https://oauth2-proxy.github.io/oauth2-proxy/installation" title="oauth2-proxy.github.io/oauth2-proxy/installation" rel="noopener noreferrer">oauth2-proxy page: installation</a>)</span></li>
+<li>Each release since version 3.0.0 comes with checksums, so you can confirm that a download is intact. <span class="claim-src">(<a href="https://oauth2-proxy.github.io/oauth2-proxy/installation" title="oauth2-proxy.github.io/oauth2-proxy/installation" rel="noopener noreferrer">oauth2-proxy page: installation</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Unless you set which proxies in front of it to accept, it currently accepts all addresses, so someone reaching it directly may be able to fake forwarded headers. <span class="claim-src">(<a href="https://oauth2-proxy.github.io/oauth2-proxy/configuration/overview" title="oauth2-proxy.github.io/oauth2-proxy/configuration/overview" rel="noopener noreferrer">oauth2-proxy page: configuration overview</a>)</span></li>
+<li>With Microsoft Entra ID, a user in more than 200 groups signs in with no groups at all unless the right permission is configured. <span class="claim-src">(<a href="https://oauth2-proxy.github.io/oauth2-proxy/configuration/providers/ms_entra_id" title="oauth2-proxy.github.io/oauth2-proxy/configuration/providers/ms_entra_id" rel="noopener noreferrer">oauth2-proxy page: ms entra id</a>)</span></li>
+<li>Automatic refresh of the sign-in cookie is supported by only some providers. <span class="claim-src">(<a href="https://oauth2-proxy.github.io/oauth2-proxy/configuration/overview" title="oauth2-proxy.github.io/oauth2-proxy/configuration/overview" rel="noopener noreferrer">oauth2-proxy page: configuration overview</a>)</span></li>
+<li>It is run by volunteers, who say changes may take longer to be merged. <span class="claim-src">(<a href="https://github.com/oauth2-proxy/oauth2-proxy" title="github.com/oauth2-proxy/oauth2-proxy" rel="noopener noreferrer">GitHub page: oauth2-proxy</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -50,10 +70,28 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>oauth2-proxy, GHSA-63jm-59jj-478j</strong>, October 1, 2026. The advisory says an unauthenticated attacker could reach protected resources when path-based exemptions are configured and a downstream component interprets the request path differently. oauth2-proxy rates it Critical and lists &gt; v7.15.4 as patched. <span class="claim-src">(<a href="https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>oauth2-proxy, GHSA-wr5q-7wxw-x568</strong>, October 1, 2026. The advisory says an unauthenticated remote attacker could spoof a client-IP header to skip authentication on protected routes when IP-based exemptions and reverse-proxy mode are enabled. oauth2-proxy rates it Critical and lists &gt; v7.15.4 as patched. <span class="claim-src">(<a href="https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-wr5q-7wxw-x568" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>oauth2-proxy, CVE-2026-40575</strong>, April 14, 2026. The advisory says an attacker could skip authentication and reach guarded application paths when reverse-proxy mode is enabled and any skip-auth route rule is defined. oauth2-proxy rates it Critical and lists &gt; 7.15.1 as patched. <span class="claim-src">(<a href="https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-7x63-xv5r-3p2x" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/oauth2-proxy/oauth2-proxy/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about oauth2-proxy; the advisories published on GitHub for oauth2-proxy/oauth2-proxy, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. Did not open for us: access.redhat.com. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://oauth2-proxy.github.io/oauth2-proxy/installation" title="oauth2-proxy.github.io/oauth2-proxy/installation" rel="noopener noreferrer">OAuth2 Proxy page: installation</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://github.com/oauth2-proxy/oauth2-proxy" title="github.com/oauth2-proxy/oauth2-proxy" rel="noopener noreferrer">GitHub page: oauth2-proxy</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/oauth2-proxy/oauth2-proxy" title="github.com/oauth2-proxy/oauth2-proxy" rel="noopener noreferrer">GitHub page: oauth2-proxy</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://oauth2-proxy.github.io/oauth2-proxy/" title="oauth2-proxy.github.io/oauth2-proxy" rel="noopener noreferrer">OAuth2 Proxy page: oauth2 proxy</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://oauth2-proxy.github.io/oauth2-proxy/configuration/overview" title="oauth2-proxy.github.io/oauth2-proxy/configuration/overview" rel="noopener noreferrer">OAuth2 Proxy page: configuration overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://oauth2-proxy.github.io/oauth2-proxy/configuration/providers/ms_entra_id" title="oauth2-proxy.github.io/oauth2-proxy/configuration/providers/ms_entra_id" rel="noopener noreferrer">OAuth2 Proxy page: ms entra id</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://oauth2-proxy.github.io/oauth2-proxy/installation" title="oauth2-proxy.github.io/oauth2-proxy/installation" rel="noopener noreferrer">OAuth2 Proxy page: installation</a> <span class="claim-src">(read 2026-11-18, 2026-12-30)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
 <p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>

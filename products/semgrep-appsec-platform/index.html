@@ -21,12 +21,34 @@
 <header class="hero">
 <div class="wrap">
 <h1>Semgrep AppSec Platform</h1>
-<p class="standfirst">Semgrep&#x27;s platform, which the project&#x27;s README recommends for security use of the open-source tool: it describes a visual interface, a demo project and triage workflows, and says to register on semgrep.dev.</p>
+<p class="standfirst">Scans a company&#x27;s code for security weaknesses and helps its teams deal with what turns up.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the vendor&#x27;s documentation, as of 2026-11-18; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>A web application hosted by Semgrep, with free and paid tiers, for running code scanning across an organization: your own code, the outside libraries it uses and secrets such as passwords left in files. At its core is Semgrep&#x27;s open-source analysis engine, also offered on its own as Community Edition. To start, you pick where your code is versioned, add the project and follow the setup steps; it then scans after every pull request (proposed code change).</p>
+<p>It can also run from the command line, in build pipelines and in VS Code or JetBrains editors, with checks on pull requests in GitHub, GitLab, Bitbucket and Azure. Scanning happens on your computer or build machine, and code is not uploaded by default. The maker says its paid products are designed for teams that protect applications.</p>
+<p class="claim-src">From <a href="https://github.com/semgrep/semgrep" title="github.com/semgrep/semgrep" rel="noopener noreferrer">GitHub page: semgrep</a>, <a href="https://docs.semgrep.dev/faq/overview" title="docs.semgrep.dev/faq/overview" rel="noopener noreferrer">docs.semgrep.dev page: faq overview</a>, <a href="https://semgrep.dev/" title="semgrep.dev" rel="noopener noreferrer">semgrep.dev home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Adds analysis that follows problems across files and functions, which the maker says cuts false alarms by 25% and raises real findings by 250%. <span class="claim-src">(<a href="https://github.com/semgrep/semgrep" title="github.com/semgrep/semgrep" rel="noopener noreferrer">GitHub page: semgrep</a>)</span></li>
+<li>An AI assistant adds step-by-step fix advice, which the maker says people find actionable more than 80% of the time. <span class="claim-src">(<a href="https://github.com/semgrep/semgrep" title="github.com/semgrep/semgrep" rel="noopener noreferrer">GitHub page: semgrep</a>)</span></li>
+<li>Semgrep&#x27;s own security researchers write and look after its advanced rules. <span class="claim-src">(<a href="https://github.com/semgrep/semgrep" title="github.com/semgrep/semgrep" rel="noopener noreferrer">GitHub page: semgrep</a>)</span></li>
+<li>Teams control where, when and how findings reach developers, for instance in an editor or a pull request comment. <span class="claim-src">(<a href="https://github.com/semgrep/semgrep" title="github.com/semgrep/semgrep" rel="noopener noreferrer">GitHub page: semgrep</a>)</span></li>
+<li>The maker says its AI learns your code to drop false alarms and rank reachable flaws, with 95% of security staff agreeing across more than 6 million findings. <span class="claim-src">(<a href="https://semgrep.dev/" title="semgrep.dev" rel="noopener noreferrer">semgrep.dev home page</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Help through Semgrep&#x27;s community Slack is open to all plans, including the free one; email support with committed response times is for paid plans. <span class="claim-src">(<a href="https://docs.semgrep.dev/faq/overview" title="docs.semgrep.dev/faq/overview" rel="noopener noreferrer">docs.semgrep.dev page: faq overview</a>)</span></li>
+<li>Rules maintained by Semgrep may be used only inside your business and not resold without permission. <span class="claim-src">(<a href="https://docs.semgrep.dev/faq/overview" title="docs.semgrep.dev/faq/overview" rel="noopener noreferrer">docs.semgrep.dev page: faq overview</a>)</span></li>
+<li>A service that charges for code scanning using Semgrep&#x27;s rules must buy a license. <span class="claim-src">(<a href="https://docs.semgrep.dev/faq/overview" title="docs.semgrep.dev/faq/overview" rel="noopener noreferrer">docs.semgrep.dev page: faq overview</a>)</span></li>
+<li>By default it reports usage metrics if rules are pulled from Semgrep&#x27;s registry or someone has signed in. <span class="claim-src">(<a href="https://docs.semgrep.dev/metrics" title="docs.semgrep.dev/metrics" rel="noopener noreferrer">docs.semgrep.dev page: metrics</a>)</span></li>
+<li>The Free tier is capped at 10 contributors and 10 non-public repositories. <span class="claim-src">(<a href="https://docs.semgrep.dev/faq/overview" title="docs.semgrep.dev/faq/overview" rel="noopener noreferrer">docs.semgrep.dev page: faq overview</a>)</span></li>
+<li>Once you sign in and scan with its CI command, details of scans, findings and dependencies go to Semgrep, though source code does not. Some features, among them Managed Scans and Multimodal, do need access to your code. <span class="claim-src">(<a href="https://docs.semgrep.dev/faq/overview" title="docs.semgrep.dev/faq/overview" rel="noopener noreferrer">docs.semgrep.dev page: faq overview</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
@@ -35,7 +57,7 @@
 <tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
 <tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">hosted or cloud agent</span></td></tr>
-<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><span title="Where the vendor&#x27;s pages say the product runs: no recorded vendor sentence says">Not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://semgrep.dev/products/semgrep-appsec-platform" title="semgrep.dev/products/semgrep-appsec-platform, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
 <tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
@@ -50,16 +72,30 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Semgrep; the advisories published on GitHub for semgrep/semgrep, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
+<li><a href="https://docs.semgrep.dev/faq/overview" title="docs.semgrep.dev/faq/overview" rel="noopener noreferrer">docs.semgrep.dev page: faq overview</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.semgrep.dev/metrics" title="docs.semgrep.dev/metrics" rel="noopener noreferrer">docs.semgrep.dev page: metrics</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/semgrep/semgrep" title="github.com/semgrep/semgrep" rel="noopener noreferrer">GitHub page: semgrep</a> <span class="claim-src">(read 2026-12-30)</span></li>
 <li><a href="https://github.com/semgrep/semgrep/blob/cd3b439c36f43a299dffcd1e7544f6ce7ebb03cc/README.md" title="github.com/semgrep/semgrep/blob/cd3b439c36f43a299dffcd1e7544f6ce7ebb03cc/README.md" rel="noopener noreferrer">GitHub page: semgrep, README</a> <span class="claim-src">(read 2026-11-18)</span></li>
-<li><a href="https://semgrep.dev/" title="semgrep.dev" rel="noopener noreferrer">semgrep.dev home page</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://semgrep.dev/" title="semgrep.dev" rel="noopener noreferrer">semgrep.dev home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://semgrep.dev/products/semgrep-appsec-platform" title="semgrep.dev/products/semgrep-appsec-platform" rel="noopener noreferrer">semgrep.dev page: semgrep appsec platform</a> <span class="claim-src">(read 2026-12-31)</span></li>
 </ul>
 <details class="readings" id="readings"><summary>The readings behind this page</summary>
-<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-11-18; confirm on the vendor&#x27;s page.</p>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of the dates shown on each line (2026-11-18 to 2026-12-31); confirm on the vendor&#x27;s page.</p>
 <p class="eyebrow">About the product</p>
 <ul>
 <li class="claim" id="c-pl-62" data-claim="pl-62">Semgrep&#x27;s README describes the Semgrep AppSec Platform as a way to run and scale static, dependency and secrets scans across a whole organization. <span class="claim-src">(<a href="https://github.com/semgrep/semgrep/blob/cd3b439c36f43a299dffcd1e7544f6ce7ebb03cc/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-11-18)</span></li>
+<li class="claim" id="c-wr-289" data-claim="wr-289">Some workflows run in Semgrep&#x27;s cloud or your pipeline. <span class="claim-src">(<a href="https://semgrep.dev/products/semgrep-appsec-platform" rel="noopener noreferrer">semgrep.dev page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
 <div class="foot">

@@ -21,19 +21,43 @@
 <header class="hero">
 <div class="wrap">
 <h1>Latitude</h1>
-<p class="standfirst">An MIT-licensed platform that captures telemetry from production agents, groups failures by semantic search and clustering, and tracks them as signals.</p>
+<p class="standfirst">Records what a live AI agent does, finds where it fails and groups repeat failures into issues a team can track.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the pages we read, as of 2026-11-11; reasoned from those pages, not observed running.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Latitude is an open source platform, under the MIT license, for improving AI agents that are in production. Agent failures are hard to foresee. Logs show single events, while teams need to know which problems recur, who was hit and whether a fix held. It begins by collecting telemetry: each interaction becomes a trace, a record of steps such as model calls, tool calls and document lookups.</p>
+<p>Recurring failures become signals with example traces and counts of affected users. Monitors raise incidents and alert you by Slack, email or inside the app. To start, add its telemetry package to your agent (TypeScript, Python or any OpenTelemetry runtime, a common tracing standard) and send first traces. Use the managed Latitude Cloud, or host it free on one machine or a cluster. An MCP server lets coding agents read and manage your workspace.</p>
+<p class="claim-src">From <a href="https://docs.latitude.so" title="docs.latitude.so" rel="noopener noreferrer">docs.latitude.so home page</a>, <a href="https://github.com/latitude-dev/latitude-llm" title="github.com/latitude-dev/latitude-llm" rel="noopener noreferrer">GitHub page: latitude-llm</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Searches production traces by meaning, exact wording or metadata, narrowing a broad question to real examples. <span class="claim-src">(<a href="https://docs.latitude.so" title="docs.latitude.so" rel="noopener noreferrer">docs.latitude.so home page</a>)</span></li>
+<li>Clusters sessions into the topics users actually raise, with trends, so patterns show up without a query. <span class="claim-src">(<a href="https://docs.latitude.so" title="docs.latitude.so" rel="noopener noreferrer">docs.latitude.so home page</a>)</span></li>
+<li>Failures become live evaluations and test cases, to catch a returning problem or check a change before the next release. <span class="claim-src">(<a href="https://docs.latitude.so" title="docs.latitude.so" rel="noopener noreferrer">docs.latitude.so home page</a>)</span></li>
+<li>Experiments put slices of traffic side by side, for instance two releases or two models. <span class="claim-src">(<a href="https://docs.latitude.so" title="docs.latitude.so" rel="noopener noreferrer">docs.latitude.so home page</a>)</span></li>
+<li>A dedicated package captures whole Claude Code sessions as traces. <span class="claim-src">(<a href="https://github.com/latitude-dev/latitude-llm" title="github.com/latitude-dev/latitude-llm" rel="noopener noreferrer">GitHub page: latitude-llm</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Redaction (masking of sensitive values) applies only to data received after you turn it on, and masked values cannot be restored. <span class="claim-src">(<a href="https://docs.latitude.so/security/pii-redaction" title="docs.latitude.so/security/pii-redaction" rel="noopener noreferrer">docs.latitude.so page: pii redaction</a>)</span></li>
+<li>Automatic masking does not detect names, street addresses, birth dates, or health and insurance identifiers. <span class="claim-src">(<a href="https://docs.latitude.so/security/pii-redaction" title="docs.latitude.so/security/pii-redaction" rel="noopener noreferrer">docs.latitude.so page: pii redaction</a>)</span></li>
+<li>Numbers in JSON data are never scanned, so a card number sent as a number is stored unchanged. <span class="claim-src">(<a href="https://docs.latitude.so/security/pii-redaction" title="docs.latitude.so/security/pii-redaction" rel="noopener noreferrer">docs.latitude.so page: pii redaction</a>)</span></li>
+<li>Masking of IP addresses is off by default. <span class="claim-src">(<a href="https://docs.latitude.so/security/pii-redaction" title="docs.latitude.so/security/pii-redaction" rel="noopener noreferrer">docs.latitude.so page: pii redaction</a>)</span></li>
+<li>The maker asks customers not to send regulated or highly sensitive data they do not need to, and to add their own masking rules. <span class="claim-src">(<a href="https://docs.latitude.so/security/pii-redaction" title="docs.latitude.so/security/pii-redaction" rel="noopener noreferrer">docs.latitude.so page: pii redaction</a>)</span></li>
+<li>Keeping data in Frankfurt, Germany is a boundary that covers only the hosted service and its managed model calls. <span class="claim-src">(<a href="https://docs.latitude.so/security/data-protection" title="docs.latitude.so/security/data-protection" rel="noopener noreferrer">docs.latitude.so page: data protection</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from our list of products; no page was read for this form">server you run</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/latitude-dev/latitude-llm" title="github.com/latitude-dev/latitude-llm, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/latitude-dev/latitude-llm" title="github.com/latitude-dev/latitude-llm, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/latitude-dev/latitude-llm" title="github.com/latitude-dev/latitude-llm, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +71,34 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>latitude-dev, GHSA-3jwr-fh8p-v85j</strong>, October 8, 2026. The advisory says any low-privileged organization member could remove all admins through either the web app or the public API. latitude-dev rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/latitude-dev/latitude-llm/security/advisories/GHSA-3jwr-fh8p-v85j" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>latitude-dev, GHSA-cc29-29hq-cgc8</strong>, September 17, 2026. The advisory says any non-admin member could become a full organization admin through the public API member invitation endpoint when they invite and accept an elevated role. latitude-dev rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/latitude-dev/latitude-llm/security/advisories/GHSA-cc29-29hq-cgc8" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/latitude-dev/latitude-llm/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about latitude-dev; the advisories published on GitHub for latitude-dev/latitude-llm, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/latitude-dev/latitude-llm" title="github.com/latitude-dev/latitude-llm" rel="noopener noreferrer">GitHub page: latitude-llm</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://docs.latitude.so" title="docs.latitude.so" rel="noopener noreferrer">Latitude home page</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.latitude.so/security/data-protection" title="docs.latitude.so/security/data-protection" rel="noopener noreferrer">Latitude page: data protection</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://docs.latitude.so/security/pii-redaction" title="docs.latitude.so/security/pii-redaction" rel="noopener noreferrer">Latitude page: pii redaction</a> <span class="claim-src">(read 2026-12-30)</span></li>
+<li><a href="https://github.com/latitude-dev/latitude-llm" title="github.com/latitude-dev/latitude-llm" rel="noopener noreferrer">GitHub page: latitude-llm</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-195" data-claim="wr-195">It can be self-hosted with Docker Compose or Kubernetes. <span class="claim-src">(<a href="https://github.com/latitude-dev/latitude-llm" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

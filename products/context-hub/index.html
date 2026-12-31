@@ -21,19 +21,39 @@
 <header class="hero">
 <div class="wrap">
 <h1>context-hub</h1>
-<p class="standfirst">A curated set of reference documentation for third-party SDKs and APIs, reached through a CLI or an MCP server, with documents curated by pull request and an annotation and feedback loop its README describes.</p>
+<p class="standfirst">Supplies coding agents with curated API documentation, so they rely less on memory when writing code.</p>
 </div>
 </header>
 <div class="note-wrap">
-<p class="claim-src">The description at the top of this page is ours, from the project&#x27;s README, as of 2026-09-09.</p>
-<p class="written">Rendered 2026-12-30</p>
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>Coding agents can invent programming interfaces that do not exist and forget what they learned in a session. Context Hub offers them versioned documentation, kept as open text files in a GitHub repository that anyone can inspect. It is a command-line tool called chub, meant to be run by your coding agent, not by you.</p>
+<p>You install it with npm, a JavaScript package manager. Then you tell the agent to use it, by prompt or with a skill (a saved instruction file); the agent searches, fetches the page for your programming language and writes code from it. API providers, framework makers and users can add documentation by proposing changes to the repository. The project is open source under the MIT license.</p>
+<p class="claim-src">From <a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The text your agent reads is open to your inspection, and you can send corrections. <span class="claim-src">(<a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a>)</span></li>
+<li>An agent can fetch only the reference files it needs, which saves tokens (the chunks of text a model processes). <span class="claim-src">(<a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a>)</span></li>
+<li>Agents can save notes on a document that persist across sessions, so a workaround is not rediscovered. <span class="claim-src">(<a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a>)</span></li>
+<li>Up or down ratings go to the people who maintain the docs, who use them to improve the content. <span class="claim-src">(<a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It needs Node.js, a JavaScript runtime, version 18 or newer. <span class="claim-src">(<a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a>)</span></li>
+<li>Saved notes are left out of later fetches unless asked for with a flag, and are treated as untrusted input. <span class="claim-src">(<a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a>)</span></li>
+<li>The agent has to be told to use it, through your prompt or a skill file. <span class="claim-src">(<a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a>)</span></li>
+</ul>
 <h2 id="key-facts">Key facts</h2>
 <div class="table-wrap">
 <table class="lines facts" id="key-facts-table">
 <colgroup><col class="f-key"><col class="f-val"></colgroup>
 <tr><th>Fact</th><th>Answer</th></tr>
 <tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
-<tr><td class="f-key">Forms</td><td><span class="form-word" title="from the project&#x27;s README read on 2026-10-22; the sentence was picked by keyword and no reviewer has read it">command-line tool</span>, <span class="form-word" title="from our list of products; no page was read for this form">server you run</span></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
 </table>
 </div>
 
@@ -47,10 +67,26 @@
 </ul>
 <p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
 </div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice or advisory about this product in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about andrewyng; the advisories published on GitHub for andrewyng/context-hub, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+<li><a href="https://github.com/andrewyng/context-hub" title="github.com/andrewyng/context-hub" rel="noopener noreferrer">GitHub page: context-hub</a> <span class="claim-src">(read 2026-12-30, 2026-12-31)</span></li>
 </ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-wr-23" data-claim="wr-23">You install the chub tool globally with npm. <span class="claim-src">(<a href="https://github.com/andrewyng/context-hub" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
