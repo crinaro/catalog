@@ -74,9 +74,9 @@
 <h2 id="notices">Published notices and reports</h2>
 <h3>Security advisories</h3>
 <ul>
+<li><strong>GitHub, CVE-2026-135300</strong>, November 23, 2026. The advisory says for MCP clients using HTTP Basic authentication, an attacker who intercepts an authorization code or refresh token could get the victim&#x27;s access tokens with any secret. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-2hj6-2qpj-pqj2" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>Pomerium, GHSA-fr88-cxv8-762p</strong>, December 16, 2026. The advisory says someone who can set their own email at an identity provider that accepts quoted addresses could pass Pomerium&#x27;s domain check and reach every route it guards. Pomerium rates it High and lists 0.34.4 as patched. <span class="claim-src">(<a href="https://github.com/pomerium/pomerium/security/advisories/GHSA-fr88-cxv8-762p" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>Pomerium, CVE-2026-50285</strong>, June 4, 2026. The advisory says an attacker could crash the proxy by sending crafted HPKE payloads to its callback endpoint on deployments using the stateless hosted authentication flow. Pomerium rates it High and lists v0.32.8 as patched. <span class="claim-src">(<a href="https://github.com/pomerium/pomerium/security/advisories/GHSA-ggw3-5987-rx77" rel="noopener noreferrer">github.com</a>)</span></li>
-<li><strong>Pomerium, GHSA-2mw7-pp2q-hw2f</strong>, December 14, 2026. The advisory says a caller without an email address could reach the Kubernetes API as the service account itself when that account holds permissions beyond impersonation. Pomerium rates it Medium and lists v0.34.3, main as patched. <span class="claim-src">(<a href="https://github.com/pomerium/pomerium/security/advisories/GHSA-2mw7-pp2q-hw2f" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>
 <p><a href="https://github.com/pomerium/pomerium/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
 <h3>Questions to ask the maker</h3>
@@ -103,6 +103,10 @@
 <li class="claim" id="c-pl-49" data-claim="pl-49">Pomerium&#x27;s page on deploying Pomerium Core says that in a self-hosted environment the primary server component is Pomerium Core, which it also calls Pomerium Open Source. <span class="claim-src">(<a href="https://www.pomerium.com/docs/deploy/core" rel="noopener noreferrer">www.pomerium.com page</a>, read 2026-11-18)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

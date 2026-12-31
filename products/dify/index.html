@@ -75,9 +75,9 @@
 </ul>
 <h3>Security advisories</h3>
 <ul>
+<li><strong>GitHub, CVE-2026-41947</strong>, May 18, 2026. The advisory says an authenticated editor could redirect message traffic from applications they do not own to an external LLM trace provider through missing tenant ownership checks. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-48v9-p8g8-55vg" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-41948</strong>, May 18, 2026. The advisory says an authenticated user who knows another tenant&#x27;s UUID could step outside their own tenant path and reach internal Plugin Daemon endpoints, including debug interfaces. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-h666-98mq-949j" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>langgenius, CVE-2026-154668</strong>, December 17, 2026. The advisory says an authenticated workspace Member could disable or re-enable models for the whole workspace, disrupting every application that depends on those models. langgenius rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/langgenius/dify/security/advisories/GHSA-94wf-cjw5-5974" rel="noopener noreferrer">github.com</a>)</span></li>
-<li><strong>langgenius, CVE-2026-105761</strong>, August 19, 2026. The advisory says an authenticated user in the same workspace could modify another application&#x27;s MCP server configuration through the PUT endpoint without proper authorization checks. langgenius rates it High and lists 1.16.0 as patched. <span class="claim-src">(<a href="https://github.com/langgenius/dify/security/advisories/GHSA-ccrj-frp2-c945" rel="noopener noreferrer">github.com</a>)</span></li>
-<li><strong>langgenius, GHSA-9c9q-5rj5-mjj2</strong>, July 15, 2026. The advisory says an authenticated console user could view another tenant&#x27;s uploaded file content if they know the target file ID. langgenius rates it High and lists 1.14.2 as patched. <span class="claim-src">(<a href="https://github.com/langgenius/dify/security/advisories/GHSA-9c9q-5rj5-mjj2" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>
 <p><a href="https://github.com/langgenius/dify/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
 <h3>Questions to ask the maker</h3>
@@ -99,6 +99,10 @@
 <li class="claim" id="c-wr-191" data-claim="wr-191">You can start on the maker&#x27;s hosted edition instead of your own machine or server. <span class="claim-src">(<a href="https://github.com/langgenius/dify" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

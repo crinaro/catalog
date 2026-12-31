@@ -73,8 +73,9 @@
 <h2 id="notices">Published notices and reports</h2>
 <h3>Security advisories</h3>
 <ul>
+<li><strong>GitHub, CVE-2026-5817</strong>, May 22, 2026. The advisory says on macOS, a malicious model could run the Python code packaged with it on the Docker host through the vllm-metal backend, and any container can trigger this. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-cgqp-ww2v-6rjh" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-5843</strong>, May 22, 2026. The advisory says on macOS, a malicious model could run the Python code packaged with it on the Docker host through the unsandboxed MLX backend, and containers can trigger this. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-9m9w-53g9-47c4" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>Docker, CVE-2026-33990</strong>, March 30, 2026. The advisory says a malicious registry or an unprivileged container could make Model Runner issue requests to host-local services on the machine. Docker rates it High and lists 1.1.25 as patched. <span class="claim-src">(<a href="https://github.com/docker/model-runner/security/advisories/GHSA-x2f5-332j-9xwq" rel="noopener noreferrer">github.com</a>)</span></li>
-<li><strong>Docker, CVE-2026-28400</strong>, February 27, 2026. The advisory says an attacker with network access could overwrite files and destroy containers, images, and volumes when Model Runner is bundled with Docker Desktop. Docker rates it High and lists 1.0.16 as patched. <span class="claim-src">(<a href="https://github.com/docker/model-runner/security/advisories/GHSA-m456-c56c-hh5c" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>
 <p><a href="https://github.com/docker/model-runner/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
 <h3>Questions to ask the maker</h3>
@@ -99,6 +100,10 @@
 <li class="claim" id="c-wr-102" data-claim="wr-102">A separate program called dmr can be used with no Docker install. <span class="claim-src">(<a href="https://github.com/docker/model-runner" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

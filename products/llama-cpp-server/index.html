@@ -98,9 +98,9 @@
 <h2 id="notices">Published notices and reports</h2>
 <h3>Security advisories</h3>
 <ul>
-<li><strong>ggml-org, CVE-2026-34159</strong>, March 26, 2026. The advisory says an attacker with network access to the rpc backend port could execute commands remotely when the rpc feature is enabled. ggml-org rates it Critical and lists no patched version. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-j8rj-fmpv-wcxw" rel="noopener noreferrer">github.com</a>)</span></li>
-<li><strong>ggml-org, CVE-2026-33298</strong>, March 18, 2026. The advisory says an attacker who supplies a crafted GGUF model file could cause a heap overflow when it is loaded, which could allow remote code execution. ggml-org rates it High and lists b7824 as patched. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-96jg-mvhq-q7q7" rel="noopener noreferrer">github.com</a>)</span></li>
-<li><strong>ggml-org, CVE-2026-27940</strong>, March 12, 2026. The advisory says a crafted GGUF model file processed by the gguf loader could trigger memory corruption leading to arbitrary code execution on the host. ggml-org rates it High and lists &gt;= b8146 as patched. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-3p4r-fq3f-q74v" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-107183</strong>, October 7, 2026. The advisory says an unauthenticated remote attacker could crash llama-server or corrupt its memory by sending a completion request with a specially built chat parser. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-3g9g-qh2j-c5q8" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-43629</strong>, August 6, 2026. The advisory says an attacker with write access to the folder for saved slots could use a crafted state file to corrupt memory or possibly run arbitrary code. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-7p8h-8h8j-472c" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-43631</strong>, August 6, 2026. The advisory says unauthenticated remote attackers could run arbitrary code on llama-server by sending requests as it goes to sleep, when the idle-sleep option is turned on. GitHub rates it Critical. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-6hc7-9rph-cm99" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>
 <p><a href="https://github.com/ggml-org/llama.cpp/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
 <h3>Questions to ask the maker</h3>
@@ -134,6 +134,10 @@
 <li class="claim" id="c-pl-27" data-claim="pl-27">llama.cpp&#x27;s Docker page lists three Docker images published for the project. <span class="claim-src">(<a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md" rel="noopener noreferrer">github.com page</a>, read 2026-10-24)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>

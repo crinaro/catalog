@@ -72,7 +72,9 @@
 <h2 id="notices">Published notices and reports</h2>
 <h3>Security advisories</h3>
 <ul>
-<li><strong>Portkey, CVE-2025-66405</strong>, December 1, 2025. The advisory says an attacker who controls the custom host request header could force the server to send requests to internal network hosts and potentially retrieve sensitive data. Portkey rates it Medium and lists 1.14.0 as patched. <span class="claim-src">(<a href="https://github.com/Portkey-AI/gateway/security/advisories/GHSA-hhh5-2cvx-vmfp" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-156320</strong>, December 21, 2026. The advisory says someone on the network could reach the log stream endpoint in default mode and capture API keys, headers, and prompts. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-3rv7-5h7j-3r59" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-82270</strong>, August 28, 2026. The advisory says attackers could reach internal services and obtain provider API keys when they set a custom-host header on the proxy route. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-rv66-rgwx-xfrj" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub, CVE-2026-110719</strong>, October 14, 2026. The advisory says an unauthenticated attacker could use a crafted custom-host header to reach loopback or Docker host services when the gateway has no allowed-hosts list configured. GitHub rates it Medium. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-h36v-27jx-93r3" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>
 <p><a href="https://github.com/Portkey-AI/gateway/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
 <h3>Questions to ask the maker</h3>
@@ -96,6 +98,10 @@
 <li class="claim" id="c-wr-266" data-claim="wr-266">Portkey also offers its own cloud. <span class="claim-src">(<a href="https://github.com/Portkey-AI/gateway" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
 </ul>
 </details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
 <p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
