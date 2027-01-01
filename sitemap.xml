@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://crinaro.ai/catalog/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://crinaro.ai/catalog/products/adk-python/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://crinaro.ai/catalog/products/ag2/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://crinaro.ai/catalog/products/agent-assurance/</loc><lastmod>2026-12-31</lastmod></url>
@@ -230,12 +230,13 @@
 <url><loc>https://crinaro.ai/catalog/views/hybrid-cloud/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://crinaro.ai/catalog/views/hybrid-local/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://crinaro.ai/catalog/views/hybrid-self-hosted/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://crinaro.ai/catalog/views/local-and-cloud/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://crinaro.ai/catalog/views/where-everything-fits/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://crinaro.ai/catalog/views/why-an-environment/closing-the-gaps/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://crinaro.ai/catalog/views/why-an-environment/get-there/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://crinaro.ai/catalog/views/why-an-environment/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://crinaro.ai/catalog/views/why-an-environment/we-have-controls/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://crinaro.ai/catalog/views/why-an-environment/why-it-matters/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://crinaro.ai/catalog/views/why-an-environment/with-an-environment/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/local-and-cloud/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/security-notices/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/where-everything-fits/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/why-an-environment/closing-the-gaps/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/why-an-environment/get-there/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/why-an-environment/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/why-an-environment/we-have-controls/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/why-an-environment/why-it-matters/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://crinaro.ai/catalog/views/why-an-environment/with-an-environment/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

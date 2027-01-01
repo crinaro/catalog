@@ -617,6 +617,9 @@ CwAA") format('woff2')}
   .cm-wrap:has(#f-government:checked) tbody tr.chk:not(.y-government) { display:none; }
   .cm-wrap:has(#f-gdpr:checked) tbody tr.chk:not(.y-gdpr) { display:none; }
   .cm-wrap:has(#f-dpa:checked) tbody tr.chk:not(.y-dpa) { display:none; }
+  .cm-wrap:has(#pn-any:checked) tbody tr:not(.pn-any):not(.pn-un) { display:none; }
+  .cm-wrap:has(#pn-report:checked) tbody tr:not(.pn-report):not(.pn-un) { display:none; }
+  .cm-wrap:has(#pn-cisa:checked) tbody tr:not(.pn-cisa):not(.pn-un) { display:none; }
 /* Selected rules for the page header, the bands and the cards: copied from https://github.com/crinaro/crinaro.github.io
    at commit 8e11429dcf1e3512f77c2224fb5399819f23d893 (2026-12-29). The header's other rules are in the base rules above. Same license as above. */
   section { padding:3.6rem 0; border-top:1px solid var(--hair); }
@@ -761,6 +764,19 @@ CwAA") format('woff2')}
   table.facts col.f-val { width:62%; }
   table.facts td, table.facts th { min-width:0; overflow-wrap:anywhere; white-space:normal; }
   table.facts td.f-key { font-weight:500; }
+  /* the security notices list: the name first and widest on a phone, where each product is one block */
+  table.notices td:first-child { font-weight:500; }
+  ul.name-list { list-style:none; margin:0 0 2rem; padding:0; columns:3 13rem; column-gap:2rem; }
+  table.notices .about { display:block; margin-top:.3rem; font-size:.85rem; color:var(--ink-2); }
+  ul.link-row.flush { padding:0; margin:0 0 2rem; }
+  ul.name-list a.src { white-space:normal; }
+  ul.name-list li { break-inside:avoid; margin:0 0 .5rem; overflow-wrap:anywhere; }
+  @media (max-width:640px) {
+    table.notices thead { display:none; }
+    table.notices tr { display:block; padding:.7rem 0; border-bottom:1px solid var(--hair); }
+    table.notices td { display:block; border-bottom:0; padding:.12rem 0; }
+    table.notices td:not(:first-child)::before { content:attr(data-label); display:block; font-size:.78rem; color:var(--muted); margin-top:.3rem; }
+  }
   /* The customer-data page (branding's review of 2026-10-29): the answer first, its source small under it, the location collapsed; the
      tier table left-aligned with row rules like every other table here, and fitting a phone column. */
   .table-wrap table.cd-tiers { min-width:0; table-layout:fixed; }
@@ -938,7 +954,7 @@ CwAA") format('woff2')}
   /* the front page: three bands of cards, each card one link */
   section .head h2 { font-size:clamp(1.6rem,3.8vw,2.3rem); line-height:1.12; margin:0; }
   ul.cards { list-style:none; margin:0; padding:0; }
-  @media (min-width:48rem) { .cols.two { grid-template-columns:repeat(2,1fr); } }
+  @media (min-width:48rem) { .cols.two { grid-template-columns:repeat(2,1fr); } .cols.two > .lead { grid-column:1 / -1; } }
   .card { position:relative; }
   .panels .card h3 { font-size:1.15rem; margin:0; line-height:1.35; }
   .card h3 a.src { font-size:inherit; letter-spacing:inherit; color:var(--ink); white-space:normal; border-bottom:0; }
@@ -947,6 +963,8 @@ CwAA") format('woff2')}
   .card h3 a.src:focus-visible { outline:none; }
   .card:has(a.src:focus-visible) { outline:2px solid var(--rgreen); outline-offset:3px; }
   .card .go { margin:.4rem 0 0; font-family:var(--head); font-size:.86rem; color:var(--green); }
+  .cols.two > .card { display:flex; flex-direction:column; }
+  .cols.two > .card .go { margin-top:auto; padding-top:.4rem; }        /* the links of a row sit on one line */
   .card .go span { border-bottom:1px solid var(--hair); }
   .card:hover .go span { border-bottom-color:var(--green); }
   /* the twelve layers (crinaro.ai's mockup, 2026-12-30): small cards three across, and on a phone a row with the name and the count */
