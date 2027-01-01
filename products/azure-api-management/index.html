@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azure API Management · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Azure API Management">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/azure-api-management/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Azure API Management</h1>
+<p class="standfirst">Microsoft&#x27;s front door for programming interfaces, with extra controls for AI models and agent tools.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>Apps and agents call it, and it passes their requests on to the AI model or tool behind it. It can cap how much each user or app uses of a model. It works with models from Microsoft and from other companies.</p>
+<p>It can also turn a company&#x27;s own programming interfaces into tools that agents can use. Logs and counts of token use can be sent to Azure&#x27;s monitoring tools, so your team can see who is using how much.</p>
+<p class="claim-src">From <a href="https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" title="learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" rel="noopener noreferrer">learn.microsoft.com page: genai gateway capabilities</a>, <a href="https://learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy" title="learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy" rel="noopener noreferrer">learn.microsoft.com page: llm token limit policy</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Its maker says it can put token limits on each caller. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy" title="learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy" rel="noopener noreferrer">learn.microsoft.com page: llm token limit policy</a>)</span></li>
+<li>Its maker says you can host the gateway part yourself on certain plans. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" title="learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" rel="noopener noreferrer">learn.microsoft.com page: self hosted gateway overview</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Which features you get depends on the plan. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" title="learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" rel="noopener noreferrer">learn.microsoft.com page: genai gateway capabilities</a>)</span></li>
+<li>A self-run gateway still needs a connection to Azure. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" title="learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" rel="noopener noreferrer">learn.microsoft.com page: self hosted gateway overview</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Proxy / gateway</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-gateway">Model access and routing</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" title="learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview, read 2026-12-31" rel="noopener noreferrer">gateway</a>, <a class="form-word" href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" title="learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" title="learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" title="learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a> and <a class="form-word" href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" title="learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HIPAA BAA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HITRUST (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); GDPR (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-dod-il5" rel="noopener noreferrer">trust page, learn.microsoft.com</a>.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>SC Media, news report</strong>, December 7, 2026. SC Media reported that the flaw CISA listed affected the Classic plans and exposed stored secrets, and that Microsoft repaired the service itself that November. It cited the security chief of another company, iCounter, who said taken credentials keep working until each customer replaces them. <span class="claim-src">(<a href="https://www.scworld.com/news/cisa-flags-exploited-microsoft-azure-api-management-flaw" rel="noopener noreferrer">scworld.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>These advisories are about the Azure API Management service itself; which one applies can depend on your plan.</p>
+<ul>
+<li><strong>Microsoft, CVE-2026-139934</strong>, December 4, 2026. The advisory says faulty permission checking let someone with no permission gain higher rights over a network. Microsoft rates it Critical. CISA&#x27;s catalog lists it as exploited, added December 4, 2026. <span class="claim-src">(<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934" rel="noopener noreferrer">nvd.nist.gov</a>)</span></li>
+<li><strong>The CISA program that scores records, CVE-2025-66390</strong>, July 21, 2026. The advisory says in the service as it stood up to October 17, 2025, where password sign-up was on for one customer, an attacker could reuse it to create an account with another customer that had turned sign-up off on screen; the record is marked disputed, and says Microsoft assessed the report and found no security boundary crossed. The CISA program that scores records rates it Critical. <span class="claim-src">(<a href="https://nvd.nist.gov/vuln/detail/CVE-2025-66390" rel="noopener noreferrer">nvd.nist.gov</a>)</span></li>
+<li><strong>Microsoft, CVE-2026-35425</strong>, July 24, 2026. The advisory says faulty access control let someone who already had some permission run code over a network. Microsoft rates it High. <span class="claim-src">(<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-35425" rel="noopener noreferrer">nvd.nist.gov</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Azure API Management; the advisories published on GitHub for Azure/api-management-developer-portal, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/api-management/api-management-features" title="learn.microsoft.com/en-us/azure/api-management/api-management-features" rel="noopener noreferrer">learn.microsoft.com page: api management features</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-llm-logs" title="learn.microsoft.com/en-us/azure/api-management/api-management-howto-llm-logs" rel="noopener noreferrer">learn.microsoft.com page: api management howto llm logs</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" title="learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" rel="noopener noreferrer">learn.microsoft.com page: genai gateway capabilities</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy" title="learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy" rel="noopener noreferrer">learn.microsoft.com page: llm token limit policy</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" title="learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" rel="noopener noreferrer">learn.microsoft.com page: self hosted gateway overview</a> <span class="claim-src">(read 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-apim-01" data-claim="apim-01">Azure API Management&#x27;s AI gateway page says the AI features are a bundle of abilities for looking after the AI services your apps rely on. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-02" data-claim="apim-02">Azure API Management&#x27;s AI gateway page says this is the existing gateway stretched to cover AI, not something sold apart. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-03" data-claim="apim-03">Azure API Management&#x27;s AI gateway page says what each plan can do differs. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-04" data-claim="apim-04">Azure API Management&#x27;s AI gateway page says it handles MCP tool servers, the common way agents plug into tools, and agent-to-agent interfaces. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-05" data-claim="apim-05">Azure API Management&#x27;s AI gateway page says a single shared interface for models from several providers is still a preview. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-06" data-claim="apim-06">Azure API Management&#x27;s token limit page says a caller who goes over the per-minute limit on tokens, the small pieces of text models count, is told to slow down with a 429 reply. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-07" data-claim="apim-07">Azure API Management&#x27;s token limit page says going past a longer-period allowance gets a 403 refusal instead. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-08" data-claim="apim-08">Azure API Management&#x27;s model logging page says saving the actual prompts and replies is a choice you switch on, beyond token counts and model names. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-llm-logs" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-09" data-claim="apim-09">Azure API Management&#x27;s self-hosted gateway page says that unless you change it, every part lives in Azure and all traffic passes through Microsoft&#x27;s cloud. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-10" data-claim="apim-10">Azure API Management&#x27;s self-hosted gateway page says you can run the gateway part yourself in containers, and on a personal computer for trials and development. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-11" data-claim="apim-11">Azure API Management&#x27;s self-hosted gateway page says a gateway you run still has to reach out to Azure over port 443. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-12" data-claim="apim-12">Azure API Management&#x27;s self-hosted gateway page lists that option for the Developer and Premium plans. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-apim-13" data-claim="apim-13">Azure API Management&#x27;s plan comparison page says the Developer plan is for testing rather than live use and carries no uptime promise. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/azure/api-management/api-management-features" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

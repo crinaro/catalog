@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillSpector · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="SkillSpector">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/skillspector/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>SkillSpector</h1>
+<p class="standfirst">A free tool from NVIDIA that checks an add-on for an AI agent before you install it.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>SkillSpector looks through the files of a skill (an add-on that gives an AI agent a new ability) for weak spots and harmful patterns. It reads the code without running it, and by default also asks a language model for a second opinion. The second opinion can come from an online model service or from a model running on your own computer.</p>
+<p>Results come as a screen report or as files that other tools can read, and NVIDIA uses the scanner in its own process for publishing skills.</p>
+<p class="claim-src">From <a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It does not run the skill it is checking. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>)</span></li>
+<li>A static-only mode and a local package list let you limit what leaves your machine. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>, <a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Even with the AI stage off, package names go to an outside vulnerability database unless you set a local one. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>, <a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>, <a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>)</span></li>
+<li>NVIDIA says it is not a sandbox, cannot analyze text in images or compiled or encrypted content, and may miss patterns in languages other than English. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>, <a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>, <a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>, <a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>)</span></li>
+<li>It judges the code as written and does not watch it run. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/RE…, read 2026-12-31" rel="noopener noreferrer">command-line tool</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/RE…, read 2026-12-31; github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/RE…, read 2026-12-31" rel="noopener noreferrer">Your machine</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/RE…, read 2026-12-31" rel="noopener noreferrer">Your machine</a>, <a class="form-word" href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/RE…, read 2026-12-31" rel="noopener noreferrer">the model company&#x27;s cloud</a> (<a class="svc" href="../openai-api/#data-and-compliance" title="Where OpenAI&#x27;s compliance items are shown: the data and compliance section of its catalog page">OpenAI</a>, <a class="svc" href="../anthropic-api/#data-and-compliance" title="Where Anthropic&#x27;s compliance items are shown: the data and compliance section of its catalog page">Anthropic</a>) and <a class="form-word" href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/RE…, read 2026-12-31" rel="noopener noreferrer">a cloud provider&#x27;s model service</a> (<a class="svc" href="../aws-bedrock/#data-and-compliance" title="Where Amazon Bedrock&#x27;s compliance items are shown: the data and compliance section of its catalog page">Bedrock</a>)</td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>OpenSSF malicious-packages project, merged correction on version 2.13.7</strong>, December 1, 2026. The OpenSSF malicious-packages project reported on December 1, 2026, by merging a correction from the researcher who had added it, that version 2.13.7 was listed by mistake after the name passed to NVIDIA and holds no malicious code. <span class="claim-src">(<a href="https://github.com/ossf/malicious-packages/pull/1867" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>PyPI support, name request from NVIDIA</strong>, October 9, 2026. PyPI support reported on October 9, 2026 that it had given the name skillspector to NVIDIA&#x27;s organization account. <span class="claim-src">(<a href="https://github.com/pypi/support/issues/11780" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>Read the notices above with this record: the source it credits has withdrawn version 2.13.7, which PyPI shows as published under NVIDIA&#x27;s ownership. GitHub&#x27;s advisory, updated December 1, 2026, still listed it when read. It does not list NVIDIA&#x27;s later versions 2.13.8 and 2.14.0.</p>
+<ul>
+<li><strong>GitHub Advisory Database, crediting the OpenSSF malicious-packages records, GHSA-pjqr-2qfv-2m5c</strong>, July 21, 2026. The advisory says packages published on PyPI under the name skillspector (versions 0.0.1 to 0.0.4, 2.3.7 to 2.3.10 and 2.13.7) are reported as malicious, with its sources describing an unofficial copy of the project that sent computer and user names and command arguments to an outside address. GitHub Advisory Database, crediting the OpenSSF malicious-packages records rates it Critical and lists no patched version. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-pjqr-2qfv-2m5c" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/NVIDIA/SkillSpector/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security and data-use notices about SkillSpector; the advisories published on GitHub for NVIDIA/SkillSpector; GitHub&#x27;s advisory database; PyPI&#x27;s project page; NVIDIA&#x27;s product security bulletin repository (a search for the name found nothing); the U.S. National Vulnerability Database, searched by name; and CISA&#x27;s list of exploited vulnerabilities (no entry found). These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" title="github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">GitHub page: SkillSpector, README</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/NVIDIA/SkillSpector" title="github.com/NVIDIA/SkillSpector" rel="noopener noreferrer">GitHub page: SkillSpector</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-sks-01" data-claim="sks-01">NVIDIA&#x27;s SkillSpector README says it checks an agent skill (an add-on that gives an AI agent a new ability) for weak spots, harmful patterns and risks before you install it. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-02" data-claim="sks-02">NVIDIA&#x27;s SkillSpector README says it looks for 71 weakness patterns in 17 groups; one group is prompt injection (hidden instructions that steer an AI) and another is data exfiltration (sending information out). <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-03" data-claim="sks-03">NVIDIA&#x27;s SkillSpector README says it has two stages: a quick check that reads the code without running it, and an optional second look by a large language model (an AI that reads and writes text). <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-04" data-claim="sks-04">NVIDIA&#x27;s SkillSpector README says you can choose among several report styles, including a screen report, JSON, Markdown, and SARIF reports, the last of which is a file format commonly used by code-scanning tools. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-05" data-claim="sks-05">NVIDIA&#x27;s SkillSpector README says the check by a language model is requested by default, alongside the static one that only reads the code. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-06" data-claim="sks-06">NVIDIA&#x27;s SkillSpector README says that with the AI stage on, which is the default, the contents of files go to whichever model service is set up; the --no-llm option stops that. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-07" data-claim="sks-07">NVIDIA&#x27;s SkillSpector README says that by default it sends the names and versions of the outside code packages a skill declares to OSV.dev, a public list of known flaws, even when the AI stage is off. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-08" data-claim="sks-08">NVIDIA&#x27;s SkillSpector README says a setting named SKILLSPECTOR_OSV_DB_PATH, pointed at vulnerability files you download yourself, keeps those package lookups on your machine. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-09" data-claim="sks-09">NVIDIA&#x27;s SkillSpector README says it does not run the skill it scans. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-10" data-claim="sks-10">NVIDIA&#x27;s SkillSpector README calls it one layer of defense and says it is not a sandbox (a walled-off space that contains a program). <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-11" data-claim="sks-11">NVIDIA&#x27;s SkillSpector README says NVIDIA&#x27;s Verified Skills process uses it: skills are scanned, evaluated and signed before they are published. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-12" data-claim="sks-12">NVIDIA&#x27;s SkillSpector README says the AI stage can also use a model served on your own machine, through Ollama, vLLM or llama.cpp. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-13" data-claim="sks-13">NVIDIA&#x27;s SkillSpector README says you can build a container image (a packaged, ready-to-run copy) from the included Dockerfile and skip installing Python. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-14" data-claim="sks-14">NVIDIA&#x27;s SkillSpector README lists a limit: it may miss patterns written in languages other than English. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-15" data-claim="sks-15">NVIDIA&#x27;s SkillSpector README lists model services the AI stage can be pointed at, among them OpenAI, Anthropic, Amazon&#x27;s Bedrock and NVIDIA&#x27;s own, which is the default. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-sks-16" data-claim="sks-16">NVIDIA&#x27;s SkillSpector README lists another limit: it studies code as written and does not watch it run. <span class="claim-src">(<a href="https://github.com/NVIDIA/SkillSpector/blob/7a8c3264ea5d240b564176ea1024aad6e1f00950/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

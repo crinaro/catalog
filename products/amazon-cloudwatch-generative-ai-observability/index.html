@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon CloudWatch generative AI observability · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Amazon CloudWatch generative AI observability">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/amazon-cloudwatch-generative-ai-observability/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Amazon CloudWatch generative AI observability</h1>
+<p class="standfirst">The part of Amazon&#x27;s CloudWatch monitoring service that shows what AI models and agents are doing: speed, errors, token use and the steps taken.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>It comes with two ready-made views: one for model calls and one for agents running in Amazon Bedrock AgentCore. It works with common agent-building libraries, such as Strands, LangChain and LangGraph. Agents that run outside AWS&#x27;s agent service can send their records too.</p>
+<p>AWS gives coding assistants dashboards of their own, Claude Code, Codex and GitHub Copilot among them. AWS says its preset views show delays, usage and failures, so trouble in a model or an agent is noticed sooner.</p>
+<p class="claim-src">From <a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page: GenAI observability</a>, <a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AgentCore-GettingStarted.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AgentCore-GettingStarted.md" rel="noopener noreferrer">docs.aws.amazon.com page: AgentCore GettingStarted</a>, <a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/coding-agents-insights.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/coding-agents-insights.md" rel="noopener noreferrer">docs.aws.amazon.com page: coding agents insights</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It uses CloudWatch&#x27;s own alarms and dashboards. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page: GenAI observability</a>)</span></li>
+<li>AWS says following a prompt through every step helps you find faults fast in knowledge bases, tools and models. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page: GenAI observability</a>)</span></li>
+<li>AWS says that once you write rules for it, CloudWatch Logs can find sensitive details and hide them from people viewing the logs. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/cloudwatch-logs-data-protection-policies.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/logs/cloudwatch-logs-data-protection-policies…" rel="noopener noreferrer">docs.aws.amazon.com page: cloudwatch logs data protection policies</a>, <a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/cloudwatch-logs-data-protection-policies.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/logs/cloudwatch-logs-data-protection-policies…" rel="noopener noreferrer">docs.aws.amazon.com page: cloudwatch logs data protection policies</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The view of model calls shows what was typed and answered only once you switch on call logging in Amazon Bedrock. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/model-invocations.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/model-invocations.md" rel="noopener noreferrer">docs.aws.amazon.com page: model invocations</a>)</span></li>
+<li>Logs are kept with no end date unless you set how long. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Working-with-log-groups-and-streams.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Working-with-log-groups-and-streams.md" rel="noopener noreferrer">docs.aws.amazon.com page: Working with log groups and streams</a>)</span></li>
+<li>The ready-made view of model calls is about models run through Amazon Bedrock. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page: GenAI observability</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-evaluate">Testing agent output</a> (main layer), <a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: For Amazon CloudWatch, SOC 2; ISO/IEC 27001:2022 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HIPAA BAA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HIPAA; FedRAMP; GDPR; DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: For Amazon CloudWatch, training use <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; default retention and zero-retention option <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; for Amazon CloudWatch, model provider <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-02-17: <a href="https://aws.amazon.com/compliance/hipaa-eligible-services-reference/" rel="noopener noreferrer">trust page, aws.amazon.com</a>.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice about this product, and no advisory from the past two years, in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for AWS security bulletins and reported incidents about CloudWatch&#x27;s AI monitoring; the advisories published on GitHub for the AWS OpenTelemetry repositories its setup uses, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. An AWS bulletin found concerns the AgentCore software kit, a different product. No notice about this product was found. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Working-with-log-groups-and-streams.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Working-with-log-groups-and-streams.md" rel="noopener noreferrer">docs.aws.amazon.com page: Working with log groups and streams</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/cloudwatch-logs-data-protection-policies.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/logs/cloudwatch-logs-data-protection-policies…" rel="noopener noreferrer">docs.aws.amazon.com page: cloudwatch logs data protection policies</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AgentCore-GettingStarted.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AgentCore-GettingStarted.md" rel="noopener noreferrer">docs.aws.amazon.com page: AgentCore GettingStarted</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Enable-TransactionSearch.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Enable-TransactionSearch.md" rel="noopener noreferrer">docs.aws.amazon.com page: Enable TransactionSearch</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page: GenAI observability</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/coding-agents-insights.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/coding-agents-insights.md" rel="noopener noreferrer">docs.aws.amazon.com page: coding agents insights</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/model-invocations.md" title="docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/model-invocations.md" rel="noopener noreferrer">docs.aws.amazon.com page: model invocations</a> <span class="claim-src">(read 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">What you set up</p>
+<ul>
+<li class="claim" id="c-cwg-04" data-claim="cwg-04">AWS&#x27;s generative AI observability page says records from other companies&#x27; models reach CloudWatch through ADOT, AWS&#x27;s build of the OpenTelemetry collection kit. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-05" data-claim="cwg-05">AWS&#x27;s model invocations page says call records show up once you have switched on logging of model calls inside Amazon Bedrock. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/model-invocations.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-07" data-claim="cwg-07">AWS&#x27;s AgentCore setup page says to turn on Transaction Search, CloudWatch&#x27;s way of storing and searching traces, ahead of anything else. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AgentCore-GettingStarted.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-09" data-claim="cwg-09">AWS&#x27;s Transaction Search page says the switch applies across your whole AWS account. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Enable-TransactionSearch.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+</ul>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-cwg-01" data-claim="cwg-01">AWS&#x27;s generative AI observability page says CloudWatch lets you watch AI applications, AgentCore agents among them, and see how they perform, how healthy they are and how accurate. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-02" data-claim="cwg-02">AWS&#x27;s generative AI observability page lists what it watches: calls to models, agents (AWS-run, your own or another maker&#x27;s), stores of reference material, safety filters and tools. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-03" data-claim="cwg-03">AWS&#x27;s generative AI observability page says the ready-made view of model calls covers whichever model you run in Amazon Bedrock, AWS&#x27;s model service. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-06" data-claim="cwg-06">AWS&#x27;s model invocations page says seeing what was asked and answered takes Bedrock&#x27;s call logging, with those logs sent on to CloudWatch. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/model-invocations.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-08" data-claim="cwg-08">AWS&#x27;s AgentCore setup page says agents run elsewhere may still send their records to CloudWatch to be watched in one place. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AgentCore-GettingStarted.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-10" data-claim="cwg-10">AWS&#x27;s Transaction Search page says 1% of the recorded steps you send get indexed at no charge unless you change it. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Enable-TransactionSearch.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-11" data-claim="cwg-11">AWS&#x27;s Transaction Search page says the log group holding traced steps is encrypted by default, and you may choose a key of your own instead. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Enable-TransactionSearch.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-12" data-claim="cwg-12">AWS&#x27;s log groups page says logs are kept with no end date unless you set one. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Working-with-log-groups-and-streams.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-13" data-claim="cwg-13">AWS&#x27;s log groups page says removal after the keeping period ends usually happens within 72 hours, sometimes later. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Working-with-log-groups-and-streams.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-14" data-claim="cwg-14">AWS&#x27;s CloudWatch Logs masking page says you write rules naming which sensitive details to look for and what to do when they turn up. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/cloudwatch-logs-data-protection-policies.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-cwg-15" data-claim="cwg-15">AWS&#x27;s coding agent page says there are also ready-made dashboards for AI coding tools, found inside GenAI Observability. <span class="claim-src">(<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/coding-agents-insights.md" rel="noopener noreferrer">docs.aws.amazon.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

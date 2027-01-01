@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KServe · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="KServe">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/kserve/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>KServe</h1>
+<p class="standfirst">Serves AI models, writing or predicting, on a Kubernetes cluster you run.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>KServe is an open-source platform for serving AI models. Serving means keeping a model running so other programs can send it requests and get answers. It runs on Kubernetes, the software that spreads programs across a group of computers, which you or your organization operate. It handles large language models through engines such as vLLM, and also older kinds of models that predict a value or a category.</p>
+<p>Its documentation describes more than one way to deploy a model, including a standard Kubernetes setup and one built on Knative, an add-on that starts and stops services on demand.</p>
+<p class="claim-src">From <a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">GitHub page: kserve, README</a>, <a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/kubernetes-deployment.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/…" rel="noopener noreferrer">GitHub page: website, kubernetes deployment</a>, <a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-serving/generative-inference/llmisvc/llmisvc-overview.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-servin…" rel="noopener noreferrer">GitHub page: website, llmisvc overview</a>, <a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/overview.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/…" rel="noopener noreferrer">GitHub page: website, admin guide overview</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Offers an interface compatible with OpenAI&#x27;s for language models. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">GitHub page: kserve, README</a>)</span></li>
+<li>Serves models built with several common frameworks, such as PyTorch, TensorFlow and scikit-learn. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">GitHub page: kserve, README</a>)</span></li>
+<li>Can grow and shrink the number of running copies as requests arrive. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">GitHub page: kserve, README</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Needs Kubernetes 1.32 or newer and Cert Manager 1.15.0 or newer. <span class="claim-src">(<a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/kubernetes-deployment.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/…" rel="noopener noreferrer">GitHub page: website, kubernetes deployment</a>, <a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/kubernetes-deployment.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/…" rel="noopener noreferrer">GitHub page: website, kubernetes deployment</a>)</span></li>
+<li>In Standard mode, a web request cannot currently wake a service scaled down to zero. <span class="claim-src">(<a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/kubernetes-deployment.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/…" rel="noopener noreferrer">GitHub page: website, kubernetes deployment</a>)</span></li>
+<li>The Standard install lacks request-based autoscaling to zero. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">GitHub page: kserve, README</a>)</span></li>
+<li>Security fixes reach the two newest minor versions, and the older of the two gets critical fixes only, by its release policy. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/RELEASES.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/RELEASES.md" rel="noopener noreferrer">GitHub page: kserve, RELEASES</a>, <a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/SECURITY.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/SECURITY.md" rel="noopener noreferrer">GitHub page: kserve, SECURITY</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Model server</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/kubernetes-deployment.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/ad…, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<p>The national database also holds a Red Hat record, CVE-2026-13451, describing the same kind of flaw as the storage address advisory here, and an older one about KServe&#x27;s ModelMesh container images.</p>
+<ul>
+<li><strong>VulnCheck, CVE-2026-147437</strong>, December 8, 2026. The advisory says in KServe through 0.21.0, someone who controls the storage bucket behind a TrainedModel could, through the model agent, write files outside the model folder and change other models&#x27; files. VulnCheck rates it High. <span class="claim-src">(<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147437" rel="noopener noreferrer">nvd.nist.gov</a>)</span></li>
+<li><strong>The maker&#x27;s GitHub advisory, GHSA-9qqf-96g5-8234</strong>, October 7, 2026. The advisory says someone allowed to create a model service could make KServe fetch internal addresses in the cluster, including cloud account details, through the model&#x27;s storage address. The maker&#x27;s GitHub advisory rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/kserve/kserve/security/advisories/GHSA-9qqf-96g5-8234" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/kserve/kserve/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about KServe; the advisories published on GitHub for its repositories, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/LICENSE" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/LICENSE" rel="noopener noreferrer">GitHub page: kserve, LICENSE</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">GitHub page: kserve, README</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/RELEASES.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/RELEASES.md" rel="noopener noreferrer">GitHub page: kserve, RELEASES</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/SECURITY.md" title="github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/SECURITY.md" rel="noopener noreferrer">GitHub page: kserve, SECURITY</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/kubernetes-deployment.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/…" rel="noopener noreferrer">GitHub page: website, kubernetes deployment</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/overview.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/…" rel="noopener noreferrer">GitHub page: website, admin guide overview</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/intro.mdx" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/intro.mdx" rel="noopener noreferrer">GitHub page: website, intro</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-serving/generative-inference/llmisvc/llmisvc-overview.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-servin…" rel="noopener noreferrer">GitHub page: website, llmisvc overview</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-serving/predictive-inference/autoscaling/kpa-autoscaler.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-servin…" rel="noopener noreferrer">GitHub page: website, kpa autoscaler</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-serving/predictive-inference/logger/basic-logger.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-servin…" rel="noopener noreferrer">GitHub page: website, basic logger</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-serving/storage/providers/hf.md" title="github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-servin…" rel="noopener noreferrer">GitHub page: website, hf</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/kserve/kserve" title="github.com/kserve/kserve" rel="noopener noreferrer">GitHub page: kserve</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-ksv-01" data-claim="ksv-01">KServe&#x27;s README says it serves AI models, both the kind that writes new content and the kind that predicts values, on Kubernetes (software that runs programs across many computers). <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-02" data-claim="ksv-02">KServe&#x27;s README says many organizations use it and that it is an incubating project of the Cloud Native Computing Foundation. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-03" data-claim="ksv-03">KServe&#x27;s license file holds the Apache License. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/LICENSE" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-04" data-claim="ksv-04">KServe&#x27;s README says large language models are reached through an interface that is compatible with OpenAI&#x27;s. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-05" data-claim="ksv-05">KServe&#x27;s README lists vLLM and llm-d as supported engines for serving large language models. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-06" data-claim="ksv-06">For models that predict values, KServe&#x27;s README names XGBoost, ONNX, scikit-learn, PyTorch and TensorFlow among the formats it serves, and others too. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-07" data-claim="ksv-07">KServe&#x27;s introduction page says it runs on AWS, Azure or Google Cloud, on your own premises, or on a mix of these. <span class="claim-src">(<a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/intro.mdx" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-08" data-claim="ksv-08">KServe&#x27;s Kubernetes deployment guide sets the minimum Kubernetes version at 1.32. <span class="claim-src">(<a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/kubernetes-deployment.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-09" data-claim="ksv-09">KServe&#x27;s Kubernetes deployment guide says that in Standard mode, web requests currently cannot wake a service that has been scaled down to no running copies. <span class="claim-src">(<a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/admin-guide/kubernetes-deployment.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-10" data-claim="ksv-10">KServe&#x27;s README says the Standard install lacks autoscaling by request that can drop to zero copies. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-11" data-claim="ksv-11">KServe&#x27;s Knative autoscaling page says that autoscaler is limited to Knative deployment mode (Knative is an add-on that starts and stops services on demand). <span class="claim-src">(<a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-serving/predictive-inference/autoscaling/kpa-autoscaler.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-12" data-claim="ksv-12">KServe&#x27;s logger page says you can have prediction requests and replies captured for debugging, audits and monitoring. <span class="claim-src">(<a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-serving/predictive-inference/logger/basic-logger.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-13" data-claim="ksv-13">KServe&#x27;s Hugging Face page says that without a credential, a model is downloaded from that hub anonymously. <span class="claim-src">(<a href="https://github.com/kserve/website/blob/e4cf273fd49ccfb56485e0275648e116bdfe94d4/docs/model-serving/storage/providers/hf.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-14" data-claim="ksv-14">KServe&#x27;s security policy says the newest minor version and the one before it get security updates, the older of the two for critical flaws only, and earlier versions get none. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/SECURITY.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31; <a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/RELEASES.md" rel="noopener noreferrer">second github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ksv-15" data-claim="ksv-15">KServe&#x27;s release policy aims for a new minor version every eight weeks, with timing that may vary. <span class="claim-src">(<a href="https://github.com/kserve/kserve/blob/746b7721e852ebcd6d1bb1bfdd9f23bf40996f60/RELEASES.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

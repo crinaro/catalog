@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Policy Agent · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Open Policy Agent">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/open-policy-agent/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Open Policy Agent</h1>
+<p class="standfirst">A free program that answers whether an action is allowed, under rules you write, so your own software can enforce the answer.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>Open Policy Agent, or OPA, is a general-purpose policy engine, meaning it decides what is allowed for many kinds of software. You write rules in its own language, your software or agent asks a question, and your software acts on what OPA answers. Its documentation shows an AI agent&#x27;s harness asking it for a decision before each tool call is run.</p>
+<p>It is a graduated project of the Cloud Native Computing Foundation; in 2025 its creators joined Apple and the project said its license did not change.</p>
+<p class="claim-src">From <a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">GitHub page: opa, README</a>, <a href="https://www.openpolicyagent.org/docs/agent-tool-calling" title="www.openpolicyagent.org/docs/agent-tool-calling" rel="noopener noreferrer">openpolicyagent.org page: agent tool calling</a>, <a href="https://www.openpolicyagent.org/blog/note-from-teemu-tim-and-torin-to-the-open-policy-agent-community-2dbbfe494371" title="www.openpolicyagent.org/blog/note-from-teemu-tim-and-torin-to-the-open-policy-agent-commu…" rel="noopener noreferrer">openpolicyagent.org page: note from teemu tim and torin to the open policy agent community 2dbbfe494371</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The decision is separated from the program that enforces it. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">GitHub page: opa, README</a>, <a href="https://www.openpolicyagent.org/docs/agent-tool-calling" title="www.openpolicyagent.org/docs/agent-tool-calling" rel="noopener noreferrer">openpolicyagent.org page: agent tool calling</a>, <a href="https://www.openpolicyagent.org/docs/agent-tool-calling" title="www.openpolicyagent.org/docs/agent-tool-calling" rel="noopener noreferrer">openpolicyagent.org page: agent tool calling</a>)</span></li>
+<li>An outside firm, Cure53, audited its security in August 2018. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">GitHub page: opa, README</a>, <a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/SECURITY_AUDIT.pdf" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/SECURITY_A…" rel="noopener noreferrer">GitHub page: opa, SECURITY AUDIT.pdf</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It only decides; your own software has to do the blocking. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">GitHub page: opa, README</a>, <a href="https://www.openpolicyagent.org/docs/agent-tool-calling" title="www.openpolicyagent.org/docs/agent-tool-calling" rel="noopener noreferrer">openpolicyagent.org page: agent tool calling</a>, <a href="https://www.openpolicyagent.org/docs/agent-tool-calling" title="www.openpolicyagent.org/docs/agent-tool-calling" rel="noopener noreferrer">openpolicyagent.org page: agent tool calling</a>)</span></li>
+<li>By default it listens on the same computer; it does not check who is calling it or limit what they may do. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/security" title="www.openpolicyagent.org/docs/security" rel="noopener noreferrer">openpolicyagent.org page: security</a>, <a href="https://www.openpolicyagent.org/docs/security" title="www.openpolicyagent.org/docs/security" rel="noopener noreferrer">openpolicyagent.org page: security</a>)</span></li>
+<li>Its decision records can hold the details of the request that was judged. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/management-decision-logs" title="www.openpolicyagent.org/docs/management-decision-logs" rel="noopener noreferrer">openpolicyagent.org page: management decision logs</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/…, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/…, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/…, read 2026-12-31" rel="noopener noreferrer">library</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://www.openpolicyagent.org/docs/privacy" title="www.openpolicyagent.org/docs/privacy, read 2026-12-31" rel="noopener noreferrer">Your machine</a>; <span title="The product also comes in this form; no recorded sentence on its maker&#x27;s pages says where that part runs">self-hosted part not stated</span></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>the Open Policy Agent project, blog post about the creators joining Apple</strong>, August 20, 2025. The project&#x27;s blog said in August 2025 that the creators of OPA, with many colleagues from the company Styra, had joined Apple, and that the project remains at the Cloud Native Computing Foundation with unchanged governance and license. <span class="claim-src">(<a href="https://www.openpolicyagent.org/blog/note-from-teemu-tim-and-torin-to-the-open-policy-agent-community-2dbbfe494371" rel="noopener noreferrer">openpolicyagent.org</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>Three of 13 advisories on the project&#x27;s list are shown. Several others were also fixed in version 1.23.3, released 2026-12-16; the project&#x27;s advisory list holds the rest.</p>
+<ul>
+<li><strong>Open Policy Agent project, GHSA-3286-9922-cjp3</strong>, December 9, 2026. The advisory says a policy that fills the same set with two kinds of rule could change a set shared in memory, making later decisions wrong, including those of other policies and of OPA&#x27;s own access policy, until a restart (versions listed as affected: from 0.56.0, up to 1.23.1). Open Policy Agent project rates it Critical and lists 1.23.2 as patched. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/security/advisories/GHSA-3286-9922-cjp3" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Open Policy Agent project, GHSA-vr2q-gvqr-8546</strong>, December 16, 2026. The advisory says a client already allowed to write policies could take over the policy that controls access, on servers run with --authorization=basic that give that write access to clients not meant to change system policies and do not load those policies from a bundle (versions listed as affected: up to 1.23.2); the fix protects OPA&#x27;s own system packages by default, and the project says operators are expected to protect any other package the access policy depends on. Open Policy Agent project rates it High and lists 1.23.3 as patched. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/security/advisories/GHSA-vr2q-gvqr-8546" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Open Policy Agent project, GHSA-g2pf-6v5v-qcc8</strong>, October 19, 2026. The advisory says a server set to check bundle signatures could accept unsigned bundles: where no key id was set, and, for delta (partial update) bundles that change data, with any signing setting (versions listed as affected: from 0.22.0, up to 1.21.2). Open Policy Agent project rates it High and lists 1.21.3 as patched. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/security/advisories/GHSA-g2pf-6v5v-qcc8" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/open-policy-agent/opa/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security and data-use notices about Open Policy Agent; the advisories published on GitHub for open-policy-agent/opa and its editor extension; GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name (records about other products that use OPA are left out); and CISA&#x27;s list of exploited vulnerabilities (no entry found). These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">GitHub page: opa, README</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/SECURITY_AUDIT.pdf" title="github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/SECURITY_A…" rel="noopener noreferrer">GitHub page: opa, SECURITY AUDIT.pdf</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.openpolicyagent.org/blog/note-from-teemu-tim-and-torin-to-the-open-policy-agent-community-2dbbfe494371" title="www.openpolicyagent.org/blog/note-from-teemu-tim-and-torin-to-the-open-policy-agent-commu…" rel="noopener noreferrer">Open Policy Agent page: note from teemu tim and torin to the open policy agent community 2dbbfe494371</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.openpolicyagent.org/docs/agent-tool-calling" title="www.openpolicyagent.org/docs/agent-tool-calling" rel="noopener noreferrer">Open Policy Agent page: agent tool calling</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.openpolicyagent.org/docs/management-decision-logs" title="www.openpolicyagent.org/docs/management-decision-logs" rel="noopener noreferrer">Open Policy Agent page: management decision logs</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.openpolicyagent.org/docs/privacy" title="www.openpolicyagent.org/docs/privacy" rel="noopener noreferrer">Open Policy Agent page: privacy</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.openpolicyagent.org/docs/security" title="www.openpolicyagent.org/docs/security" rel="noopener noreferrer">Open Policy Agent page: security</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.openpolicyagent.org/support" title="www.openpolicyagent.org/support" rel="noopener noreferrer">Open Policy Agent page: support</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/open-policy-agent/opa" title="github.com/open-policy-agent/opa" rel="noopener noreferrer">GitHub page: opa</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-opa-01" data-claim="opa-01">The Open Policy Agent README says it is a policy engine with open source code: one program that decides what is allowed under rules you write, for many kinds of software. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-03" data-claim="opa-03">The Open Policy Agent README says it offers an accessible, rule-based language for creating and applying policies. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-04" data-claim="opa-04">The Open Policy Agent README says your own service enforces each decision, by letting a request through or turning it away. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-05" data-claim="opa-05">The Open Policy Agent README says the firm Cure53 did an outside security audit of it, and links the report. <span class="claim-src">(<a href="https://github.com/open-policy-agent/opa/blob/229de47370d1f7b118a06d6cf7108cccdaef9edf/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-06" data-claim="opa-06">Open Policy Agent&#x27;s page on agent tool calls says the harness (the program that runs an AI agent) is what enforces: it asks OPA for a decision before it runs a tool. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/agent-tool-calling" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-07" data-claim="opa-07">Open Policy Agent&#x27;s page on agent tool calls says the harness may pass the reasons for a refusal back to the model, or hide them for security reasons. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/agent-tool-calling" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-08" data-claim="opa-08">Open Policy Agent&#x27;s privacy page says it asks GitHub what the newest release is. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/privacy" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-09" data-claim="opa-09">Open Policy Agent&#x27;s privacy page says that version check sends no data about your copy of the program to outside services. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/privacy" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-10" data-claim="opa-10">Open Policy Agent&#x27;s privacy page says the check is on by default for the opa run command and that --skip-version-check turns it off. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/privacy" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-11" data-claim="opa-11">Open Policy Agent&#x27;s security page says that by default it listens on the same computer, and neither checks who is calling it nor limits what a caller may do. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/security" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-12" data-claim="opa-12">Open Policy Agent&#x27;s page on decision logs says it can be set to send a record of its decisions to a remote server, to the screen output, or both. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/management-decision-logs" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-13" data-claim="opa-13">Open Policy Agent&#x27;s page on decision logs says each record includes the input that was sent with the question, which can hold details from the request being judged. <span class="claim-src">(<a href="https://www.openpolicyagent.org/docs/management-decision-logs" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-14" data-claim="opa-14">The Open Policy Agent blog, in an August 2025 post, says its creators and many colleagues from the company Styra have joined Apple. <span class="claim-src">(<a href="https://www.openpolicyagent.org/blog/note-from-teemu-tim-and-torin-to-the-open-policy-agent-community-2dbbfe494371" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-15" data-claim="opa-15">The same Open Policy Agent blog post says the project stays with the foundation at its top level, with unchanged governance and license. <span class="claim-src">(<a href="https://www.openpolicyagent.org/blog/note-from-teemu-tim-and-torin-to-the-open-policy-agent-community-2dbbfe494371" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-opa-16" data-claim="opa-16">Open Policy Agent&#x27;s support page lists companies that sell help with it, and says its maintainers have not vetted that list or endorsed anyone on it. <span class="claim-src">(<a href="https://www.openpolicyagent.org/support" rel="noopener noreferrer">www.openpolicyagent.org page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

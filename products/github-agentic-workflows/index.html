@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Agentic Workflows · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="GitHub Agentic Workflows">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/github-agentic-workflows/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>GitHub Agentic Workflows</h1>
+<p class="standfirst">Runs AI agents on repository chores inside GitHub Actions, from instructions in plain text.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>GitHub Agentic Workflows is an open-source tool from GitHub. You describe a chore in a Markdown file, and the tool turns it into a GitHub Actions workflow, GitHub&#x27;s system for running jobs on repository events or a schedule. An AI agent carries out the chore, with your choice of engine from several makers. It suits work that needs judgment, such as sorting new issues or looking into a failed build, and sits alongside ordinary automation.</p>
+<p>The tool is free; you pay for the model calls and the Actions machine time.</p>
+<p class="claim-src">From <a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" title="github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">GitHub page: gh-aw, README</a>, <a href="https://github.github.com/gh-aw/reference/faq/" title="github.github.com/gh-aw/reference/faq" rel="noopener noreferrer">github.github.com page: faq</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>The agent&#x27;s job can only read by default, and changes usually go through separate checked steps. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" title="github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">GitHub page: gh-aw, README</a>)</span></li>
+<li>Limits which network addresses the agent can reach. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/network/" title="github.github.com/gh-aw/reference/network" rel="noopener noreferrer">github.github.com page: network</a>)</span></li>
+<li>Can pause for a named person to approve before changes are applied. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/faq/" title="github.github.com/gh-aw/reference/faq" rel="noopener noreferrer">github.github.com page: faq</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>GitHub&#x27;s README asks for careful human supervision and says things can still go wrong. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" title="github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">GitHub page: gh-aw, README</a>)</span></li>
+<li>A security company reported in July 2026 that a public issue could steer an agent that had read access to an organization&#x27;s closed repositories into posting their content. <span class="claim-src">(<a href="https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/" title="noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos" rel="noopener noreferrer">noma.security page: gitlost how we tricked githubs ai agent into leaking private repos</a>, <a href="https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/" title="noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos" rel="noopener noreferrer">noma.security page: gitlost how we tricked githubs ai agent into leaking private repos</a>)</span></li>
+<li>GitHub withdrew releases 0.83.3 through 0.85.3 over a security flaw, by its README. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" title="github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">GitHub page: gh-aw, README</a>)</span></li>
+<li>macOS runners are not supported. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/faq/" title="github.github.com/gh-aw/reference/faq" rel="noopener noreferrer">github.github.com page: faq</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" title="github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md, read 2026-12-31" rel="noopener noreferrer">command-line tool</a>, <a class="form-word" href="https://github.github.com/gh-aw/reference/faq/" title="github.github.com/gh-aw/reference/faq, read 2026-12-31" rel="noopener noreferrer">hosted or cloud agent</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" title="github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-available/" title="blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-availab…, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>GitHub, README note on withdrawn releases</strong>, read December 31, 2026. GitHub&#x27;s README says releases from 0.83.3 up to, but not including, 0.85.4 had a security flaw and were withdrawn. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Noma Labs, GitLost research post</strong>, July 6, 2026. Noma Labs, a security company, reported on July 6, 2026 that a crafted issue in a public repository could lead an agentic workflow with wide read access to post content from the organization&#x27;s closed repositories. <span class="claim-src">(<a href="https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/" rel="noopener noreferrer">noma.security</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>Many more advisories exist, including later ones from December 2026 fixed in releases up to 1.4.6, and two published December 7, 2026 that list no patched version, one of them about workflows that allow certain bots.</p>
+<ul>
+<li><strong>The maker&#x27;s GitHub advisory, GHSA-9jxf-w4wc-5g93</strong>, October 14, 2026. The advisory says code inside the agent&#x27;s isolated space could steal the run&#x27;s access token and send it out. The maker&#x27;s GitHub advisory rates it Critical and lists 0.91.13 as patched. <span class="claim-src">(<a href="https://github.com/github/gh-aw/security/advisories/GHSA-9jxf-w4wc-5g93" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>The maker&#x27;s GitHub advisory, GHSA-x5hq-gjxf-pgxm</strong>, October 14, 2026. The advisory says a tool used while inspecting add-ons ran a command named by an attacker, without a gate. The maker&#x27;s GitHub advisory rates it Critical and lists 0.91.12 as patched. <span class="claim-src">(<a href="https://github.com/github/gh-aw/security/advisories/GHSA-x5hq-gjxf-pgxm" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>The maker&#x27;s GitHub advisory, GHSA-f7r8-5pqp-q5p4</strong>, October 14, 2026. The advisory says a connected tool client could slip extra options into commands the tool ran. The maker&#x27;s GitHub advisory rates it Critical and lists 0.91.12 as patched. <span class="claim-src">(<a href="https://github.com/github/gh-aw/security/advisories/GHSA-f7r8-5pqp-q5p4" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/github/gh-aw/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about GitHub Agentic Workflows; the advisories published on GitHub for its repositories, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-available/" title="blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-available" rel="noopener noreferrer">blog.github.com page: 10 28 github agentic workflows generally available</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" title="github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">GitHub page: gh-aw, README</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.github.com/gh-aw/reference/cost-management/" title="github.github.com/gh-aw/reference/cost-management" rel="noopener noreferrer">github.github.com page: cost management</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.github.com/gh-aw/reference/faq/" title="github.github.com/gh-aw/reference/faq" rel="noopener noreferrer">github.github.com page: faq</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.github.com/gh-aw/reference/network/" title="github.github.com/gh-aw/reference/network" rel="noopener noreferrer">github.github.com page: network</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/" title="noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos" rel="noopener noreferrer">noma.security page: gitlost how we tricked githubs ai agent into leaking private repos</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/github/gh-aw" title="github.com/github/gh-aw" rel="noopener noreferrer">GitHub page: gh-aw</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">Plan or account</p>
+<ul>
+<li class="claim" id="c-ghaw-03" data-claim="ghaw-03">GitHub announced on October 28, 2026 that it had left preview, for customers on Free, Team and Enterprise plans at github.com. <span class="claim-src">(<a href="https://blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-available/" rel="noopener noreferrer">blog.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-04" data-claim="ghaw-04">GitHub&#x27;s changelog says running a workflow on the standard Copilot engine needs a Copilot license. <span class="claim-src">(<a href="https://blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-available/" rel="noopener noreferrer">blog.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-05" data-claim="ghaw-05">The gh-aw FAQ says the tool costs nothing; you pay for model use, or spend Copilot allowance, and for the Actions machine time. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/faq/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-ghaw-01" data-claim="ghaw-01">The gh-aw README says you write repository chores for an AI agent in plain Markdown, with a settings block on top, and run them on GitHub Actions. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-02" data-claim="ghaw-02">The README says an add-on to GitHub&#x27;s command-line tool turns each such file into an ordinary GitHub Actions workflow. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-06" data-claim="ghaw-06">The README lists five built-in AI engines: Pi, Google Gemini, OpenAI Codex, Claude Code and GitHub Copilot. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-07" data-claim="ghaw-07">The README says the agent&#x27;s job can only read and runs isolated unless you change that, and changes to GitHub usually go through separate checked steps with narrow rights. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-08" data-claim="ghaw-08">The network page says that with nothing set, the agent can reach only basic infrastructure addresses. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/network/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-09" data-claim="ghaw-09">The gh-aw cost page lists default limits, among them 20 minutes for the agent step, a 1000 AI Credit ceiling per run and 5000 per workflow per day. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/cost-management/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-10" data-claim="ghaw-10">The cost page says one AI Credit, its unit for model spending, is worth one US cent. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/cost-management/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-11" data-claim="ghaw-11">The gh-aw FAQ says GitHub Actions carries out every run, and that the engine you pick also decides who handles data, namely GitHub Copilot services for Copilot, and the configured provider for the others. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/faq/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-12" data-claim="ghaw-12">The gh-aw FAQ says the Claude engine accepts an Anthropic access key or workload identity federation, and rejects a Claude subscription sign-in token. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/faq/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-13" data-claim="ghaw-13">The gh-aw FAQ says to use a Linux runner, because macOS runners cannot run the container jobs its network firewall needs. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/faq/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-14" data-claim="ghaw-14">The gh-aw FAQ says support on GitHub Enterprise Server, the self-hosted edition of GitHub, is unconfirmed. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/faq/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-15" data-claim="ghaw-15">The gh-aw FAQ says you can require a named person to approve before the agent&#x27;s changes are applied, using GitHub&#x27;s environment protection rules. <span class="claim-src">(<a href="https://github.github.com/gh-aw/reference/faq/" rel="noopener noreferrer">github.github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-ghaw-16" data-claim="ghaw-16">The README says versions from 0.83.3 up to, but not including, 0.85.4 had a security flaw and were withdrawn. <span class="claim-src">(<a href="https://github.com/github/gh-aw/blob/e68eb75e5d197aeba0c6c8d5057115a273087835/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

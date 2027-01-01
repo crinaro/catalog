@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Armor · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Model Armor">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/model-armor/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Model Armor</h1>
+<p class="standfirst">A Google Cloud service that checks what goes into a language model and what comes out of it.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>Model Armor screens prompts and replies, looking for planted instructions, attempts to get past safety rules, personal details and harmful content. Google says it can be used with models run on Google Cloud or elsewhere, reached through a web interface. It can be set to log what it finds (Cloud Logging must be on), or to return a verdict to block, which the service or application calling it has to enforce.</p>
+<p>Google says it keeps no prompt or reply content unless logging is on, and that its console starts with logging on for its Gemini platform under floor settings (baseline rules).</p>
+<p class="claim-src">From <a href="https://docs.cloud.google.com/model-armor/overview" title="docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page: model armor overview</a>, <a href="https://cloud.google.com/security/products/model-armor" title="cloud.google.com/security/products/model-armor" rel="noopener noreferrer">cloud.google.com page: model armor</a>, <a href="https://docs.cloud.google.com/model-armor/configure-logging" title="docs.cloud.google.com/model-armor/configure-logging" rel="noopener noreferrer">docs.cloud.google.com page: configure logging</a>, <a href="https://docs.cloud.google.com/model-armor/data-residency" title="docs.cloud.google.com/model-armor/data-residency" rel="noopener noreferrer">docs.cloud.google.com page: data location</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>It filters several kinds of harmful content at levels you set. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/overview" title="docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page: model armor overview</a>)</span></li>
+<li>There is a free tier, with a per-use price above it. <span class="claim-src">(<a href="https://cloud.google.com/security/products/model-armor" title="cloud.google.com/security/products/model-armor" rel="noopener noreferrer">cloud.google.com page: model armor</a>, <a href="https://cloud.google.com/security/products/model-armor" title="cloud.google.com/security/products/model-armor" rel="noopener noreferrer">cloud.google.com page: model armor</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Large files are skipped, text over 65,536 tokens is skipped by the injection and harmful-content checks, and only the first 256 web addresses are checked. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/quotas" title="docs.cloud.google.com/model-armor/quotas" rel="noopener noreferrer">docs.cloud.google.com page: quotas</a>, <a href="https://docs.cloud.google.com/model-armor/quotas" title="docs.cloud.google.com/model-armor/quotas" rel="noopener noreferrer">docs.cloud.google.com page: quotas</a>, <a href="https://docs.cloud.google.com/model-armor/quotas" title="docs.cloud.google.com/model-armor/quotas" rel="noopener noreferrer">docs.cloud.google.com page: quotas</a>, <a href="https://docs.cloud.google.com/model-armor/quotas" title="docs.cloud.google.com/model-armor/quotas" rel="noopener noreferrer">docs.cloud.google.com page: quotas</a>, <a href="https://docs.cloud.google.com/model-armor/quotas" title="docs.cloud.google.com/model-armor/quotas" rel="noopener noreferrer">docs.cloud.google.com page: quotas</a>)</span></li>
+<li>Most built-in links to other Google services check text only. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/integrations" title="docs.cloud.google.com/model-armor/integrations" rel="noopener noreferrer">docs.cloud.google.com page: integrations</a>, <a href="https://docs.cloud.google.com/model-armor/integrations" title="docs.cloud.google.com/model-armor/integrations" rel="noopener noreferrer">docs.cloud.google.com page: integrations</a>)</span></li>
+<li>The logging setting can write full prompts and replies into your logs. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/configure-logging" title="docs.cloud.google.com/model-armor/configure-logging" rel="noopener noreferrer">docs.cloud.google.com page: configure logging</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.cloud.google.com/model-armor/overview" title="docs.cloud.google.com/model-armor/overview, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.cloud.google.com/model-armor/overview" title="docs.cloud.google.com/model-armor/overview, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: SOC 2 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HIPAA BAA; DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use and zero-retention option <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>; default retention <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>; data residency <span class="term" tabindex="0" data-term="status-company-wide" aria-label="Stated for the whole company: The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.">stated for the whole company<span class="tip" aria-hidden="true">The only sentence found is about the maker as a whole and names no product, so check on the page whether it covers this one.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice about this product, and no advisory from the past two years, in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security and data-use notices about Model Armor; Google Cloud&#x27;s security bulletins page (the name was not on it); GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities (no entry found). These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://cloud.google.com/security/products/model-armor" title="cloud.google.com/security/products/model-armor" rel="noopener noreferrer">cloud.google.com page: model armor</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.cloud.google.com/model-armor/configure-logging" title="docs.cloud.google.com/model-armor/configure-logging" rel="noopener noreferrer">docs.cloud.google.com page: configure logging</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.cloud.google.com/model-armor/data-residency" title="docs.cloud.google.com/model-armor/data-residency" rel="noopener noreferrer">docs.cloud.google.com page: data location</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.cloud.google.com/model-armor/integrations" title="docs.cloud.google.com/model-armor/integrations" rel="noopener noreferrer">docs.cloud.google.com page: integrations</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.cloud.google.com/model-armor/overview" title="docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page: model armor overview</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.cloud.google.com/model-armor/quotas" title="docs.cloud.google.com/model-armor/quotas" rel="noopener noreferrer">docs.cloud.google.com page: quotas</a> <span class="claim-src">(read 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-mar-01" data-claim="mar-01">Google&#x27;s Model Armor overview calls it a service from Google Cloud that screens what goes into a language model (the prompt) and what comes back (the response). <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-02" data-claim="mar-02">Google&#x27;s Model Armor overview says it can be used whether your AI runs in Google Cloud or with another cloud company. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-03" data-claim="mar-03">Google&#x27;s Model Armor overview says it can block prompt injection and jailbreaks, which are inputs written to get a model past its safety rules or into actions nobody intended. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-04" data-claim="mar-04">Google&#x27;s Model Armor overview says it can find personal details and confidential material in prompts and replies using a companion service called Sensitive Data Protection, and can black them out when set up with that service&#x27;s templates (its advanced configuration). <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-05" data-claim="mar-05">Google&#x27;s Model Armor overview says it can filter hate speech, harassment, sexual or dangerous material and child abuse material, at strictness levels you set. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-06" data-claim="mar-06">Google&#x27;s Model Armor overview says the injection and jailbreak check reports no match on any input under three words. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-07" data-claim="mar-07">Google&#x27;s Model Armor overview describes an inspect-only mode, which does not stop the request and writes violations to Cloud Logging, which has to be turned on for the mode to tell you anything. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-08" data-claim="mar-08">Google&#x27;s Model Armor integrations page says that apart from the Gemini Enterprise link, its built-in hookups to other Google services check text only. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/integrations" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-09" data-claim="mar-09">Google&#x27;s Model Armor quotas page says an input file or image over the 4 MB limit is skipped, not partly scanned, and so is a document with more than 5 embedded images when image checking is on. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/quotas" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-10" data-claim="mar-10">Google&#x27;s Model Armor quotas page says only the first 256 web addresses in a message are checked. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/quotas" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-11" data-claim="mar-11">Google&#x27;s Model Armor logging page says a setting, log_sanitize_operations, writes the whole text of prompts and replies to the logs. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/configure-logging" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-12" data-claim="mar-12">Google Cloud&#x27;s Model Armor product page says a programming interface (a REST API) lets it protect models from Google, OpenAI, Anthropic, Meta&#x27;s Llama and others. <span class="claim-src">(<a href="https://cloud.google.com/security/products/model-armor" rel="noopener noreferrer">cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-13" data-claim="mar-13">Google Cloud&#x27;s Model Armor product page says the free tier covers up to 2 million tokens (the chunks of text a model counts) a month. <span class="claim-src">(<a href="https://cloud.google.com/security/products/model-armor" rel="noopener noreferrer">cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-14" data-claim="mar-14">Google Cloud&#x27;s Model Armor product page prices use above the free tier at 10 cents for each further million tokens. <span class="claim-src">(<a href="https://cloud.google.com/security/products/model-armor" rel="noopener noreferrer">cloud.google.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-mar-15" data-claim="mar-15">Google&#x27;s page on where Model Armor keeps data says the service processes prompts, replies and input files without storing them at rest; logging you turn on can still record them. <span class="claim-src">(<a href="https://docs.cloud.google.com/model-armor/data-residency" rel="noopener noreferrer">docs.cloud.google.com page</a>, read 2026-12-31; <a href="https://docs.cloud.google.com/model-armor/overview" rel="noopener noreferrer">second docs.cloud.google.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: Google Cloud documentation (license stated on <span data-host="cloud.google.com"><a href="https://cloud.google.com/" title="cloud.google.com" rel="noopener noreferrer">this cloud.google.com page</a>, read 2026-09-26</span>, and <span data-host="docs.cloud.google.com"><a href="https://docs.cloud.google.com/" title="docs.cloud.google.com" rel="noopener noreferrer">this docs.cloud.google.com page</a>, read 2026-09-24</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and the publisher does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

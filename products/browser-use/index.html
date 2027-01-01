@@ -26,7 +26,7 @@
 </header>
 <div class="note-wrap">
 <p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
-<p class="written">Rendered 2026-12-31</p>
+<p class="written">Rendered 2027-01-01</p>
 <div class="what-it-is" id="what-it-is">
 <p>Browser Use is an open-source browser agent. You give it a task, and the model works through it by writing Python code that drives the browser. The maker&#x27;s examples include gathering product lists and prices, researching across sites, filling in applications, signing in to portals and taking a cart to checkout. You can use it as a hosted agent through an API, from a command line, or as a library in your own code, in Python or TypeScript.</p>
 <p>The Python library carries the MIT license, a permissive open-source one. To start, you install it with uv or pip, two Python package tools, and sign in to save a key. By default it then uses Browser Use&#x27;s own model and a cloud browser. You can swap in your own Chrome with its logins, a local Chromium, or another model, for instance from OpenAI, Anthropic or Google. Its cloud browser costs $0.06 an hour, with residential proxy traffic (routed through home internet addresses) billed at $5 per GB.</p>
@@ -78,7 +78,7 @@
 </ul>
 <h3>Security advisories</h3>
 <ul>
-<li><strong>browser-use, CVE-2025-47241</strong>, May 4, 2025. The advisory says an attacker could reach restricted internal services if they craft a URL that tricks the allowed domains check in browser_use. browser-use rates it Critical and lists 0.1.45 as patched. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use/security/advisories/GHSA-x39x-9qw5-ghrf" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Browser-use, CVE-2025-47241</strong>, May 4, 2025. The advisory says an attacker could reach restricted internal services if they craft a URL that tricks the allowed domains check in browser_use. Browser-use rates it Critical and lists 0.1.45 as patched. <span class="claim-src">(<a href="https://github.com/browser-use/browser-use/security/advisories/GHSA-x39x-9qw5-ghrf" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>GitHub, CVE-2026-136453</strong>, November 24, 2026. The advisory says an attacker could send crafted URLs to the SecurityWatchdog and bypass domain restrictions, redirecting navigation to an arbitrary host and exposing sensitive data. GitHub rates it High and lists 1.0.0 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-4vv7-w5fq-6r65" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>GitHub, CVE-2026-105053</strong>, December 28, 2026. The advisory says an attacker could get a URL incorrectly allowed past the domain allowlist when an allowed address that includes its scheme is matched by prefix. GitHub rates it Medium. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-qvr5-m64v-f56m" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>

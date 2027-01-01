@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVIDIA NIM · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="NVIDIA NIM">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/nvidia-nim/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>NVIDIA NIM</h1>
+<p class="standfirst">Packaged containers that serve AI models on NVIDIA graphics processors.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>NVIDIA NIM is a set of containers, which are packaged programs, that serve AI models. Serving means keeping a model running so other programs can send it requests. For language models, each container holds one open-source engine, vLLM or SGLang, tuned by NVIDIA. You run the containers on your own NVIDIA hardware or a cloud account, and NVIDIA also hosts endpoints for trying models.</p>
+<p>There are two versions, plain NIM and a second one for production use with enterprise support terms.</p>
+<p class="claim-src">From <a href="https://developer.nvidia.com/nim" title="developer.nvidia.com/nim" rel="noopener noreferrer">developer.nvidia.com page: nim</a>, <a href="https://docs.nvidia.com/nim/large-language-models/latest/introduction.html" title="docs.nvidia.com/nim/large-language-models/latest/introduction.html" rel="noopener noreferrer">docs.nvidia.com page: large language models introduction</a>, <a href="https://docs.api.nvidia.com/nim/docs/api-quickstart" title="docs.api.nvidia.com/nim/docs/api-quickstart" rel="noopener noreferrer">docs.api.nvidia.com page: api quickstart</a>, <a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page: nim offerings</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Offers programming interfaces compatible with OpenAI&#x27;s. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/latest/introduction.html" title="docs.nvidia.com/nim/large-language-models/latest/introduction.html" rel="noopener noreferrer">docs.nvidia.com page: large language models introduction</a>)</span></li>
+<li>Can run on a machine with no internet connection once the model files are in place. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/deployment/air-gap-deployment.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/deployment/air-gap-deployment.md" rel="noopener noreferrer">docs.nvidia.com page: air gap deployment</a>)</span></li>
+<li>Plain NIM is free under its license terms, by the offerings page. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page: nim offerings</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The maker&#x27;s FAQ says production use needs a paid NVIDIA AI Enterprise license; its offerings page says one branch meant for production costs nothing under its license terms, without enterprise support. <span class="claim-src">(<a href="https://docs.api.nvidia.com/nim/docs/product" title="docs.api.nvidia.com/nim/docs/product" rel="noopener noreferrer">docs.api.nvidia.com page: product</a>, <a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page: nim offerings</a>)</span></li>
+<li>Plain NIM is not covered by NVIDIA&#x27;s enterprise support. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page: nim offerings</a>, <a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page: nim offerings</a>)</span></li>
+<li>Needs a supported NVIDIA graphics processor and a recent driver. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/get-started/prerequisites.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/get-started/prerequisites.md" rel="noopener noreferrer">docs.nvidia.com page: prerequisites</a>)</span></li>
+<li>Requests to the server are unencrypted by default, and it does not check the Anthropic access key sent by Claude Code. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/reference/environment-variables.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/reference/environment-variables.md" rel="noopener noreferrer">docs.nvidia.com page: environment variables</a>, <a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/ai-assistant-integrations/claude-code.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/ai-assistant-integrations/claude-code.md" rel="noopener noreferrer">docs.nvidia.com page: claude code</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Model server</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://developer.nvidia.com/nim" title="developer.nvidia.com/nim, read 2026-12-31" rel="noopener noreferrer">model server</a>, <a class="form-word" href="https://docs.api.nvidia.com/nim/docs/api-quickstart" title="docs.api.nvidia.com/nim/docs/api-quickstart, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://developer.nvidia.com/nim" title="developer.nvidia.com/nim, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a> and <a class="form-word" href="https://docs.api.nvidia.com/nim/docs/product" title="docs.api.nvidia.com/nim/docs/product, read 2026-12-31" rel="noopener noreferrer">a cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://developer.nvidia.com/nim" title="developer.nvidia.com/nim, read 2026-12-31" rel="noopener noreferrer">A container environment you run</a></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">Not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>: no page that could answer it is recorded as read.</li>
+<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>; where it can run <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>NVIDIA, NIM for LLMs release notes for release 2.1.8</strong>, read December 31, 2026. NVIDIA&#x27;s release notes say release 2.1.8 of its language model containers repairs 116 security issues, 5 of them critical, in the vLLM and SGLang images. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/release-notes.md" rel="noopener noreferrer">docs.nvidia.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>The toolkit is separate software that NIM&#x27;s setup pages tell people to install, at version 1.14.0 or later. Releases before 1.17.8 are affected by the two 2025 flaws, and releases up to 1.19.0 by the 2026 one. The same records list GPU Operator releases, which NIM&#x27;s page on deploying with the NIM Operator tells people to install.</p>
+<ul>
+<li><strong>GitHub Advisory Database, CVE-2025-23266</strong>, July 17, 2025. The advisory says a flaw in the startup hooks of NVIDIA&#x27;s Container Toolkit, which NIM&#x27;s setup requires, could let an attacker run code with elevated permissions. GitHub Advisory Database rates it Critical and lists NVIDIA Container Toolkit 1.17.8 and NVIDIA GPU Operator 25.3.2 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-vmg3-7v43-9g23" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>NVIDIA, CVE-2026-24260</strong>, June 30, 2026. The advisory says a timing flaw in NVIDIA&#x27;s Container Toolkit, which NIM&#x27;s setup requires, might allow running code, gaining higher privileges and tampering with data. NVIDIA rates it High and lists NVIDIA Container Toolkit 1.19.1 and NVIDIA GPU Operator 26.3.2 as patched. <span class="claim-src">(<a href="https://github.com/NVIDIA/product-security/tree/main/2026/5850" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub Advisory Database, CVE-2025-23267</strong>, July 17, 2025. The advisory says a crafted container image could misuse the same toolkit&#x27;s library cache step, which might lead to changed data or loss of service. GitHub Advisory Database rates it High and lists NVIDIA Container Toolkit 1.17.8 and NVIDIA GPU Operator 25.3.2 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-67jc-hmvg-q4c7" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about NVIDIA NIM; the advisories published on GitHub for its repositories, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://developer.nvidia.com/nim" title="developer.nvidia.com/nim" rel="noopener noreferrer">developer.nvidia.com page: nim</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.api.nvidia.com/nim/docs/api-quickstart" title="docs.api.nvidia.com/nim/docs/api-quickstart" rel="noopener noreferrer">docs.api.nvidia.com page: api quickstart</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.api.nvidia.com/nim/docs/product" title="docs.api.nvidia.com/nim/docs/product" rel="noopener noreferrer">docs.api.nvidia.com page: product</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page: nim offerings</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/release-notes.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/release-notes.md" rel="noopener noreferrer">docs.nvidia.com page: release notes</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/advanced-use-cases/payload-capture.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/advanced-use-cases/payload-capture.md" rel="noopener noreferrer">docs.nvidia.com page: payload capture</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/ai-assistant-integrations/claude-code.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/ai-assistant-integrations/claude-code.md" rel="noopener noreferrer">docs.nvidia.com page: claude code</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/deployment/air-gap-deployment.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/deployment/air-gap-deployment.md" rel="noopener noreferrer">docs.nvidia.com page: air gap deployment</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/get-started/prerequisites.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/get-started/prerequisites.md" rel="noopener noreferrer">docs.nvidia.com page: prerequisites</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/reference/environment-variables.md" title="docs.nvidia.com/nim/large-language-models/2.1.8/reference/environment-variables.md" rel="noopener noreferrer">docs.nvidia.com page: environment variables</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.nvidia.com/nim/large-language-models/latest/introduction.html" title="docs.nvidia.com/nim/large-language-models/latest/introduction.html" rel="noopener noreferrer">docs.nvidia.com page: large language models introduction</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/" title="www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products" rel="noopener noreferrer">nvidia.com page: product specific terms for ai products</a> <span class="claim-src">(read 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">Plan or account</p>
+<ul>
+<li class="claim" id="c-nimb-06" data-claim="nimb-06">NVIDIA&#x27;s NIM FAQ says any use that serves real users, or is more than building, testing, research or trial, needs an NVIDIA AI Enterprise license. <span class="claim-src">(<a href="https://docs.api.nvidia.com/nim/docs/product" rel="noopener noreferrer">docs.api.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-07" data-claim="nimb-07">NVIDIA&#x27;s NIM FAQ puts that license from $4500 a year for each graphics processor, or about $1 per hour for each in the cloud. <span class="claim-src">(<a href="https://docs.api.nvidia.com/nim/docs/product" rel="noopener noreferrer">docs.api.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-08" data-claim="nimb-08">NVIDIA&#x27;s NIM FAQ says Developer Program members can try the hosted programming interface for free and run downloadable services for research and building on 16 graphics processors at most. <span class="claim-src">(<a href="https://docs.api.nvidia.com/nim/docs/product" rel="noopener noreferrer">docs.api.nvidia.com page</a>, read 2026-12-31)</span></li>
+</ul>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-nimb-01" data-claim="nimb-01">NVIDIA&#x27;s NIM for LLMs introduction says each container bundles an open-source model engine, vLLM or SGLang, with NVIDIA&#x27;s own tuning. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/latest/introduction.html" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-02" data-claim="nimb-02">NVIDIA&#x27;s NIM developer page says you can run these model services yourself in clouds, data centers, and on RTX PCs and workstations. <span class="claim-src">(<a href="https://developer.nvidia.com/nim" rel="noopener noreferrer">developer.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-03" data-claim="nimb-03">NVIDIA&#x27;s NIM offerings page lists two versions of these services: plain NIM, and a second one built for production use. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-04" data-claim="nimb-04">NVIDIA&#x27;s offerings page says plain NIM costs nothing under its license terms and comes without NVIDIA&#x27;s business support. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-05" data-claim="nimb-05">NVIDIA&#x27;s offerings page says the long-term support line of the production version, called the Production Branch, needs a current NVIDIA AI Enterprise subscription. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-09" data-claim="nimb-09">NVIDIA&#x27;s NIM prerequisites page requires a supported NVIDIA graphics processor and driver version 580 or later. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/get-started/prerequisites.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-10" data-claim="nimb-10">NVIDIA&#x27;s air-gap page says a NIM can run with no internet connection once the model files have been brought over. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/deployment/air-gap-deployment.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-11" data-claim="nimb-11">NVIDIA&#x27;s Claude Code page says Claude Code can be pointed at a NIM, which requires a model able to call tools. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/ai-assistant-integrations/claude-code.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-12" data-claim="nimb-12">NVIDIA&#x27;s Claude Code page says the server does not check the Anthropic access key, so any filled-in text passes. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/ai-assistant-integrations/claude-code.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-13" data-claim="nimb-13">NVIDIA&#x27;s environment variables page says the SSL setting is off by default, so connections to the NIM&#x27;s programming interface are plain, unencrypted HTTP. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/reference/environment-variables.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-14" data-claim="nimb-14">NVIDIA&#x27;s payload capture page says the optional recorder stores prompts word for word, which can include personal data and secrets; it is off unless you turn it on. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/advanced-use-cases/payload-capture.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-15" data-claim="nimb-15">NVIDIA&#x27;s product terms say NIM containers that send usage reports offer a setting to switch them, and list service settings, usage data and hardware details as what is collected. <span class="claim-src">(<a href="https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/" rel="noopener noreferrer">www.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-16" data-claim="nimb-16">NVIDIA&#x27;s product terms say NIM_TELEMETRY_MODE=0 turns usage reporting off and 1 turns it on. <span class="claim-src">(<a href="https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/" rel="noopener noreferrer">www.nvidia.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-nimb-17" data-claim="nimb-17">NVIDIA&#x27;s release 2.1.8 notes say it repairs 116 security issues, 5 rated critical, in the vLLM and SGLang images. <span class="claim-src">(<a href="https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/release-notes.md" rel="noopener noreferrer">docs.nvidia.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

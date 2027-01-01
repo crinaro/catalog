@@ -26,7 +26,7 @@
 </header>
 <div class="note-wrap">
 <p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
-<p class="written">Rendered 2026-12-31</p>
+<p class="written">Rendered 2027-01-01</p>
 <div class="what-it-is" id="what-it-is">
 <p>An open-source add-on (MIT license) for Claude Code and Codex, two AI coding agents. The maker calls it a harness: the layer that supplies tools, memory and controls around an AI model. It comes from RuvNet and was previously named Claude Flow. The problem it names: in Claude Code by itself, agents work in isolation, are coordinated by hand and remember only within one session.</p>
 <p>You run npx ruflo@latest init in a project folder, which adds agents, hooks (scripts fired at set moments), memory and an MCP server, a plug-in that AI tools can call. Then you give Claude Code a task. Codex and other tools that speak MCP can connect too, and its console also runs in a plain terminal. Inside Claude Code, the console shows what agents are doing, with token use and cost.</p>
@@ -72,8 +72,8 @@
 <h2 id="notices">Published notices and reports</h2>
 <h3>Security advisories</h3>
 <ul>
-<li><strong>ruvnet, GHSA-5pxg-x8g8-fw4j</strong>, November 5, 2026. The advisory says an MCP caller could get Chromium to run a command on the host when caller-supplied args reach browser_open launch flags. ruvnet rates it Critical and lists 3.71.4 as patched. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo/security/advisories/GHSA-5pxg-x8g8-fw4j" rel="noopener noreferrer">github.com</a>)</span></li>
-<li><strong>ruvnet, CVE-2026-59726</strong>, July 1, 2026. The advisory says an unauthenticated network attacker could gain shell access and read provider API keys on any default docker-compose deployment with the MCP bridge exposed. ruvnet rates it Critical and lists 3.16.3 as patched. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo/security/advisories/GHSA-c4hm-4h84-2cf3" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Ruvnet, GHSA-5pxg-x8g8-fw4j</strong>, November 5, 2026. The advisory says an MCP caller could get Chromium to run a command on the host when caller-supplied args reach browser_open launch flags. Ruvnet rates it Critical and lists 3.71.4 as patched. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo/security/advisories/GHSA-5pxg-x8g8-fw4j" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Ruvnet, CVE-2026-59726</strong>, July 1, 2026. The advisory says an unauthenticated network attacker could gain shell access and read provider API keys on any default docker-compose deployment with the MCP bridge exposed. Ruvnet rates it Critical and lists 3.16.3 as patched. <span class="claim-src">(<a href="https://github.com/ruvnet/ruflo/security/advisories/GHSA-c4hm-4h84-2cf3" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>GitHub, CVE-2026-158889</strong>, December 23, 2026. The advisory says an attacker on the network path or running a malicious IPFS gateway could serve a forged plugin registry, so users install the attacker&#x27;s packages with default permissions. GitHub rates it High. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-hf7x-gg8c-254r" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>
 <p><a href="https://github.com/ruvnet/ruflo/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>

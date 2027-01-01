@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pgvector · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="pgvector">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/pgvector/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>pgvector</h1>
+<p class="standfirst">A free, open-code add-on that lets the Postgres database search by closeness of meaning, for AI applications.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>It keeps the number lists that stand for the meaning of text or images inside a database that a team already runs, next to its other records. Without an index it checks for the true closest matches; optional indexes trade some accuracy for speed. The team running Postgres installs it, or finds it ready in many hosted Postgres services, which are separate products with their own terms and prices.</p>
+<p>Its license allows free use and change.</p>
+<p class="claim-src">From <a href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">GitHub page: pgvector, README</a>, <a href="https://github.com/pgvector/pgvector/blob/master/LICENSE" title="github.com/pgvector/pgvector/blob/master/LICENSE" rel="noopener noreferrer">GitHub page: pgvector, LICENSE</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>No second database to run: search data sits beside ordinary records. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">GitHub page: pgvector, README</a>)</span></li>
+<li>Database copies and restores cover the search data too. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">GitHub page: pgvector, README</a>)</span></li>
+<li>Ordinary Postgres features, such as combining tables, stay available. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">GitHub page: pgvector, README</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Fast indexed searches can miss matches. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">GitHub page: pgvector, README</a>)</span></li>
+<li>Customers sharing one index can affect each other&#x27;s results. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">GitHub page: pgvector, README</a>)</span></li>
+<li>Indexes have size limits for each item&#x27;s number list. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">GitHub page: pgvector, README</a>)</span></li>
+<li>Older releases have memory flaws in index building, listed under notices. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/CHANGELOG.md" title="github.com/pgvector/pgvector/blob/master/CHANGELOG.md" rel="noopener noreferrer">GitHub page: pgvector, CHANGELOG</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-context-and-tools">Company knowledge for agents</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md, read 2026-12-31" rel="noopener noreferrer">server you run</a>, <a class="form-word" href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md, read 2026-12-31" rel="noopener noreferrer">plugin or content pack</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Security advisories</h3>
+<ul>
+<li><strong>U.S. National Vulnerability Database, CVE-2026-103484</strong>, October 1, 2026. The advisory says before 0.8.7, a database user building an IVFFlat index could write outside its memory, which can lead to running their own code; score 8.8, supplied by the body that filed the record; release 1.0.0 is newer and carries the fix. U.S. National Vulnerability Database rates it High and lists pgvector 0.8.7 as patched. <span class="claim-src">(<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103484" rel="noopener noreferrer">nvd.nist.gov</a>)</span></li>
+<li><strong>U.S. National Vulnerability Database, CVE-2026-18022</strong>, July 29, 2026. The advisory says before 0.8.6, a related number-handling flaw in building IVFFlat indexes on 32-bit systems could lead to running code; score 8.8, supplied by the filing body. U.S. National Vulnerability Database rates it High and lists pgvector 0.8.6 as patched. <span class="claim-src">(<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18022" rel="noopener noreferrer">nvd.nist.gov</a>)</span></li>
+<li><strong>U.S. National Vulnerability Database, CVE-2026-3172</strong>, February 25, 2026. The advisory says releases 0.6.0 through 0.8.1 let a database user, while an HNSW index was built in parallel, read data from other tables or crash the server; score 8.1, supplied by the filing body. U.S. National Vulnerability Database rates it High and lists pgvector 0.8.2 as patched. <span class="claim-src">(<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3172" rel="noopener noreferrer">nvd.nist.gov</a>)</span></li>
+</ul>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about pgvector; the advisories published on GitHub for pgvector/pgvector, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities; records about other products that use pgvector were left out. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/pgvector/pgvector/blob/master/CHANGELOG.md" title="github.com/pgvector/pgvector/blob/master/CHANGELOG.md" rel="noopener noreferrer">GitHub page: pgvector, CHANGELOG</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/pgvector/pgvector/blob/master/LICENSE" title="github.com/pgvector/pgvector/blob/master/LICENSE" rel="noopener noreferrer">GitHub page: pgvector, LICENSE</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/pgvector/pgvector/blob/master/README.md" title="github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">GitHub page: pgvector, README</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/pgvector/pgvector" title="github.com/pgvector/pgvector" rel="noopener noreferrer">GitHub page: pgvector</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-pgv-01" data-claim="pgv-01">pgvector&#x27;s README describes a free, open-code add-on that lets the Postgres database find items closest in meaning. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-02" data-claim="pgv-02">pgvector&#x27;s README says the lists of numbers that stand for meaning, called vectors, are kept in the same database as everything else. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-03" data-claim="pgv-03">pgvector&#x27;s README gives Postgres version 15 or newer as the requirement. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-04" data-claim="pgv-04">pgvector&#x27;s changelog says release 1.0.0, dated December 8, 2026, no longer supports Postgres 13 and 14. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/CHANGELOG.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-05" data-claim="pgv-05">pgvector&#x27;s README says that unless an index is added, a search checks for the true closest matches and misses none. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-06" data-claim="pgv-06">pgvector&#x27;s README says adding an approximate index makes searches faster, may miss some matches and changes which results come back. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-07" data-claim="pgv-07">pgvector&#x27;s README says its HNSW index type searches better than its IVFFlat type, while taking longer to build and needing more memory. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-08" data-claim="pgv-08">pgvector&#x27;s README says an index on the standard vector type holds at most 2,000 numbers per item, and other number types allow more. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-09" data-claim="pgv-09">pgvector&#x27;s README says where several customers share one approximate index, one customer&#x27;s data can change what another&#x27;s searches find and how fast. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-10" data-claim="pgv-10">pgvector&#x27;s README says its data goes through Postgres&#x27;s change log, so database copies and restoring to an earlier moment work with it. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-11" data-claim="pgv-11">pgvector&#x27;s README says many companies that host Postgres already include it. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-12" data-claim="pgv-12">pgvector&#x27;s README says after installing, it has to be switched on separately in every database that uses it. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-13" data-claim="pgv-13">pgvector&#x27;s license file lets anyone use, change and pass on the software and its documents at no charge, with no signed contract, as long as its notice travels with copies. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/LICENSE" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-14" data-claim="pgv-14">pgvector&#x27;s changelog says release 1.0.0 turned on by default a setting that keeps scanning an HNSW index for more matches. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/CHANGELOG.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-15" data-claim="pgv-15">pgvector&#x27;s changelog says release 0.8.7, dated October 1, 2026, repaired a memory flaw in building IVFFlat indexes. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/CHANGELOG.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-pgv-16" data-claim="pgv-16">pgvector&#x27;s README lists Docker, a tool for running software in packaged containers, among the ways to install it on Windows. <span class="claim-src">(<a href="https://github.com/pgvector/pgvector/blob/master/README.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

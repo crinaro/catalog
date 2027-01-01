@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft Entra Agent ID · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Microsoft Entra Agent ID">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/microsoft-entra-agent-id/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Microsoft Entra Agent ID</h1>
+<p class="standfirst">Microsoft&#x27;s service for giving AI agents their own identities, with access rules and a person or group answerable for each.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>Agent ID lets an organization register an agent as an identity of its own; an agent can act as itself or for a signed-in user. It builds on Microsoft Entra, Microsoft&#x27;s sign-in and directory service in the cloud. It works with agents built with Microsoft tools and with others, using OAuth 2.0, MCP and A2A.</p>
+<p>Each agent identity has a sponsor who answers for its purpose, and Microsoft advises assigning an owner to manage it. The identity itself is open to Entra customers; several protections need higher Microsoft licenses.</p>
+<p class="claim-src">From <a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page: what is microsoft entra agent id</a>, <a href="https://learn.microsoft.com/en-us/entra/agent-id/best-practices-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/best-practices-agent-id" rel="noopener noreferrer">learn.microsoft.com page: best practices agent id</a>, <a href="https://learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" title="learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" rel="noopener noreferrer">learn.microsoft.com page: microsoft entra sdk for agent identities</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Agents are blocked from holding many of the most powerful administrator roles. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id" rel="noopener noreferrer">learn.microsoft.com page: authorization agent id</a>)</span></li>
+<li>Sign-ins and activity of agents are recorded. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page: what is microsoft entra agent id</a>)</span></li>
+<li>It covers agents made on other platforms too. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page: what is microsoft entra agent id</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>Conditional Access, risk scoring and other protections need extra licenses, and the pages state the plans differently. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page: what is microsoft entra agent id</a>, <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id" title="learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id" rel="noopener noreferrer">learn.microsoft.com page: agent id</a>, <a href="https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents" title="learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents" rel="noopener noreferrer">learn.microsoft.com page: concept risky agents</a>)</span></li>
+<li>Some parts are still in preview, including Conditional Access protections for agents that act for a signed-in user. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id" title="learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id" rel="noopener noreferrer">learn.microsoft.com page: agent id</a>)</span></li>
+<li>Microsoft says some of the sidecar helper&#x27;s addresses hand out tokens without a check, so the agent must reach it over localhost in the same network namespace. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" title="learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" rel="noopener noreferrer">learn.microsoft.com page: microsoft entra sdk for agent identities</a>, <a href="https://learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" title="learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" rel="noopener noreferrer">learn.microsoft.com page: microsoft entra sdk for agent identities</a>, <a href="https://learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" title="learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" rel="noopener noreferrer">learn.microsoft.com page: microsoft entra sdk for agent identities</a>)</span></li>
+<li>In April 2026 researchers reported a flaw that let an Agent ID admin take over app identities (service principals) that had nothing to do with agents; they say it is fixed. <span class="claim-src">(<a href="https://www.silverfort.com/blog/agent-id-administrator-scope-overreach-service-principal-takeover-in-entra-id/" title="www.silverfort.com/blog/agent-id-administrator-scope-overreach-service-principal-takeover…" rel="noopener noreferrer">silverfort.com page: agent id administrator scope overreach service principal takeover in entra id</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-cross-cutting">Security and secrets</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id, read 2026-12-31" rel="noopener noreferrer">hosted service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id, read 2026-12-31" rel="noopener noreferrer">A cloud service</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: ISO/IEC 27001 (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HIPAA BAA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); HITRUST (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); GDPR (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>); DPA (<span class="term" tabindex="0" data-term="mark-company-wide" aria-label="company-wide: The mark rests on a sentence that names no product, so check on the page whether it covers this one.">company-wide<span class="tip" aria-hidden="true">The mark rests on a sentence that names no product, so check on the page whether it covers this one.</span></span>).</li>
+<li><strong>Data</strong>: Training use, default retention, zero-retention option and data residency <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Hosted by the maker; model provider and where it can run <span class="term" tabindex="0" data-term="status-not-stated" aria-label="Not stated on the pages read: We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.">not stated on the pages read<span class="tip" aria-hidden="true">We read a page that could answer and have no checked sentence from it that does. It says nothing about what the maker does.</span></span>.</li>
+<li><strong>Details</strong>: What the maker&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31: <a href="https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-dod-il5" rel="noopener noreferrer">trust page, learn.microsoft.com</a>.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Qualys, Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface</strong>, December 1, 2026. Qualys, a security company, reported that one administrator consent on an agent blueprint passes permissions to every agent under it, without a consent event for each; it says this is by design and that blueprints should be treated as highly privileged. <span class="claim-src">(<a href="https://blog.qualys.com/qualys-insights/2026/12/01/blueprint-inheritance-abuse-in-entra-agent-id-a-hidden-attack-surface" rel="noopener noreferrer">blog.qualys.com</a>)</span></li>
+<li><strong>Silverfort, Agent ID Administrator scope overreach: Service Principal takeover in Entra ID</strong>, April 23, 2026. Silverfort, a security company, reported that someone holding just Microsoft&#x27;s Agent ID Administrator role was able to seize app identities (service principals) unrelated to agents, and says Microsoft has fixed this in every cloud. <span class="claim-src">(<a href="https://www.silverfort.com/blog/agent-id-administrator-scope-overreach-service-principal-takeover-in-entra-id/" rel="noopener noreferrer">silverfort.com</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>These advisories concern Microsoft&#x27;s Microsoft.Identity.Web libraries, which its Agent ID setup pages name for agents written in C# with ASP.NET Core, not the Agent ID service.</p>
+<ul>
+<li><strong>Microsoft, GHSA-699m-v2jh-245p</strong>, October 21, 2026. The advisory says web applications with interactive sign-in could mishandle which signed-in user a call to another service was made for; the advisory says services without that sign-in flow are not affected. Microsoft rates it Medium and lists Microsoft.Identity.Web 3.16.0 and 4.16.1 as patched. <span class="claim-src">(<a href="https://github.com/AzureAD/microsoft-identity-web/security/advisories/GHSA-699m-v2jh-245p" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Microsoft, GHSA-rpq8-q44m-2rpg</strong>, April 9, 2025. The advisory says under some conditions, client secrets or certificate details could be written to an application&#x27;s service logs. Microsoft rates it Medium and lists Microsoft.Identity.Web 3.8.2 as patched. <span class="claim-src">(<a href="https://github.com/AzureAD/microsoft-identity-web/security/advisories/GHSA-rpq8-q44m-2rpg" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/AzureAD/microsoft-identity-web/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which certificates name this product in their scope?</li>
+<li>How long is our data kept on our plan, and where?</li>
+<li>How does the maker notify customers of a security event?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Microsoft Entra Agent ID; the advisories published on GitHub for AzureAD/microsoft-identity-web, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id" rel="noopener noreferrer">learn.microsoft.com page: authorization agent id</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/entra/agent-id/best-practices-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/best-practices-agent-id" rel="noopener noreferrer">learn.microsoft.com page: best practices agent id</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" title="learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" rel="noopener noreferrer">learn.microsoft.com page: microsoft entra sdk for agent identities</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" title="learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page: what is microsoft entra agent id</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview" title="learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview" rel="noopener noreferrer">learn.microsoft.com page: agent id governance overview</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents" title="learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents" rel="noopener noreferrer">learn.microsoft.com page: concept risky agents</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id" title="learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id" rel="noopener noreferrer">learn.microsoft.com page: agent id</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.silverfort.com/blog/agent-id-administrator-scope-overreach-service-principal-takeover-in-entra-id/" title="www.silverfort.com/blog/agent-id-administrator-scope-overreach-service-principal-takeover…" rel="noopener noreferrer">silverfort.com page: agent id administrator scope overreach service principal takeover in entra id</a> <span class="claim-src">(read 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-eaid-01" data-claim="eaid-01">Microsoft&#x27;s overview page calls Agent ID a framework that stretches Entra&#x27;s identity and security features to AI agents. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-03" data-claim="eaid-03">Microsoft&#x27;s overview page says it also covers agents made outside Microsoft, for example on AWS Bedrock or n8n, through a helper service or federated sign-in. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-04" data-claim="eaid-04">Microsoft&#x27;s overview page says each agent sign-in and action is recorded in logs. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-05" data-claim="eaid-05">Microsoft&#x27;s overview page says any Microsoft Entra customer can get Agent ID. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-06" data-claim="eaid-06">Microsoft&#x27;s overview page says bringing Microsoft&#x27;s security features to agents calls for a Microsoft 365 E7 license. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-07" data-claim="eaid-07">Microsoft&#x27;s Conditional Access page says rules for agents call for an E7 license, or for Agent 365 together with either Entra P1 or an E3 plan. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-08" data-claim="eaid-08">Microsoft&#x27;s ID Protection page says its dynamic risk assessment for agents, still in preview, requires Microsoft 365 E7. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-09" data-claim="eaid-09">Microsoft&#x27;s Conditional Access page says the protections for assistive agents, ones that act alongside a person, are still in preview. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-10" data-claim="eaid-10">Microsoft&#x27;s authorization page says agents are barred from many powerful roles, among them Global Administrator and User Administrator. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-11" data-claim="eaid-11">Microsoft&#x27;s setup page describes a sidecar, a small helper program run beside your agent, that gets its access tokens. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-12" data-claim="eaid-12">Microsoft&#x27;s setup page says to put the agent and that sidecar in one shared network namespace and reach it only over localhost, because some of its addresses hand out tokens without a check. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-13" data-claim="eaid-13">Microsoft&#x27;s guidance says each agent identity needs a sponsor, a person or group answerable for why the agent exists. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/agent-id/best-practices-agent-id" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-eaid-14" data-claim="eaid-14">Microsoft&#x27;s governance page says that when a sponsor is leaving, their manager can take over the role automatically. <span class="claim-src">(<a href="https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview" rel="noopener noreferrer">learn.microsoft.com page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

@@ -141,7 +141,7 @@
 <ul>
 <li><strong>Harness</strong>: the program that runs the agent. It holds the conversation, chooses which tools to call and sends each request to a model. It runs in one of three places: on your machine, in a container environment you run, or only as a cloud service its vendor runs.</li>
 <li><strong>Proxy</strong>: a program between the harness and the models, also called a gateway. The harness talks to it as if it were one provider, and it forwards each request to whichever provider or local server it is set up for.</li>
-<li><strong>Model server</strong>: a program that loads a model and answers requests at an address you control: on your own machine, or on a server or cloud account of yours. <a class="src" href="../../products/llama-cpp-server/">llama.cpp server</a>, <a class="src" href="../../products/lm-studio/">LM Studio</a>, <a class="src" href="../../products/mlx-lm-server/">MLX-LM server</a>, <a class="src" href="../../products/ollama-app-and-cloud-models/">Ollama (app and cloud models)</a>, <a class="src" href="../../products/omlx/">oMLX</a>, <a class="src" href="../../products/vllm/">vLLM</a> are model servers.</li>
+<li><strong>Model server</strong>: a program that loads a model and answers requests at an address you control: on your own machine, or on a server or cloud account of yours. <a class="src" href="../../products/kserve/">KServe</a>, <a class="src" href="../../products/llama-cpp-server/">llama.cpp server</a>, <a class="src" href="../../products/lm-studio/">LM Studio</a>, <a class="src" href="../../products/mlx-lm-server/">MLX-LM server</a>, <a class="src" href="../../products/nvidia-nim/">NVIDIA NIM</a>, <a class="src" href="../../products/ollama-app-and-cloud-models/">Ollama (app and cloud models)</a>, <a class="src" href="../../products/omlx/">oMLX</a>, <a class="src" href="../../products/ray-serve/">Ray Serve</a>, <a class="src" href="../../products/tensorrt-llm/">TensorRT-LLM</a>, <a class="src" href="../../products/vllm/">vLLM</a> are model servers.</li>
 <li><strong>The model company's cloud</strong>: the company that makes or serves the model runs it on its own servers and answers requests over the internet, through its own service: Anthropic's, OpenAI's or Ollama's cloud models, for example. The company named beside it is the one running the servers, and the compliance items are that company's.</li>
 <li><strong>A cloud provider's model service</strong>: a cloud provider runs another maker's models in its own service, such as Amazon Bedrock, Microsoft Foundry or Google Vertex AI, where an organization can set up private instances in its own cloud account. The compliance items are the cloud provider's.</li>
 </ul>
@@ -161,7 +161,7 @@
 <li><a class="src" href="../by-layer/">The products at each layer</a>: every product, at each layer it works at, grouped by the form it comes in.</li>
 </ul>
 <div class="small-print">
-<p class="written">Rendered 2026-12-31</p>
+<p class="written">Rendered 2027-01-01</p>
 </div>
 <div class="foot">
 <p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>

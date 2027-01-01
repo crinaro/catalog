@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ray Serve · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="Ray Serve">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/ray-serve/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>Ray Serve</h1>
+<p class="standfirst">A Python library that serves AI models and program logic across a cluster.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2027-01-01</p>
+<div class="what-it-is" id="what-it-is">
+<p>Ray Serve is the serving part of Ray, an open-source framework that spreads work over many computers, called a cluster. You install it as a Python package. It can serve many kinds of models, as well as ordinary Python code, behind an interface other programs call. For large language models it offers an interface compatible with OpenAI&#x27;s and can use engines such as vLLM and SGLang.</p>
+<p>The free library is separate from Anyscale, a paid hosted platform built by the team behind Ray.</p>
+<p class="claim-src">From <a href="https://docs.ray.io/en/latest/serve/index.html" title="docs.ray.io/en/latest/serve" rel="noopener noreferrer">docs.ray.io page: serve</a>, <a href="https://docs.ray.io/en/latest/serve/llm/index.html" title="docs.ray.io/en/latest/serve/llm" rel="noopener noreferrer">docs.ray.io page: llm</a>, <a href="https://www.ray.io/" title="www.ray.io" rel="noopener noreferrer">ray.io home page</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>Lets several models and business steps be combined into one service written in Python. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/index.html" title="docs.ray.io/en/latest/serve" rel="noopener noreferrer">docs.ray.io page: serve</a>)</span></li>
+<li>Lets you share graphics processors by giving a model a fraction of one. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/index.html" title="docs.ray.io/en/latest/serve" rel="noopener noreferrer">docs.ray.io page: serve</a>)</span></li>
+<li>Can add and remove copies of a model as traffic changes. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/autoscaling-guide.html" title="docs.ray.io/en/latest/serve/autoscaling-guide.html" rel="noopener noreferrer">docs.ray.io page: autoscaling guide</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>The maker says protection must come from outside the cluster, which runs any code it is handed. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/ray-security/index.html" title="docs.ray.io/en/latest/ray-security" rel="noopener noreferrer">docs.ray.io page: ray security</a>)</span></li>
+<li>Usage data is collected by default unless you turn it off; in an interactive console Ray asks first. A local development cluster started with ray.init() is left out, except on a nightly build. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/cluster/usage-stats.html" title="docs.ray.io/en/latest/cluster/usage-stats.html" rel="noopener noreferrer">docs.ray.io page: usage stats</a>, <a href="https://docs.ray.io/en/latest/cluster/usage-stats.html" title="docs.ray.io/en/latest/cluster/usage-stats.html" rel="noopener noreferrer">docs.ray.io page: usage stats</a>, <a href="https://docs.ray.io/en/latest/cluster/usage-stats.html" title="docs.ray.io/en/latest/cluster/usage-stats.html" rel="noopener noreferrer">docs.ray.io page: usage stats</a>)</span></li>
+<li>Support for Windows is in beta, and running a cluster of several machines on it is experimental and untested. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/ray-overview/installation.html" title="docs.ray.io/en/latest/ray-overview/installation.html" rel="noopener noreferrer">docs.ray.io page: installation</a>, <a href="https://docs.ray.io/en/latest/ray-overview/installation.html" title="docs.ray.io/en/latest/ray-overview/installation.html" rel="noopener noreferrer">docs.ray.io page: installation</a>)</span></li>
+<li>A deployment starts with a single copy by default. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/autoscaling-guide.html" title="docs.ray.io/en/latest/serve/autoscaling-guide.html" rel="noopener noreferrer">docs.ray.io page: autoscaling guide</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Model server</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-serving">Model hosting</a> (main layer)</td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://docs.ray.io/en/latest/serve/index.html" title="docs.ray.io/en/latest/serve, read 2026-12-31" rel="noopener noreferrer">library</a>, <a class="form-word" href="https://docs.ray.io/en/latest/serve/production-guide/index.html" title="docs.ray.io/en/latest/serve/production-guide, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://docs.ray.io/en/latest/ray-overview/installation.html" title="docs.ray.io/en/latest/ray-overview/installation.html, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://docs.ray.io/en/latest/serve/production-guide/index.html" title="docs.ray.io/en/latest/serve/production-guide, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><a class="form-word" href="https://docs.ray.io/en/latest/ray-overview/installation.html" title="docs.ray.io/en/latest/ray-overview/installation.html, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://docs.ray.io/en/latest/serve/production-guide/index.html" title="docs.ray.io/en/latest/serve/production-guide, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-stated" aria-label="Stated on the maker&#x27;s page: A sentence on the maker&#x27;s page answers it for this product.">stated on the maker&#x27;s page<span class="tip" aria-hidden="true">A sentence on the maker&#x27;s page answers it for this product.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination, unverified after 2027-03-31.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<h3>Notices and reports</h3>
+<ul>
+<li><strong>Oligo Security, ShadowRay 2.0 research post</strong>, November 18, 2025. Oligo Security reported in November 2025 that attackers were using exposed Ray clusters with no authentication to run cryptocurrency mining and data-stealing tools, through CVE-2023-48022, which the maintainers dispute because Ray expects a controlled network. <span class="claim-src">(<a href="https://www.oligo.security/blog/shadowray-2-0-attackers-turn-ai-against-itself-in-global-campaign-that-hijacks-ai-into-self-propagating-botnet" rel="noopener noreferrer">oligo.security</a>)</span></li>
+</ul>
+<h3>Security advisories</h3>
+<p>These are records for the whole Ray package, which includes Serve, and others exist besides these. The maker&#x27;s authentication page says version 2.61 turns the token on by default for every cluster.</p>
+<ul>
+<li><strong>The maker&#x27;s GitHub advisory, CVE-2025-62593</strong>, November 26, 2025. The advisory says a web page opened in Safari or Firefox could reach a developer&#x27;s local Ray service and run code. The maker&#x27;s GitHub advisory rates it Critical and lists 2.52.0 as patched. CISA&#x27;s catalog lists it as exploited, added August 17, 2026. <span class="claim-src">(<a href="https://github.com/ray-project/ray/security/advisories/GHSA-q279-jhrf-cc6v" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>GitHub Advisory Database, CVE-2025-34351</strong>, November 27, 2025. The advisory says token authentication, new at that time, was switched off by default in releases up to 2.52.0, so anyone who could reach the management interfaces could submit jobs and run code. GitHub Advisory Database rates it Critical and lists no patched version. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-gx77-xgc2-4888" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>The maker&#x27;s GitHub advisory, CVE-2026-126195</strong>, December 3, 2026. The advisory says reading a crafted NumPy data file with Ray Data could run an attacker&#x27;s code. The maker&#x27;s GitHub advisory rates it High and lists 2.57.0 as patched. <span class="claim-src">(<a href="https://github.com/ray-project/ray/security/advisories/GHSA-3pfc-79r8-p8r7" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>The maker&#x27;s GitHub advisory, CVE-2026-57516</strong>, July 1, 2026. The advisory says reading a crafted dataset with the webdataset reader could run an attacker&#x27;s code. The maker&#x27;s GitHub advisory rates it High and lists 2.56.0 as patched. <span class="claim-src">(<a href="https://github.com/ray-project/ray/security/advisories/GHSA-hhrp-gw25-jr43" rel="noopener noreferrer">github.com</a>)</span></li>
+</ul>
+<p><a href="https://github.com/ray-project/ray/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about Ray Serve; the advisories published on GitHub for its repositories, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://docs.ray.io/en/latest/cluster/usage-stats.html" title="docs.ray.io/en/latest/cluster/usage-stats.html" rel="noopener noreferrer">docs.ray.io page: usage stats</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.ray.io/en/latest/ray-overview/installation.html" title="docs.ray.io/en/latest/ray-overview/installation.html" rel="noopener noreferrer">docs.ray.io page: installation</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.ray.io/en/latest/ray-security/index.html" title="docs.ray.io/en/latest/ray-security" rel="noopener noreferrer">docs.ray.io page: ray security</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.ray.io/en/latest/ray-security/token-auth.html" title="docs.ray.io/en/latest/ray-security/token-auth.html" rel="noopener noreferrer">docs.ray.io page: token auth</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.ray.io/en/latest/serve/autoscaling-guide.html" title="docs.ray.io/en/latest/serve/autoscaling-guide.html" rel="noopener noreferrer">docs.ray.io page: autoscaling guide</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.ray.io/en/latest/serve/index.html" title="docs.ray.io/en/latest/serve" rel="noopener noreferrer">docs.ray.io page: serve</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.ray.io/en/latest/serve/llm/index.html" title="docs.ray.io/en/latest/serve/llm" rel="noopener noreferrer">docs.ray.io page: llm</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://docs.ray.io/en/latest/serve/production-guide/index.html" title="docs.ray.io/en/latest/serve/production-guide" rel="noopener noreferrer">docs.ray.io page: production guide</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://pytorch.org/blog/pytorch-foundation-welcomes-ray-to-deliver-a-unified-open-source-ai-compute-stack/" title="pytorch.org/blog/pytorch-foundation-welcomes-ray-to-deliver-a-unified-open-source-ai-comp…" rel="noopener noreferrer">pytorch.org page: pytorch foundation welcomes ray to deliver a unified open source ai compute stack</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://www.ray.io/" title="www.ray.io" rel="noopener noreferrer">ray.io home page</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/ray-project/ray" title="github.com/ray-project/ray" rel="noopener noreferrer">GitHub page: ray</a> <span class="claim-src">(the product's own site, from our list of products; not read for these lines)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-rsvb-01" data-claim="rsvb-01">Ray&#x27;s Serve documentation describes it as a library for putting AI models behind a programming interface that other software calls, able to grow with demand. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/index.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-02" data-claim="rsvb-02">The Serve documentation says one toolkit covers models from PyTorch, TensorFlow, Keras and Scikit-Learn, and also any Python program logic. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/index.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-03" data-claim="rsvb-03">The Ray Serve LLM page says it runs large language models across several machines and offers an OpenAI-compatible interface. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/llm/index.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-04" data-claim="rsvb-04">The Ray Serve LLM page says the engine underneath can be chosen, with vLLM and SGLang as examples. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/llm/index.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-05" data-claim="rsvb-05">The Ray Serve LLM page says most models require a graphics processor (GPU). <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/llm/index.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-06" data-claim="rsvb-06">The Serve production guide recommends running it on Kubernetes through KubeRay, an add-on that manages Ray there. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/production-guide/index.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-07" data-claim="rsvb-07">Ray&#x27;s installation page lists Linux on Intel-style and ARM processors and Apple silicon as officially supported, with Windows still in beta. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/ray-overview/installation.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-08" data-claim="rsvb-08">The autoscaling guide says each deployment starts with one copy by default; copies are added by raising a number or switching on autoscaling. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/autoscaling-guide.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-09" data-claim="rsvb-09">The autoscaling guide says the automatic setting caps copies at 100 by default, while hand-built autoscaling starts with a cap of one. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/serve/autoscaling-guide.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-10" data-claim="rsvb-10">Ray&#x27;s token authentication page says that from version 2.61 every cluster requires a secret token unless you switch it off. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/ray-security/token-auth.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-11" data-claim="rsvb-11">The token page warns that over plain unencrypted web connections the token travels readable by anyone watching. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/ray-security/token-auth.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-12" data-claim="rsvb-12">Ray&#x27;s security page says anyone able to reach the dashboard, Jobs or Client ports can run any program on your cluster. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/ray-security/index.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-13" data-claim="rsvb-13">Ray&#x27;s security page says protection and separation have to be provided around the cluster, and that it is designed for controlled networks and code you have vetted. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/ray-security/index.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-14" data-claim="rsvb-14">Ray&#x27;s usage statistics page says usage data is collected by default, with a prompt that lets you refuse; a session with no one at the keyboard is counted as enabled; it exempts local development clusters started by ray.init() on released versions. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/cluster/usage-stats.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-15" data-claim="rsvb-15">Ray&#x27;s usage statistics page says setting RAY_USAGE_STATS_ENABLED to 0 before starting the cluster turns collection off. <span class="claim-src">(<a href="https://docs.ray.io/en/latest/cluster/usage-stats.html" rel="noopener noreferrer">docs.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-16" data-claim="rsvb-16">Ray&#x27;s website names Anyscale as a hosted platform for Ray from the team that created it; Anyscale is a separate product from the free library. <span class="claim-src">(<a href="https://www.ray.io/" rel="noopener noreferrer">www.ray.io page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-rsvb-17" data-claim="rsvb-17">The PyTorch Foundation&#x27;s blog says Ray became one of the projects the foundation hosts. <span class="claim-src">(<a href="https://pytorch.org/blog/pytorch-foundation-welcomes-ray-to-deliver-a-unified-open-source-ai-compute-stack/" rel="noopener noreferrer">pytorch.org page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<h2>Attribution</h2>
+<div class="attribution">
+<p>Some lines here restate, in the catalog's own words, pages licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>: github.com/advisories, by GitHub, Inc. (license stated on <span data-host="github.com"><a href="https://github.com/github/advisory-database" title="github.com/github/advisory-database" rel="noopener noreferrer">this github.com page</a>, read 2026-12-31</span>). Each license applies as its page states it. Our lines are summaries, not the publisher's text, and GitHub, Inc. does not endorse them.</p>
+</div>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>

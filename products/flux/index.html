@@ -26,7 +26,7 @@
 </header>
 <div class="note-wrap">
 <p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
-<p class="written">Rendered 2026-12-31</p>
+<p class="written">Rendered 2027-01-01</p>
 <div class="what-it-is" id="what-it-is">
 <p>Flux is a delivery tool for Kubernetes, the system that runs apps in containers across many machines. It has a command-line program and controllers, which are services that run inside the cluster, and it is a graduated project of the Cloud Native Computing Foundation (CNCF). Teams write down in Git, a version-control system, how everything should look: apps, settings, dashboards and more. Flux syncs the cluster to match on its own, so nobody has to type kubectl commands, the usual Kubernetes tool. Pull requests, proposed changes waiting to be merged, are how everything is controlled.</p>
 <p>To start, you download the Flux CLI and run its bootstrap command with admin rights on the cluster. That installs the controllers and points them at a Git repository. It works with GitHub, GitLab, Bitbucket, container image stores and S3-style storage buckets. Through Cluster API, a tool for managing clusters themselves, one cluster running Flux can look after apps in others and create new ones.</p>
@@ -74,7 +74,7 @@
 <h2 id="notices">Published notices and reports</h2>
 <h3>Security advisories</h3>
 <ul>
-<li><strong>fluxcd, GHSA-mwcp-qpcg-fr7c</strong>, August 11, 2026. The advisory says a malicious workload in any namespace could inject forged events or deny service when the default network policy leaves the event server open cluster-wide. fluxcd rates it High and lists v2.9.4 as patched. <span class="claim-src">(<a href="https://github.com/fluxcd/flux2/security/advisories/GHSA-mwcp-qpcg-fr7c" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Fluxcd, GHSA-mwcp-qpcg-fr7c</strong>, August 11, 2026. The advisory says a malicious workload in any namespace could inject forged events or deny service when the default network policy leaves the event server open cluster-wide. Fluxcd rates it High and lists v2.9.4 as patched. <span class="claim-src">(<a href="https://github.com/fluxcd/flux2/security/advisories/GHSA-mwcp-qpcg-fr7c" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>GitHub, CVE-2026-47680</strong>, June 5, 2026. The advisory says an actor who can influence bucket contents referenced by a Bucket resource could cause source-controller to write data to paths outside its working directory. GitHub rates it Medium and lists 1.8.5 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-jjrm-hr5f-673x" rel="noopener noreferrer">github.com</a>)</span></li>
 <li><strong>GitHub, CVE-2026-40109</strong>, April 10, 2026. The advisory says an attacker who knows the webhook URL could trigger Flux reconciliations by presenting any valid Google token to the GCR Receiver. GitHub rates it Low and lists 1.8.3 as patched. <span class="claim-src">(<a href="https://github.com/advisories/GHSA-h9cx-xjg6-5v2w" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>

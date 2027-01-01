@@ -26,7 +26,7 @@
 </header>
 <div class="note-wrap">
 <p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-30.</p>
-<p class="written">Rendered 2026-12-31</p>
+<p class="written">Rendered 2027-01-01</p>
 <div class="what-it-is" id="what-it-is">
 <p>Dex is an identity service you run yourself, between your applications and wherever user accounts already live, such as a company directory or GitHub. It is a Sandbox project of the Cloud Native Computing Foundation. Applications only need to speak OpenID Connect (OIDC), a widely used login standard. Dex, a single program written in Go, handles the other methods, such as LDAP for directories and SAML for company sign-on. It is used for single sign-on to dashboards and internal tools, and for logging in to Kubernetes, a system that runs containers across many servers.</p>
 <p>To start, you pull its container image, deploy it with a Helm chart (a Kubernetes install package) or build from source, then list applications, storage and connections in one YAML settings file. After someone signs in, Dex returns a signed ID token, a digital pass saying who they are, which other services can accept as a credential. It runs on Kubernetes, as a Linux background service or in a container, on any system that the Go language supports. Dex is open source, under the Apache 2.0 license.</p>
@@ -75,7 +75,7 @@
 <h2 id="notices">Published notices and reports</h2>
 <h3>Security advisories</h3>
 <ul>
-<li><strong>dexidp, GHSA-7qjx-gp9h-65qj</strong>, May 20, 2026. The advisory says in unreleased builds, someone holding a client&#x27;s leaked secret and their own identity token could get tokens through a connector that client is barred from using. dexidp rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/dexidp/dex/security/advisories/GHSA-7qjx-gp9h-65qj" rel="noopener noreferrer">github.com</a>)</span></li>
+<li><strong>Dexidp, GHSA-7qjx-gp9h-65qj</strong>, May 20, 2026. The advisory says in unreleased builds, someone holding a client&#x27;s leaked secret and their own identity token could get tokens through a connector that client is barred from using. Dexidp rates it High and lists no patched version. <span class="claim-src">(<a href="https://github.com/dexidp/dex/security/advisories/GHSA-7qjx-gp9h-65qj" rel="noopener noreferrer">github.com</a>)</span></li>
 </ul>
 <p><a href="https://github.com/dexidp/dex/security/advisories" rel="noopener noreferrer">All advisories the maker lists</a> (up to three from the past two years are shown, highest rating first, plus any CISA lists as exploited)</p>
 <h3>Questions to ask the maker</h3>
