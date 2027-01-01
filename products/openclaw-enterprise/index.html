@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenClaw Enterprise · Crinaro.AI</title>
+<meta name="description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:title" content="OpenClaw Enterprise">
+<meta property="og:description" content="Our reading of what vendors&#x27; own pages say, as of the dates shown.">
+<meta property="og:url" content="https://crinaro.ai/catalog/products/openclaw-enterprise/">
+<meta property="og:image" content="https://crinaro.ai/icons/crinaro-catalog-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css?v=7a005d1630ba">
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<crinaro-menu current="/catalog/">
+  <a href="/">Crinaro.AI</a> <a href="/adoption/">AI adoption</a>
+  <a href="/risks/">Risks</a> <a href="/notes/">Notes</a>
+</crinaro-menu>
+<header class="hero">
+<div class="wrap">
+<h1>OpenClaw Enterprise</h1>
+<p class="standfirst">An open-source control plane for running AI agents for an organization on its own infrastructure.</p>
+</div>
+</header>
+<div class="note-wrap">
+<p class="claim-src">In our words, from its maker&#x27;s pages, read 2026-12-31.</p>
+<p class="written">Rendered 2026-12-31</p>
+<div class="what-it-is" id="what-it-is">
+<p>This is a separate project from the OpenClaw assistant. It is a central service for setting up and managing agents. You run it yourself. You choose which model, which agent software and which kind of walled-off environment it uses, and self-hosting costs nothing. It keeps its own state, access rules, waiting work and records of what happened in a PostgreSQL database.</p>
+<p>To try it on one machine, its README offers a quickstart that starts a small local Kubernetes. Organizations can put it on their own Kubernetes setup; Kubernetes is software for managing containers. It began at OpenAI, was given to the OpenClaw Foundation, and has since been worked on with Red Hat and NVIDIA.</p>
+<p class="claim-src">From <a href="https://github.com/openclaw/openclaw-enterprise" title="github.com/openclaw/openclaw-enterprise" rel="noopener noreferrer">GitHub page: openclaw-enterprise</a>, <a href="https://openclaw.ai/enterprise" title="openclaw.ai/enterprise" rel="noopener noreferrer">openclaw.ai page: enterprise</a>, <a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/concepts.md" title="github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/concepts.md" rel="noopener noreferrer">GitHub page: openclaw-enterprise, concepts</a>, <a href="https://openclaw.ai/blog/openclaw-enterprise" title="openclaw.ai/blog/openclaw-enterprise" rel="noopener noreferrer">openclaw.ai page: openclaw enterprise</a>, <a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/quickstart.md" title="github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/quickstart.md" rel="noopener noreferrer">GitHub page: openclaw-enterprise, quickstart</a>.</p>
+</div>
+<h2 id="strengths">What it does well, according to its maker</h2>
+<ul>
+<li>According to its maker, model, agent software and sandbox are all yours to pick. <span class="claim-src">(<a href="https://openclaw.ai/enterprise" title="openclaw.ai/enterprise" rel="noopener noreferrer">openclaw.ai page: enterprise</a>)</span></li>
+<li>Its pages describe it as open source and not tied to one supplier. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise" title="github.com/openclaw/openclaw-enterprise" rel="noopener noreferrer">GitHub page: openclaw-enterprise</a>)</span></li>
+</ul>
+<h2 id="limitations">Limitations stated on its maker's pages</h2>
+<ul>
+<li>It has not reached version 1.0, and its maker aims it at internal pilot work for now. <span class="claim-src">(<a href="https://openclaw.ai/enterprise" title="openclaw.ai/enterprise" rel="noopener noreferrer">openclaw.ai page: enterprise</a>)</span></li>
+<li>The local Docker setup for development is not a boundary for isolating tenants in production. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/SECURITY.md" title="github.com/openclaw/openclaw-enterprise/blob/HEAD/SECURITY.md" rel="noopener noreferrer">GitHub page: openclaw-enterprise, SECURITY</a>)</span></li>
+<li>Its security policy says it sets up no bug bounty, promises no response time and is not a security certification. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/SECURITY.md" title="github.com/openclaw/openclaw-enterprise/blob/HEAD/SECURITY.md" rel="noopener noreferrer">GitHub page: openclaw-enterprise, SECURITY</a>)</span></li>
+<li>Trying it on your own machine takes several developer tools, among them Docker or Podman, kubectl, Helm and Node.js. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise" title="github.com/openclaw/openclaw-enterprise" rel="noopener noreferrer">GitHub page: openclaw-enterprise</a>)</span></li>
+</ul>
+<h2 id="key-facts">Key facts</h2>
+<div class="table-wrap">
+<table class="lines facts" id="key-facts-table">
+<colgroup><col class="f-key"><col class="f-val"></colgroup>
+<tr><th>Fact</th><th>Answer</th></tr>
+<tr><td class="f-key">Type</td><td><span title="Our reading of its role, from the role record">Other</span></td></tr>
+<tr><td class="f-key">Layer</td><td><a class="src" href="../../views/by-layer/#l-orchestration">Agent frameworks and runtimes</a> (main layer), <a class="src" href="../../views/by-layer/#l-compute-and-isolation">Sandboxes for agents</a></td></tr>
+<tr><td class="f-key">Forms</td><td><a class="form-word" href="https://openclaw.ai/blog/openclaw-enterprise" title="openclaw.ai/blog/openclaw-enterprise, read 2026-12-31" rel="noopener noreferrer">server you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="runs-on" aria-label="Runs on: The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.">Runs on<span class="tip" aria-hidden="true">The places the vendor&#x27;s own pages say the product runs: your machine, a container environment you run, or a cloud service the vendor runs. It is not a limit.</span></span></td><td><a class="form-word" href="https://openclaw.ai/blog/openclaw-enterprise" title="openclaw.ai/blog/openclaw-enterprise, read 2026-12-31" rel="noopener noreferrer">Your machine</a> and <a class="form-word" href="https://openclaw.ai/blog/openclaw-enterprise" title="openclaw.ai/blog/openclaw-enterprise, read 2026-12-31" rel="noopener noreferrer">a container environment you run</a></td></tr>
+<tr><td class="f-key"><span class="term" tabindex="0" data-term="models-run" aria-label="Models run: Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.">Models run<span class="tip" aria-hidden="true">Where the vendor&#x27;s own pages say the product&#x27;s models run, not a limit: your machine, a container environment you run, the model company&#x27;s cloud (servers of the company that makes or serves the model), or a cloud provider&#x27;s model service. For a cloud, read the data and compliance lines of the company running it, linked by its name.</span></span></td><td><span title="Where the vendor&#x27;s pages say its models run: no recorded vendor sentence says">Not stated</span></td></tr>
+</table>
+</div>
+
+<h2 id="data-and-compliance">Data and compliance</h2>
+<div class="compliance">
+<ul>
+<li><strong>Compliance</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, for their own deployment.</li>
+<li><strong>Data</strong>: <span class="term" tabindex="0" data-term="status-operator" aria-label="Set by whoever runs it: The answer belongs to whoever runs the software, because open-source software has no maker running it for you.">Set by whoever runs it<span class="tip" aria-hidden="true">The answer belongs to whoever runs the software, because open-source software has no maker running it for you.</span></span>, with telemetry <span class="term" tabindex="0" data-term="status-not-read" aria-label="Not checked yet: We have not read a page of the right kind for this question yet.">not checked yet<span class="tip" aria-hidden="true">We have not read a page of the right kind for this question yet.</span></span>.</li>
+<li><strong>Model and where it runs</strong>: Run by its operator.</li>
+<li><strong>Details</strong>: What the project&#x27;s own pages state, not a compliance determination.</li>
+</ul>
+<p class="small-print">What the maker&#x27;s own pages said on the dates shown, not a compliance determination.</p>
+</div>
+<h2 id="notices">Published notices and reports</h2>
+<p>We found no notice about this product, and no advisory from the past two years, in the sources we checked on December 31, 2026. That does not mean there are none.</p>
+<h3>Questions to ask the maker</h3>
+<ul>
+<li>Which versions receive security fixes, and for how long?</li>
+<li>How does the maker announce security fixes?</li>
+<li>What data, if any, reaches the maker from a copy we run?</li>
+</ul>
+<p class="small-print">Checked on December 31, 2026: web searches for security, data-use and regulator notices about OpenClaw Enterprise; the advisories published on GitHub for openclaw/openclaw-enterprise, and GitHub&#x27;s advisory database; the U.S. National Vulnerability Database, searched by product name; and CISA&#x27;s list of exploited vulnerabilities. These are short summaries of what the linked sources published, not our opinion.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://github.com/openclaw/openclaw-enterprise" title="github.com/openclaw/openclaw-enterprise" rel="noopener noreferrer">GitHub page: openclaw-enterprise</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/SECURITY.md" title="github.com/openclaw/openclaw-enterprise/blob/HEAD/SECURITY.md" rel="noopener noreferrer">GitHub page: openclaw-enterprise, SECURITY</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/concepts.md" title="github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/concepts.md" rel="noopener noreferrer">GitHub page: openclaw-enterprise, concepts</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/quickstart.md" title="github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/quickstart.md" rel="noopener noreferrer">GitHub page: openclaw-enterprise, quickstart</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://openclaw.ai/blog/openclaw-enterprise" title="openclaw.ai/blog/openclaw-enterprise" rel="noopener noreferrer">openclaw.ai page: openclaw enterprise</a> <span class="claim-src">(read 2026-12-31)</span></li>
+<li><a href="https://openclaw.ai/enterprise" title="openclaw.ai/enterprise" rel="noopener noreferrer">openclaw.ai page: enterprise</a> <span class="claim-src">(read 2026-12-31)</span></li>
+</ul>
+<details class="readings" id="readings"><summary>The readings behind this page</summary>
+<p class="note page-note">Our summary of the vendor&#x27;s pages as of 2026-12-31; confirm on the vendor&#x27;s page.</p>
+<p class="eyebrow">About the product</p>
+<ul>
+<li class="claim" id="c-oce-01" data-claim="oce-01">OpenClaw Enterprise&#x27;s repository README says it is a vendor neutral, open source platform for managing agents. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-03" data-claim="oce-03">OpenClaw&#x27;s Enterprise page says that for now it is intended for pilot workloads inside an organization, and that more work is ahead. <span class="claim-src">(<a href="https://openclaw.ai/enterprise" rel="noopener noreferrer">openclaw.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-04" data-claim="oce-04">OpenClaw&#x27;s Enterprise page says any organization may host it itself at no cost. <span class="claim-src">(<a href="https://openclaw.ai/enterprise" rel="noopener noreferrer">openclaw.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-05" data-claim="oce-05">OpenClaw Enterprise&#x27;s concepts page says the OpenClaw Control Plane is the part that configures and manages agent deployments. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/concepts.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-06" data-claim="oce-06">OpenClaw Enterprise&#x27;s concepts page says the control plane uses a PostgreSQL database to hold its state, its access policy, its audit records and the work it has queued. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/docs/guides/concepts.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-07" data-claim="oce-07">OpenClaw&#x27;s Enterprise announcement says it can be run with docker-compose for local development, or deployed inside an organization on Kubernetes. <span class="claim-src">(<a href="https://openclaw.ai/blog/openclaw-enterprise" rel="noopener noreferrer">openclaw.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-08" data-claim="oce-08">OpenClaw&#x27;s Enterprise announcement says the project started at OpenAI, which donated it to the Foundation behind OpenClaw, and that Red Hat and NVIDIA have helped develop it further. <span class="claim-src">(<a href="https://openclaw.ai/blog/openclaw-enterprise" rel="noopener noreferrer">openclaw.ai page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-09" data-claim="oce-09">OpenClaw Enterprise&#x27;s security policy says its local Docker development setup lets the worker reach the Docker host and is not a boundary for isolating tenants in production. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/SECURITY.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-10" data-claim="oce-10">OpenClaw Enterprise&#x27;s security policy says the document sets up no bug bounty, promises no response time and confers no security certification. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise/blob/HEAD/SECURITY.md" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-11" data-claim="oce-11">OpenClaw Enterprise&#x27;s repository README says its local quickstart calls for tools such as Docker Engine (or Podman), Helm, kubectl and k3d, plus version 24.22.1 or newer of Node.js. <span class="claim-src">(<a href="https://github.com/openclaw/openclaw-enterprise" rel="noopener noreferrer">github.com page</a>, read 2026-12-31)</span></li>
+<li class="claim" id="c-oce-12" data-claim="oce-12">OpenClaw&#x27;s Enterprise page says the user picks the model, the harness and the sandbox, and runs it all on infrastructure the user operates. <span class="claim-src">(<a href="https://openclaw.ai/enterprise" rel="noopener noreferrer">openclaw.ai page</a>, read 2026-12-31)</span></li>
+</ul>
+</details>
+<div class="foot">
+<p class="linkrow"><a class="src" href="../../terms/">Terms</a><span class="sep">&middot;</span><a class="src" href="../../index.html">Catalog home</a></p>
+<p>Our reading of vendors' pages, as of the dates shown. Confirm on the vendor's page before relying on any line that cites it. To report an error write to <a class="src" href="mailto:report@crinaro.ai">report@crinaro.ai</a> <!-- privacy-ok: public business address, not a personal one --></p>
+</div>
+</div>
+</body>
+</html>
